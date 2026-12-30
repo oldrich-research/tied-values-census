@@ -1,0 +1,712 @@
+system	kind	doi_cp	method	group	T	x	slope_rel_per_100MPa	forced	kT_per_100MPa	doi_density	half
+2-trifluoromethyl-3-ethoxydodecafluorohexane	pure	10.1016/j.fluid.2014.03.017	Flow calorimetry	0	284	1	-0.2105451	-0.0746452	0.1207434	10.1016/j.jct.2006.09.012	A
+2-trifluoromethyl-3-ethoxydodecafluorohexane	pure	10.1016/j.fluid.2014.03.017	Flow calorimetry	0	294	1	-0.1870636	-0.07277727	0.13173	10.1016/j.jct.2006.09.012	A
+2-trifluoromethyl-3-ethoxydodecafluorohexane	pure	10.1016/j.fluid.2014.03.017	Flow calorimetry	0	304	1	-0.180794	-0.07400628	0.1446867	10.1016/j.jct.2006.09.012	A
+2-trifluoromethyl-3-ethoxydodecafluorohexane	pure	10.1016/j.fluid.2014.03.017	Flow calorimetry	0	314	1	-0.1776168	-0.0723603	0.1596134	10.1016/j.jct.2006.09.012	A
+2-trifluoromethyl-3-ethoxydodecafluorohexane	pure	10.1016/j.fluid.2014.03.017	Flow calorimetry	0	324	1	-0.2798271	-0.07296399	0.1765102	10.1016/j.jct.2006.09.012	A
+2-trifluoromethyl-3-ethoxydodecafluorohexane	pure	10.1016/j.fluid.2014.03.017	Flow calorimetry	0	333	1	-0.2488417	-0.07408138	0.1934017	10.1016/j.jct.2006.09.012	A
+2-trifluoromethyl-3-ethoxydodecafluorohexane	pure	10.1016/j.fluid.2014.03.017	Flow calorimetry	0	343	1	-0.2442309	-0.07329316	0.2140416	10.1016/j.jct.2006.09.012	A
+2-trifluoromethyl-3-ethoxydodecafluorohexane	pure	10.1016/j.fluid.2014.03.017	Flow calorimetry	0	353	1	-0.1872563	-0.07300255	0.2366515	10.1016/j.jct.2006.09.012	A
+2-trifluoromethyl-3-ethoxydodecafluorohexane	pure	10.1016/j.fluid.2014.03.017	Flow calorimetry	0	284	1	-0.2105451	-0.06321838	0.1313796	10.1016/j.jct.2013.09.035	A
+2-trifluoromethyl-3-ethoxydodecafluorohexane	pure	10.1016/j.fluid.2014.03.017	Flow calorimetry	0	294	1	-0.1870636	-0.05871192	0.1422641	10.1016/j.jct.2013.09.035	A
+2-trifluoromethyl-3-ethoxydodecafluorohexane	pure	10.1016/j.fluid.2014.03.017	Flow calorimetry	0	304	1	-0.180794	-0.05673576	0.1535401	10.1016/j.jct.2013.09.035	A
+2-trifluoromethyl-3-ethoxydodecafluorohexane	pure	10.1016/j.fluid.2014.03.017	Flow calorimetry	0	314	1	-0.1776168	-0.05257799	0.1652077	10.1016/j.jct.2013.09.035	A
+2-trifluoromethyl-3-ethoxydodecafluorohexane	pure	10.1016/j.fluid.2014.03.017	Flow calorimetry	0	324	1	-0.2798271	-0.05010257	0.1772667	10.1016/j.jct.2013.09.035	A
+2-trifluoromethyl-3-ethoxydodecafluorohexane	pure	10.1016/j.fluid.2014.03.017	Flow calorimetry	0	333	1	-0.2488417	-0.04821272	0.1884546	10.1016/j.jct.2013.09.035	A
+2-trifluoromethyl-3-ethoxydodecafluorohexane	pure	10.1016/j.fluid.2014.03.017	Flow calorimetry	0	343	1	-0.2442309	-0.04478601	0.2012575	10.1016/j.jct.2013.09.035	A
+2-trifluoromethyl-3-ethoxydodecafluorohexane	pure	10.1016/j.fluid.2014.03.017	Flow calorimetry	0	353	1	-0.1872563	-0.0417152	0.214452	10.1016/j.jct.2013.09.035	A
+2-trifluoromethyl-3-ethoxydodecafluorohexane	pure	10.1016/j.fluid.2014.03.017	Flow calorimetry	0	294	1	-0.1870636	-0.0391924	0.1480018	10.1016/j.jct.2017.04.007	A
+2-trifluoromethyl-3-ethoxydodecafluorohexane	pure	10.1016/j.fluid.2014.03.017	Flow calorimetry	0	304	1	-0.180794	-0.03939266	0.1576743	10.1016/j.jct.2017.04.007	A
+2-trifluoromethyl-3-ethoxydodecafluorohexane	pure	10.1016/j.fluid.2014.03.017	Flow calorimetry	0	314	1	-0.1776168	-0.03805109	0.1674961	10.1016/j.jct.2017.04.007	A
+2-trifluoromethyl-3-ethoxydodecafluorohexane	pure	10.1016/j.fluid.2014.03.017	Flow calorimetry	0	324	1	-0.2798271	-0.03788605	0.1774669	10.1016/j.jct.2017.04.007	A
+2-trifluoromethyl-3-ethoxydodecafluorohexane	pure	10.1016/j.fluid.2014.03.017	Flow calorimetry	0	333	1	-0.2488417	-0.03801473	0.1865683	10.1016/j.jct.2017.04.007	A
+2-trifluoromethyl-3-ethoxydodecafluorohexane	pure	10.1016/j.fluid.2014.03.017	Flow calorimetry	0	343	1	-0.2442309	-0.03710317	0.1968226	10.1016/j.jct.2017.04.007	A
+2-trifluoromethyl-3-ethoxydodecafluorohexane	pure	10.1016/j.fluid.2014.03.017	Flow calorimetry	0	353	1	-0.1872563	-0.03644064	0.2072261	10.1016/j.jct.2017.04.007	A
+2-trifluoromethyl-3-ethoxydodecafluorohexane	pure	10.1016/j.fluid.2014.03.017	Flow calorimetry	0	274	1	-0.2190636	-0.0791603	0.1144366	10.1021/je5002686	A
+2-trifluoromethyl-3-ethoxydodecafluorohexane	pure	10.1016/j.fluid.2014.03.017	Flow calorimetry	0	284	1	-0.2105451	-0.07695292	0.1288683	10.1021/je5002686	A
+2-trifluoromethyl-3-ethoxydodecafluorohexane	pure	10.1016/j.fluid.2014.03.017	Flow calorimetry	0	294	1	-0.1870636	-0.07490074	0.144263	10.1021/je5002686	A
+2-trifluoromethyl-3-ethoxydodecafluorohexane	pure	10.1016/j.fluid.2014.03.017	Flow calorimetry	0	304	1	-0.180794	-0.07603955	0.1606208	10.1021/je5002686	A
+2-trifluoromethyl-3-ethoxydodecafluorohexane	pure	10.1016/j.fluid.2014.03.017	Flow calorimetry	0	314	1	-0.1776168	-0.0742273	0.1779415	10.1021/je5002686	A
+2-trifluoromethyl-3-ethoxydodecafluorohexane	pure	10.1016/j.fluid.2014.03.017	Flow calorimetry	0	324	1	-0.2798271	-0.07472649	0.1962253	10.1021/je5002686	A
+2-trifluoromethyl-3-ethoxydodecafluorohexane	pure	10.1016/j.fluid.2014.03.017	Flow calorimetry	0	333	1	-0.2488417	-0.07576263	0.2135041	10.1021/je5002686	A
+2-trifluoromethyl-3-ethoxydodecafluorohexane	pure	10.1016/j.fluid.2014.03.017	Flow calorimetry	0	343	1	-0.2442309	-0.07483894	0.2336176	10.1021/je5002686	A
+2-trifluoromethyl-3-ethoxydodecafluorohexane	pure	10.1016/j.fluid.2014.03.017	Flow calorimetry	0	353	1	-0.1872563	-0.07442631	0.2546941	10.1021/je5002686	A
+water	pure	10.1016/j.fluid.2014.03.017	Flow calorimetry	0	294	1	-0.05531798	-0.06404126	0.04516037	10.1016/j.jct.2012.09.026	A
+water	pure	10.1016/j.fluid.2014.03.017	Flow calorimetry	0	304	1	0.03863245	-0.0659421	0.04400398	10.1016/j.jct.2012.09.026	A
+water	pure	10.1016/j.fluid.2014.03.017	Flow calorimetry	0	314	1	-0.05089489	-0.06828457	0.04333784	10.1016/j.jct.2012.09.026	A
+water	pure	10.1016/j.fluid.2014.03.017	Flow calorimetry	0	323	1	-0.1150235	-0.07145692	0.04315747	10.1016/j.jct.2012.09.026	A
+water	pure	10.1016/j.fluid.2014.03.017	Flow calorimetry	0	294	1	-0.05531798	-0.06399012	0.04514597	10.1016/j.tca.2014.03.042	A
+water	pure	10.1016/j.fluid.2014.03.017	Flow calorimetry	0	304	1	0.03863245	-0.06588962	0.0439919	10.1016/j.tca.2014.03.042	A
+water	pure	10.1016/j.fluid.2014.03.017	Flow calorimetry	0	314	1	-0.05089489	-0.06823027	0.04332845	10.1016/j.tca.2014.03.042	A
+water	pure	10.1016/j.fluid.2014.03.017	Flow calorimetry	0	323	1	-0.1150235	-0.07140001	0.04315083	10.1016/j.tca.2014.03.042	A
+water	pure	10.1016/j.fluid.2014.03.017	Flow calorimetry	0	294	1	-0.05531798	-0.04777849	0.04418528	10.1021/acs.jced.5b00152	A
+water	pure	10.1016/j.fluid.2014.03.017	Flow calorimetry	0	304	1	0.03863245	-0.04924159	0.04308161	10.1021/acs.jced.5b00152	A
+water	pure	10.1016/j.fluid.2014.03.017	Flow calorimetry	0	314	1	-0.05089489	-0.0510017	0.04264914	10.1021/acs.jced.5b00152	A
+water	pure	10.1016/j.fluid.2014.03.017	Flow calorimetry	0	323	1	-0.1150235	-0.05334986	0.0428338	10.1021/acs.jced.5b00152	A
+water	pure	10.1016/j.fluid.2014.03.017	Flow calorimetry	0	333	1	-0.06959553	-0.05594843	0.04367661	10.1021/acs.jced.5b00152	A
+water	pure	10.1016/j.fluid.2014.03.017	Flow calorimetry	0	343	1	-0.1169048	-0.05838695	0.04519062	10.1021/acs.jced.5b00152	A
+water	pure	10.1016/j.fluid.2014.03.017	Flow calorimetry	0	353	1	-0.06899951	-0.06114688	0.04737584	10.1021/acs.jced.5b00152	A
+water	pure	10.1016/j.fluid.2014.03.017	Flow calorimetry	0	294	1	-0.05531798	-0.06398434	0.04515732	10.1021/je500977g	A
+water	pure	10.1016/j.fluid.2014.03.017	Flow calorimetry	0	304	1	0.03863245	-0.06588359	0.04399951	10.1021/je500977g	A
+water	pure	10.1016/j.fluid.2014.03.017	Flow calorimetry	0	314	1	-0.05089489	-0.06822393	0.04333092	10.1021/je500977g	A
+water	pure	10.1016/j.fluid.2014.03.017	Flow calorimetry	0	323	1	-0.1150235	-0.07139327	0.04314748	10.1021/je500977g	A
+propan-2-ol	pure	10.1016/j.fluid.2013.08.007	Flow calorimetry	0	313	1	-0.06701692	-0.1096894	0.1027619	10.1016/j.fluid.2013.08.007	B
+propan-2-ol	pure	10.1016/j.fluid.2013.08.007	Flow calorimetry	0	323	1	-0.07200929	-0.1116286	0.1100533	10.1016/j.fluid.2013.08.007	B
+propan-2-ol	pure	10.1016/j.fluid.2013.08.007	Flow calorimetry	0	333	1	-0.08202309	-0.1140175	0.1178265	10.1016/j.fluid.2013.08.007	B
+propan-2-ol	pure	10.1016/j.fluid.2013.08.007	Flow calorimetry	0	343	1	-0.09674294	-0.1168566	0.1260814	10.1016/j.fluid.2013.08.007	B
+propan-2-ol	pure	10.1016/j.fluid.2013.08.007	Flow calorimetry	0	353	1	-0.1154121	-0.1201369	0.1348181	10.1016/j.fluid.2013.08.007	B
+propan-2-ol	pure	10.1016/j.fluid.2013.08.007	Flow calorimetry	0	313	1	-0.06701692	-0.0826901	0.1029886	10.1016/j.jct.2012.05.016	B
+propan-2-ol	pure	10.1016/j.fluid.2013.08.007	Flow calorimetry	0	323	1	-0.07200929	-0.08702346	0.1096033	10.1016/j.jct.2012.05.016	B
+propan-2-ol	pure	10.1016/j.fluid.2013.08.007	Flow calorimetry	0	333	1	-0.08202309	-0.09170333	0.1165738	10.1016/j.jct.2012.05.016	B
+propan-2-ol	pure	10.1016/j.fluid.2013.08.007	Flow calorimetry	0	343	1	-0.09674294	-0.09676123	0.1239001	10.1016/j.jct.2012.05.016	B
+propan-2-ol	pure	10.1016/j.fluid.2013.08.007	Flow calorimetry	0	353	1	-0.1154121	-0.1022192	0.1315824	10.1016/j.jct.2012.05.016	B
+propan-2-ol	pure	10.1016/j.fluid.2013.08.007	Flow calorimetry	0	313	1	-0.06701692	-0.08899751	0.1027659	10.1016/j.jct.2018.12.018	B
+propan-2-ol	pure	10.1016/j.fluid.2013.08.007	Flow calorimetry	0	323	1	-0.07200929	-0.09298554	0.1096112	10.1016/j.jct.2018.12.018	B
+propan-2-ol	pure	10.1016/j.fluid.2013.08.007	Flow calorimetry	0	333	1	-0.08202309	-0.09734562	0.1168604	10.1016/j.jct.2018.12.018	B
+propan-2-ol	pure	10.1016/j.fluid.2013.08.007	Flow calorimetry	0	343	1	-0.09674294	-0.1021053	0.1245134	10.1016/j.jct.2018.12.018	B
+propan-2-ol	pure	10.1016/j.fluid.2013.08.007	Flow calorimetry	0	353	1	-0.1154121	-0.1072826	0.1325703	10.1016/j.jct.2018.12.018	B
+propan-2-ol	pure	10.1016/j.fluid.2013.08.007	Flow calorimetry	0	313	1	-0.06701692	-0.06234942	0.1017198	10.1021/je100581m	B
+propan-2-ol	pure	10.1016/j.fluid.2013.08.007	Flow calorimetry	0	323	1	-0.07200929	-0.06299015	0.1070241	10.1021/je100581m	B
+water	pure	10.1016/j.fluid.2013.08.007	Flow calorimetry	0	313	1	-0.05249606	-0.06445707	0.04201318	10.1016/j.jct.2012.09.026	A
+water	pure	10.1016/j.fluid.2013.08.007	Flow calorimetry	0	323	1	-0.04974871	-0.06730139	0.04184121	10.1016/j.jct.2012.09.026	A
+water	pure	10.1016/j.fluid.2013.08.007	Flow calorimetry	0	313	1	-0.05249606	-0.06439851	0.0420118	10.1016/j.tca.2014.03.042	A
+water	pure	10.1016/j.fluid.2013.08.007	Flow calorimetry	0	323	1	-0.04974871	-0.06724009	0.04184189	10.1016/j.tca.2014.03.042	A
+water	pure	10.1016/j.fluid.2013.08.007	Flow calorimetry	0	313	1	-0.05249606	-0.04526414	0.04139555	10.1021/acs.jced.5b00152	A
+water	pure	10.1016/j.fluid.2013.08.007	Flow calorimetry	0	323	1	-0.04974871	-0.04723846	0.04117093	10.1021/acs.jced.5b00152	A
+water	pure	10.1016/j.fluid.2013.08.007	Flow calorimetry	0	333	1	-0.0480124	-0.04933005	0.04161752	10.1021/acs.jced.5b00152	A
+water	pure	10.1016/j.fluid.2013.08.007	Flow calorimetry	0	343	1	-0.04727754	-0.05154131	0.0427353	10.1021/acs.jced.5b00152	A
+water	pure	10.1016/j.fluid.2013.08.007	Flow calorimetry	0	353	1	-0.04720175	-0.05387629	0.04452429	10.1021/acs.jced.5b00152	A
+water	pure	10.1016/j.fluid.2013.08.007	Flow calorimetry	0	313	1	-0.05249606	-0.06440565	0.04201367	10.1021/je500977g	A
+water	pure	10.1016/j.fluid.2013.08.007	Flow calorimetry	0	323	1	-0.04974871	-0.06724757	0.04183878	10.1021/je500977g	A
+fluoroethane	pure	10.1016/j.fluid.2016.07.034	Flow calorimetry	0	303	1	-0.6798514	-0.5748775	0.4278131	10.1007/s10765-016-2061-1	B
+fluoroethane	pure	10.1016/j.fluid.2016.07.034	Flow calorimetry	0	304	1	-0.6798514	-0.5776834	0.4329908	10.1007/s10765-016-2061-1	B
+water	pure	10.1016/j.fluid.2016.07.034	Flow calorimetry	0	304	1	-0.03565763	-0.06683658	0.04417472	10.1016/j.jct.2012.09.026	A
+water	pure	10.1016/j.fluid.2016.07.034	Flow calorimetry	0	323	1	-0.1216055	-0.07266058	0.04331664	10.1016/j.jct.2012.09.026	A
+water	pure	10.1016/j.fluid.2016.07.034	Flow calorimetry	0	304	1	-0.03565763	-0.06678421	0.04416138	10.1016/j.tca.2014.03.042	A
+water	pure	10.1016/j.fluid.2016.07.034	Flow calorimetry	0	323	1	-0.1216055	-0.07260361	0.04330894	10.1016/j.tca.2014.03.042	A
+water	pure	10.1016/j.fluid.2016.07.034	Flow calorimetry	0	304	1	-0.03565763	-0.05023538	0.04345805	10.1021/acs.jced.5b00152	A
+water	pure	10.1016/j.fluid.2016.07.034	Flow calorimetry	0	323	1	-0.1216055	-0.05460483	0.0432992	10.1021/acs.jced.5b00152	A
+water	pure	10.1016/j.fluid.2016.07.034	Flow calorimetry	0	304	1	-0.03565763	-0.06677663	0.0441693	10.1021/je500977g	A
+water	pure	10.1016/j.fluid.2016.07.034	Flow calorimetry	0	323	1	-0.1216055	-0.07259513	0.04330559	10.1021/je500977g	A
+heptafluoropropyl methyl ether	pure	10.1016/j.fluid.2016.06.024	Flow calorimetry	0	285	1	-0.1177093	-0.1011217	0.2107163	10.1016/j.jct.2014.05.017	A
+heptafluoropropyl methyl ether	pure	10.1016/j.fluid.2016.06.024	Flow calorimetry	0	294	1	-0.1023464	-0.1153082	0.2309538	10.1016/j.jct.2014.05.017	A
+heptafluoropropyl methyl ether	pure	10.1016/j.fluid.2016.06.024	Flow calorimetry	0	255	1	-0.1149104	-0.08730576	0.1463784	10.1021/je4004542	A
+heptafluoropropyl methyl ether	pure	10.1016/j.fluid.2016.06.024	Flow calorimetry	0	266	1	-0.1098093	-0.1008769	0.1661082	10.1021/je4004542	A
+heptafluoropropyl methyl ether	pure	10.1016/j.fluid.2016.06.024	Flow calorimetry	0	275	1	-0.119104	-0.1130511	0.1841559	10.1021/je4004542	A
+heptafluoropropyl methyl ether	pure	10.1016/j.fluid.2016.06.024	Flow calorimetry	0	285	1	-0.1177093	-0.1273828	0.20622	10.1021/je4004542	A
+heptafluoropropyl methyl ether	pure	10.1016/j.fluid.2016.06.024	Flow calorimetry	0	294	1	-0.1023464	-0.1410521	0.2278877	10.1021/je4004542	A
+ethanol	pure	10.1016/j.fluid.2016.06.024	Flow calorimetry	0	293	1	-0.1624102	-0.04806281	0.09919551	10.1016/j.fluid.2005.05.023	A
+ethanol	pure	10.1016/j.fluid.2016.06.024	Flow calorimetry	0	313	1	-0.2023025	-0.06746809	0.1128174	10.1016/j.fluid.2005.05.023	A
+ethanol	pure	10.1016/j.fluid.2016.06.024	Flow calorimetry	0	333	1	-0.194002	-0.08690687	0.1285114	10.1016/j.fluid.2005.05.023	A
+ethanol	pure	10.1016/j.fluid.2016.06.024	Flow calorimetry	0	293	1	-0.1624102	-0.05713924	0.09824214	10.1016/j.fluid.2011.06.011	A
+ethanol	pure	10.1016/j.fluid.2016.06.024	Flow calorimetry	0	313	1	-0.2023025	-0.05985056	0.1121487	10.1016/j.fluid.2011.06.011	A
+ethanol	pure	10.1016/j.fluid.2016.06.024	Flow calorimetry	0	293	1	-0.1624102	-0.04806281	0.09919551	10.1016/j.jct.2005.03.016	A
+ethanol	pure	10.1016/j.fluid.2016.06.024	Flow calorimetry	0	313	1	-0.2023025	-0.06746809	0.1128174	10.1016/j.jct.2005.03.016	A
+ethanol	pure	10.1016/j.fluid.2016.06.024	Flow calorimetry	0	333	1	-0.194002	-0.08690687	0.1285114	10.1016/j.jct.2005.03.016	A
+ethanol	pure	10.1016/j.fluid.2016.06.024	Flow calorimetry	0	293	1	-0.1624102	-0.04954784	0.09965848	10.1016/j.jct.2010.03.022	A
+ethanol	pure	10.1016/j.fluid.2016.06.024	Flow calorimetry	0	313	1	-0.2023025	-0.06113016	0.1135294	10.1016/j.jct.2010.03.022	A
+ethanol	pure	10.1016/j.fluid.2016.06.024	Flow calorimetry	0	333	1	-0.194002	-0.0723588	0.133738	10.1016/j.jct.2010.03.022	A
+ethanol	pure	10.1016/j.fluid.2016.06.024	Flow calorimetry	0	273	1	-0.1294256	-0.01678209	0.07828745	10.1016/j.jct.2010.08.010	A
+ethanol	pure	10.1016/j.fluid.2016.06.024	Flow calorimetry	0	293	1	-0.1624102	-0.04505143	0.08739985	10.1016/j.jct.2010.08.010	A
+ethanol	pure	10.1016/j.fluid.2016.06.024	Flow calorimetry	0	313	1	-0.2023025	-0.07534439	0.1035187	10.1016/j.jct.2010.08.010	A
+ethanol	pure	10.1016/j.fluid.2016.06.024	Flow calorimetry	0	333	1	-0.194002	-0.1061832	0.1266439	10.1016/j.jct.2010.08.010	A
+ethanol	pure	10.1016/j.fluid.2016.06.024	Flow calorimetry	0	293	1	-0.1624102	-0.0418507	0.1036317	10.1016/j.jct.2011.10.023	A
+ethanol	pure	10.1016/j.fluid.2016.06.024	Flow calorimetry	0	313	1	-0.2023025	-0.06240849	0.1173267	10.1016/j.jct.2011.10.023	A
+ethanol	pure	10.1016/j.fluid.2016.06.024	Flow calorimetry	0	333	1	-0.194002	-0.08313133	0.1328503	10.1016/j.jct.2011.10.023	A
+ethanol	pure	10.1016/j.fluid.2016.06.024	Flow calorimetry	0	293	1	-0.1624102	-0.0554468	0.101207	10.1016/j.jct.2013.09.024	A
+ethanol	pure	10.1016/j.fluid.2016.06.024	Flow calorimetry	0	313	1	-0.2023025	-0.058056	0.1147952	10.1016/j.jct.2013.09.024	A
+ethanol	pure	10.1016/j.fluid.2016.06.024	Flow calorimetry	0	293	1	-0.1624102	-0.04849474	0.09630661	10.1016/j.jct.2016.04.014	A
+ethanol	pure	10.1016/j.fluid.2016.06.024	Flow calorimetry	0	313	1	-0.2023025	-0.07109626	0.1106951	10.1016/j.jct.2016.04.014	A
+ethanol	pure	10.1016/j.fluid.2016.06.024	Flow calorimetry	0	333	1	-0.194002	-0.09387488	0.1281896	10.1016/j.jct.2016.04.014	A
+ethanol	pure	10.1016/j.fluid.2016.06.024	Flow calorimetry	0	293	1	-0.1624102	-0.04886965	0.1018064	10.1021/je100581m	A
+ethanol	pure	10.1016/j.fluid.2016.06.024	Flow calorimetry	0	313	1	-0.2023025	-0.05107851	0.115406	10.1021/je100581m	A
+ethanol	pure	10.1016/j.fluid.2016.06.024	Flow calorimetry	0	293	1	-0.1624102	-0.03424079	0.09895341	10.1021/je900414p	A
+ethanol	pure	10.1016/j.fluid.2016.06.024	Flow calorimetry	0	313	1	-0.2023025	-0.05646635	0.1124772	10.1021/je900414p	A
+ethanol	pure	10.1016/j.fluid.2016.06.024	Flow calorimetry	0	333	1	-0.194002	-0.0790305	0.1281798	10.1021/je900414p	A
+ethyl dodecanoate	pure	10.1016/j.fluid.2018.09.017	Flow calorimetry	0	313	1	-0.03872615	-0.01716269	0.0783911	10.1016/j.jct.2016.08.027	B
+ethyl dodecanoate	pure	10.1016/j.fluid.2018.09.017	Flow calorimetry	0	323	1	-0.04783282	-0.02410213	0.08274135	10.1016/j.jct.2016.08.027	B
+ethyl dodecanoate	pure	10.1016/j.fluid.2018.09.017	Flow calorimetry	0	333	1	-0.05697315	-0.03150621	0.08739884	10.1016/j.jct.2016.08.027	B
+ethyl dodecanoate	pure	10.1016/j.fluid.2018.09.017	Flow calorimetry	0	343	1	-0.05604313	-0.03928028	0.09218338	10.1016/j.jct.2016.08.027	B
+ethyl dodecanoate	pure	10.1016/j.fluid.2018.09.017	Flow calorimetry	0	353	1	-0.08116393	-0.04774881	0.09750273	10.1016/j.jct.2016.08.027	B
+ethyl dodecanoate	pure	10.1016/j.fluid.2018.09.017	Flow calorimetry	0	363	1	-0.06794795	-0.05623943	0.102838	10.1016/j.jct.2016.08.027	B
+ethyl dodecanoate	pure	10.1016/j.fluid.2018.09.017	Flow calorimetry	0	313	1	-0.03872615	0.06830878	0.08085759	10.1016/j.tca.2018.03.007	B
+ethyl dodecanoate	pure	10.1016/j.fluid.2018.09.017	Flow calorimetry	0	323	1	-0.04783282	0.02825136	0.0821715	10.1016/j.tca.2018.03.007	B
+ethyl dodecanoate	pure	10.1016/j.fluid.2018.09.017	Flow calorimetry	0	333	1	-0.05697315	-0.01498801	0.0842557	10.1016/j.tca.2018.03.007	B
+ethyl dodecanoate	pure	10.1016/j.fluid.2018.09.017	Flow calorimetry	0	343	1	-0.05604313	-0.0609946	0.08703881	10.1016/j.tca.2018.03.007	B
+ethyl dodecanoate	pure	10.1016/j.fluid.2018.09.017	Flow calorimetry	0	353	1	-0.08116393	-0.1106497	0.09081348	10.1016/j.tca.2018.03.007	B
+methanol	pure	10.1016/j.jct.2005.03.012	Flow calorimetry	0	298	1	-0.05036776	-0.100457	0.1207371	10.1016/j.jct.2005.02.004	B
+methanol	pure	10.1016/j.jct.2005.03.012	Flow calorimetry	0	323	1	-0.08287248	-0.1101599	0.1446442	10.1016/j.jct.2005.02.004	B
+methanol	pure	10.1016/j.jct.2005.03.012	Flow calorimetry	0	348	1	-0.1087753	-0.1195888	0.1750628	10.1016/j.jct.2005.02.004	B
+methanol	pure	10.1016/j.jct.2005.03.012	Flow calorimetry	0	373	1	-0.156706	-0.1291093	0.2119929	10.1016/j.jct.2005.02.004	B
+methanol	pure	10.1016/j.jct.2005.03.012	Flow calorimetry	0	398	1	-0.2779479	-0.1361709	0.2517005	10.1016/j.jct.2005.02.004	B
+methanol	pure	10.1016/j.jct.2005.03.012	Flow calorimetry	0	298	1	-0.05036776	-0.1631498	0.09900069	10.1016/j.jct.2005.03.006	B
+methanol	pure	10.1016/j.jct.2005.03.012	Flow calorimetry	0	323	1	-0.08287248	-0.1829512	0.1352552	10.1016/j.jct.2005.03.006	B
+methanol	pure	10.1016/j.jct.2005.03.012	Flow calorimetry	0	348	1	-0.1087753	-0.2045186	0.1839824	10.1016/j.jct.2005.03.006	B
+methanol	pure	10.1016/j.jct.2005.03.012	Flow calorimetry	0	373	1	-0.156706	-0.2288509	0.2451823	10.1016/j.jct.2005.03.006	B
+methanol	pure	10.1016/j.jct.2005.03.012	Flow calorimetry	0	398	1	-0.2779479	-0.2512115	0.3117075	10.1016/j.jct.2005.03.006	B
+methanol	pure	10.1016/j.jct.2005.03.012	Flow calorimetry	0	423	1	-0.4264392	-0.274659	0.3861119	10.1016/j.jct.2005.03.006	B
+methanol	pure	10.1016/j.jct.2005.03.012	Flow calorimetry	0	298	1	-0.05036776	-0.100457	0.1207371	10.1016/j.jct.2005.05.003	B
+methanol	pure	10.1016/j.jct.2005.03.012	Flow calorimetry	0	323	1	-0.08287248	-0.1101599	0.1446442	10.1016/j.jct.2005.05.003	B
+methanol	pure	10.1016/j.jct.2005.03.012	Flow calorimetry	0	348	1	-0.1087753	-0.1195888	0.1750628	10.1016/j.jct.2005.05.003	B
+methanol	pure	10.1016/j.jct.2005.03.012	Flow calorimetry	0	373	1	-0.156706	-0.1291093	0.2119929	10.1016/j.jct.2005.05.003	B
+methanol	pure	10.1016/j.jct.2005.03.012	Flow calorimetry	0	398	1	-0.2779479	-0.1361709	0.2517005	10.1016/j.jct.2005.05.003	B
+methanol	pure	10.1016/j.jct.2005.03.012	Flow calorimetry	0	298	1	-0.05036776	-0.05234647	0.116846	10.1021/je700188w	B
+methanol	pure	10.1016/j.jct.2005.03.012	Flow calorimetry	0	323	1	-0.08287248	-0.07541775	0.1379736	10.1021/je700188w	B
+methanol	pure	10.1016/j.jct.2006.11.001	thermal relaxation method	0	360	1	-1.352259e-15	-0.119678	0.184617	10.1016/j.jct.2005.02.004	B
+methanol	pure	10.1016/j.jct.2006.11.001	thermal relaxation method	0	360	1	-1.352259e-15	-0.207244	0.1983727	10.1016/j.jct.2005.03.006	B
+methanol	pure	10.1016/j.jct.2006.11.001	thermal relaxation method	0	360	1	-1.352259e-15	-0.119678	0.184617	10.1016/j.jct.2005.05.003	B
+3-methylnonyl 1,2-benzenedioate	pure	10.1016/j.jct.2009.12.002	Numerical integration with Cp at 1 atm and U at elevated pressures	1	293	1	-0.005179079	0.008630753	0.0428655	10.1016/j.jct.2009.04.002	A
+3-methylnonyl 1,2-benzenedioate	pure	10.1016/j.jct.2009.12.002	Numerical integration with Cp at 1 atm and U at elevated pressures	1	303	1	-0.005222374	0.005691572	0.04372938	10.1016/j.jct.2009.04.002	A
+3-methylnonyl 1,2-benzenedioate	pure	10.1016/j.jct.2009.12.002	Numerical integration with Cp at 1 atm and U at elevated pressures	1	313	1	-0.005038237	0.002590169	0.04470269	10.1016/j.jct.2009.04.002	A
+3-methylnonyl 1,2-benzenedioate	pure	10.1016/j.jct.2009.12.002	Numerical integration with Cp at 1 atm and U at elevated pressures	1	323	1	-0.004998286	-0.0006676418	0.04578543	10.1016/j.jct.2009.04.002	A
+3-methylnonyl 1,2-benzenedioate	pure	10.1016/j.jct.2009.12.002	Numerical integration with Cp at 1 atm and U at elevated pressures	1	333	1	-0.004841061	-0.004075452	0.04697759	10.1016/j.jct.2009.04.002	A
+3-methylnonyl 1,2-benzenedioate	pure	10.1016/j.jct.2009.12.002	Numerical integration with Cp at 1 atm and U at elevated pressures	1	343	1	-0.004879574	-0.007627157	0.04827919	10.1016/j.jct.2009.04.002	A
+3-methylnonyl 1,2-benzenedioate	pure	10.1016/j.jct.2009.12.002	Numerical integration with Cp at 1 atm and U at elevated pressures	1	353	1	-0.004783705	-0.01132061	0.04969021	10.1016/j.jct.2009.04.002	A
+3-methylnonyl 1,2-benzenedioate	pure	10.1016/j.jct.2009.12.002	Numerical integration with Cp at 1 atm and U at elevated pressures	1	363	1	-0.004652641	-0.01515007	0.05121065	10.1016/j.jct.2009.04.002	A
+3-methylnonyl 1,2-benzenedioate	pure	10.1016/j.jct.2009.12.002	Numerical integration with Cp at 1 atm and U at elevated pressures	1	373	1	-0.00459705	-0.01911187	0.05284053	10.1016/j.jct.2009.04.002	A
+3-methylnonyl 1,2-benzenedioate	pure	10.1016/j.jct.2009.12.002	Numerical integration with Cp at 1 atm and U at elevated pressures	1	383	1	-0.004399773	-0.02320408	0.05457983	10.1016/j.jct.2009.04.002	A
+3-methylnonyl 1,2-benzenedioate	pure	10.1016/j.jct.2009.12.002	Numerical integration with Cp at 1 atm and U at elevated pressures	1	393	1	-0.004417512	-0.0274271	0.05642856	10.1016/j.jct.2009.04.002	A
+3-methylnonyl 1,2-benzenedioate	pure	10.1016/j.jct.2009.12.002	Numerical integration with Cp at 1 atm and U at elevated pressures	1	293	1	-0.005179079	0.01208812	0.04146215	10.1021/je1001413	A
+3-methylnonyl 1,2-benzenedioate	pure	10.1016/j.jct.2009.12.002	Numerical integration with Cp at 1 atm and U at elevated pressures	1	303	1	-0.005222374	0.01060189	0.04246995	10.1021/je1001413	A
+3-methylnonyl 1,2-benzenedioate	pure	10.1016/j.jct.2009.12.002	Numerical integration with Cp at 1 atm and U at elevated pressures	1	313	1	-0.005038237	0.009013246	0.0435805	10.1021/je1001413	A
+3-methylnonyl 1,2-benzenedioate	pure	10.1016/j.jct.2009.12.002	Numerical integration with Cp at 1 atm and U at elevated pressures	1	323	1	-0.004998286	0.007323886	0.04479378	10.1021/je1001413	A
+3-methylnonyl 1,2-benzenedioate	pure	10.1016/j.jct.2009.12.002	Numerical integration with Cp at 1 atm and U at elevated pressures	1	333	1	-0.004841061	0.005540383	0.04610979	10.1021/je1001413	A
+3-methylnonyl 1,2-benzenedioate	pure	10.1016/j.jct.2009.12.002	Numerical integration with Cp at 1 atm and U at elevated pressures	1	343	1	-0.004879574	0.00366477	0.04752854	10.1021/je1001413	A
+3-methylnonyl 1,2-benzenedioate	pure	10.1016/j.jct.2009.12.002	Numerical integration with Cp at 1 atm and U at elevated pressures	1	353	1	-0.004783705	0.001702232	0.04905003	10.1021/je1001413	A
+3-methylnonyl 1,2-benzenedioate	pure	10.1016/j.jct.2009.12.002	Numerical integration with Cp at 1 atm and U at elevated pressures	1	363	1	-0.004652641	-0.0003449333	0.05067425	10.1021/je1001413	A
+3-methylnonyl 1,2-benzenedioate	pure	10.1016/j.jct.2009.12.002	Numerical integration with Cp at 1 atm and U at elevated pressures	1	303	1	-0.005222374	0.003600214	0.04180233	10.1021/je600562n	A
+3-methylnonyl 1,2-benzenedioate	pure	10.1016/j.jct.2009.12.002	Numerical integration with Cp at 1 atm and U at elevated pressures	1	313	1	-0.005038237	0.004334253	0.04174039	10.1021/je600562n	A
+3-methylnonyl 1,2-benzenedioate	pure	10.1016/j.jct.2009.12.002	Numerical integration with Cp at 1 atm and U at elevated pressures	1	323	1	-0.004998286	0.005093636	0.04186698	10.1021/je600562n	A
+3-methylnonyl 1,2-benzenedioate	pure	10.1016/j.jct.2009.12.002	Numerical integration with Cp at 1 atm and U at elevated pressures	1	333	1	-0.004841061	0.005878388	0.04218208	10.1021/je600562n	A
+3-methylnonyl 1,2-benzenedioate	pure	10.1016/j.jct.2009.12.002	Numerical integration with Cp at 1 atm and U at elevated pressures	1	343	1	-0.004879574	0.006685493	0.04268569	10.1021/je600562n	A
+3-methylnonyl 1,2-benzenedioate	pure	10.1016/j.jct.2009.12.002	Numerical integration with Cp at 1 atm and U at elevated pressures	1	353	1	-0.004783705	0.007515906	0.04337783	10.1021/je600562n	A
+3-methylnonyl 1,2-benzenedioate	pure	10.1016/j.jct.2009.12.002	Numerical integration with Cp at 1 atm and U at elevated pressures	1	363	1	-0.004652641	0.008366365	0.04425848	10.1021/je600562n	A
+3-methylnonyl 1,2-benzenedioate	pure	10.1016/j.jct.2009.12.002	Numerical integration with Cp at 1 atm and U at elevated pressures	1	373	1	-0.00459705	0.009235331	0.04532766	10.1021/je600562n	A
+3-methylnonyl 1,2-benzenedioate	pure	10.1016/j.jct.2009.12.002	Numerical integration with Cp at 1 atm and U at elevated pressures	1	383	1	-0.004399773	0.01012161	0.04658535	10.1021/je600562n	A
+3-methylnonyl 1,2-benzenedioate	pure	10.1016/j.jct.2009.12.002	Numerical integration with Cp at 1 atm and U at elevated pressures	1	393	1	-0.004417512	0.01102447	0.04803156	10.1021/je600562n	A
+3-methylnonyl 1,2-benzenedioate	pure	10.1016/j.jct.2009.12.002	Numerical integration with Cp at 1 atm and U at elevated pressures	1	403	1	-0.004194563	0.01194297	0.04966628	10.1021/je600562n	A
+3-methylnonyl 1,2-benzenedioate	pure	10.1016/j.jct.2009.12.002	Numerical integration with Cp at 1 atm and U at elevated pressures	1	413	1	-0.00399549	0.01287506	0.05148953	10.1021/je600562n	A
+2,6,10,15,19,23-hexamethyltetracosane	pure	10.1016/j.jct.2012.01.011	Flow calorimetry	1	293	1	-0.05234541	-0.03199703	0.06264377	10.1007/s10765-006-0053-2	A
+2,6,10,15,19,23-hexamethyltetracosane	pure	10.1016/j.jct.2012.01.011	Flow calorimetry	1	313	1	-0.03962095	-0.03436464	0.06932459	10.1007/s10765-006-0053-2	A
+2,6,10,15,19,23-hexamethyltetracosane	pure	10.1016/j.jct.2012.01.011	Flow calorimetry	1	333	1	-0.04999277	-0.03633066	0.08611541	10.1007/s10765-006-0053-2	A
+2,6,10,15,19,23-hexamethyltetracosane	pure	10.1016/j.jct.2012.01.011	Flow calorimetry	1	313	1	-0.03962095	-0.0159736	0.07196783	10.1016/j.jct.2009.07.013	A
+2,6,10,15,19,23-hexamethyltetracosane	pure	10.1016/j.jct.2012.01.011	Flow calorimetry	1	333	1	-0.04999277	-0.01671206	0.07971677	10.1016/j.jct.2009.07.013	A
+2,6,10,15,19,23-hexamethyltetracosane	pure	10.1016/j.jct.2012.01.011	Flow calorimetry	1	353	1	-0.0698818	-0.01759067	0.08800365	10.1016/j.jct.2009.07.013	A
+2,6,10,15,19,23-hexamethyltetracosane	pure	10.1016/j.jct.2012.01.011	Flow calorimetry	1	293	1	-0.05234541	-0.008033604	0.06453167	10.1021/je049580w	A
+2,6,10,15,19,23-hexamethyltetracosane	pure	10.1016/j.jct.2012.01.011	Flow calorimetry	1	313	1	-0.03962095	-0.0111851	0.07174191	10.1021/je049580w	A
+2,6,10,15,19,23-hexamethyltetracosane	pure	10.1016/j.jct.2012.01.011	Flow calorimetry	1	333	1	-0.04999277	-0.01448689	0.07950059	10.1021/je049580w	A
+2,6,10,15,19,23-hexamethyltetracosane	pure	10.1016/j.jct.2012.01.011	Flow calorimetry	1	353	1	-0.0698818	-0.01820246	0.08780771	10.1021/je049580w	A
+2,6,10,15,19,23-hexamethyltetracosane	pure	10.1016/j.jct.2012.01.011	Flow calorimetry	1	353	1	-0.0698818	0.002628222	0.09144487	10.1021/je5008789	A
+2,6,10,15,19,23-hexamethyltetracosane	pure	10.1016/j.jct.2012.01.011	Flow calorimetry	1	313	1	-0.03962095	-0.0199663	0.07306051	10.1021/je800894y	A
+2,6,10,15,19,23-hexamethyltetracosane	pure	10.1016/j.jct.2012.01.011	Flow calorimetry	1	333	1	-0.04999277	-0.02096744	0.08203042	10.1021/je800894y	A
+2,6,10,15,19,23-hexamethyltetracosane	pure	10.1016/j.jct.2012.01.011	Flow calorimetry	1	353	1	-0.0698818	-0.0221554	0.09060714	10.1021/je800894y	A
+bis(2-ethylhexyl) decanedioate	pure	10.1016/j.jct.2012.01.011	Flow calorimetry	1	293	1	-0.03083585	-0.01430064	0.05700957	10.1016/j.jct.2011.07.005	A
+bis(2-ethylhexyl) decanedioate	pure	10.1016/j.jct.2012.01.011	Flow calorimetry	1	313	1	-0.0329865	-0.01558298	0.06367547	10.1016/j.jct.2011.07.005	A
+bis(2-ethylhexyl) decanedioate	pure	10.1016/j.jct.2012.01.011	Flow calorimetry	1	333	1	-0.02441974	-0.01697775	0.07086244	10.1016/j.jct.2011.07.005	A
+bis(2-ethylhexyl) decanedioate	pure	10.1016/j.jct.2012.01.011	Flow calorimetry	1	353	1	-0.01810727	-0.01841478	0.07857048	10.1016/j.jct.2011.07.005	A
+ethanol	pure	10.1016/j.jct.2011.06.019	Flow calorimetry	1	293	1	-0.1783694	-0.04840449	0.09919551	10.1016/j.fluid.2005.05.023	A
+ethanol	pure	10.1016/j.jct.2011.06.019	Flow calorimetry	1	313	1	-0.1906636	-0.06808252	0.1128174	10.1016/j.fluid.2005.05.023	A
+ethanol	pure	10.1016/j.jct.2011.06.019	Flow calorimetry	1	333	1	-0.2158374	-0.0874463	0.1285114	10.1016/j.fluid.2005.05.023	A
+ethanol	pure	10.1016/j.jct.2011.06.019	Flow calorimetry	1	293	1	-0.1783694	-0.05754544	0.09824214	10.1016/j.fluid.2011.06.011	A
+ethanol	pure	10.1016/j.jct.2011.06.019	Flow calorimetry	1	313	1	-0.1906636	-0.06039561	0.1121487	10.1016/j.fluid.2011.06.011	A
+ethanol	pure	10.1016/j.jct.2011.06.019	Flow calorimetry	1	293	1	-0.1783694	-0.04840449	0.09919551	10.1016/j.jct.2005.03.016	A
+ethanol	pure	10.1016/j.jct.2011.06.019	Flow calorimetry	1	313	1	-0.1906636	-0.06808252	0.1128174	10.1016/j.jct.2005.03.016	A
+ethanol	pure	10.1016/j.jct.2011.06.019	Flow calorimetry	1	333	1	-0.2158374	-0.0874463	0.1285114	10.1016/j.jct.2005.03.016	A
+ethanol	pure	10.1016/j.jct.2011.06.019	Flow calorimetry	1	293	1	-0.1783694	-0.04990007	0.09965848	10.1016/j.jct.2010.03.022	A
+ethanol	pure	10.1016/j.jct.2011.06.019	Flow calorimetry	1	313	1	-0.1906636	-0.06168687	0.1135294	10.1016/j.jct.2010.03.022	A
+ethanol	pure	10.1016/j.jct.2011.06.019	Flow calorimetry	1	333	1	-0.2158374	-0.07280793	0.133738	10.1016/j.jct.2010.03.022	A
+ethanol	pure	10.1016/j.jct.2011.06.019	Flow calorimetry	1	273	1	-0.1375547	-0.01678759	0.07828745	10.1016/j.jct.2010.08.010	A
+ethanol	pure	10.1016/j.jct.2011.06.019	Flow calorimetry	1	293	1	-0.1783694	-0.0453717	0.08739985	10.1016/j.jct.2010.08.010	A
+ethanol	pure	10.1016/j.jct.2011.06.019	Flow calorimetry	1	313	1	-0.1906636	-0.07603054	0.1035187	10.1016/j.jct.2010.08.010	A
+ethanol	pure	10.1016/j.jct.2011.06.019	Flow calorimetry	1	333	1	-0.2158374	-0.1068423	0.1266439	10.1016/j.jct.2010.08.010	A
+ethanol	pure	10.1016/j.jct.2011.06.019	Flow calorimetry	1	293	1	-0.1783694	-0.04214822	0.1036317	10.1016/j.jct.2011.10.023	A
+ethanol	pure	10.1016/j.jct.2011.06.019	Flow calorimetry	1	313	1	-0.1906636	-0.06297684	0.1173267	10.1016/j.jct.2011.10.023	A
+ethanol	pure	10.1016/j.jct.2011.06.019	Flow calorimetry	1	333	1	-0.2158374	-0.08364732	0.1328503	10.1016/j.jct.2011.10.023	A
+ethanol	pure	10.1016/j.jct.2011.06.019	Flow calorimetry	1	293	1	-0.1783694	-0.05584097	0.101207	10.1016/j.jct.2013.09.024	A
+ethanol	pure	10.1016/j.jct.2011.06.019	Flow calorimetry	1	313	1	-0.1906636	-0.05858471	0.1147952	10.1016/j.jct.2013.09.024	A
+ethanol	pure	10.1016/j.jct.2011.06.019	Flow calorimetry	1	293	1	-0.1783694	-0.04883949	0.09630661	10.1016/j.jct.2016.04.014	A
+ethanol	pure	10.1016/j.jct.2011.06.019	Flow calorimetry	1	313	1	-0.1906636	-0.07174373	0.1106951	10.1016/j.jct.2016.04.014	A
+ethanol	pure	10.1016/j.jct.2011.06.019	Flow calorimetry	1	333	1	-0.2158374	-0.09445756	0.1281896	10.1016/j.jct.2016.04.014	A
+ethanol	pure	10.1016/j.jct.2011.06.019	Flow calorimetry	1	293	1	-0.1783694	-0.04921706	0.1018064	10.1021/je100581m	A
+ethanol	pure	10.1016/j.jct.2011.06.019	Flow calorimetry	1	313	1	-0.1906636	-0.05154368	0.115406	10.1021/je100581m	A
+ethanol	pure	10.1016/j.jct.2011.06.019	Flow calorimetry	1	293	1	-0.1783694	-0.0344842	0.09895341	10.1021/je900414p	A
+ethanol	pure	10.1016/j.jct.2011.06.019	Flow calorimetry	1	313	1	-0.1906636	-0.05698058	0.1124772	10.1021/je900414p	A
+ethanol	pure	10.1016/j.jct.2011.06.019	Flow calorimetry	1	333	1	-0.2158374	-0.07952104	0.1281798	10.1021/je900414p	A
+heptane	pure	10.1016/j.jct.2011.06.019	Flow calorimetry	1	313	1	-0.2794425	-0.02277265	0.1423472	10.1007/s10765-012-1373-z	B
+heptane	pure	10.1016/j.jct.2011.06.019	Flow calorimetry	1	333	1	-0.2721113	-0.02624731	0.1552087	10.1007/s10765-012-1373-z	B
+heptane	pure	10.1016/j.jct.2011.06.019	Flow calorimetry	1	293	1	-0.2344628	-0.09811493	0.1315543	10.1016/j.fluid.2016.09.021	B
+heptane	pure	10.1016/j.jct.2011.06.019	Flow calorimetry	1	313	1	-0.2794425	-0.1132454	0.1559235	10.1016/j.fluid.2016.09.021	B
+heptane	pure	10.1016/j.jct.2011.06.019	Flow calorimetry	1	333	1	-0.2721113	-0.129812	0.182496	10.1016/j.fluid.2016.09.021	B
+heptane	pure	10.1016/j.jct.2011.06.019	Flow calorimetry	1	273	1	-0.2186823	-0.05555779	0.1029141	10.1016/j.jct.2008.02.020	B
+heptane	pure	10.1016/j.jct.2011.06.019	Flow calorimetry	1	293	1	-0.2344628	-0.06614119	0.1211379	10.1016/j.jct.2008.02.020	B
+heptane	pure	10.1016/j.jct.2011.06.019	Flow calorimetry	1	313	1	-0.2794425	-0.0780735	0.1429131	10.1016/j.jct.2008.02.020	B
+heptane	pure	10.1016/j.jct.2011.06.019	Flow calorimetry	1	333	1	-0.2721113	-0.09109738	0.16824	10.1016/j.jct.2008.02.020	B
+heptane	pure	10.1016/j.jct.2011.06.019	Flow calorimetry	1	313	1	-0.2794425	-0.05541037	0.1422736	10.1016/j.jct.2013.05.051	B
+heptane	pure	10.1016/j.jct.2011.06.019	Flow calorimetry	1	333	1	-0.2721113	-0.06295112	0.1609882	10.1016/j.jct.2013.05.051	B
+heptane	pure	10.1016/j.jct.2011.06.019	Flow calorimetry	1	293	1	-0.2344628	-0.07016698	0.1148761	10.1016/j.jct.2016.04.014	B
+heptane	pure	10.1016/j.jct.2011.06.019	Flow calorimetry	1	313	1	-0.2794425	-0.08075883	0.1376035	10.1016/j.jct.2016.04.014	B
+heptane	pure	10.1016/j.jct.2011.06.019	Flow calorimetry	1	333	1	-0.2721113	-0.09220428	0.1631116	10.1016/j.jct.2016.04.014	B
+heptane	pure	10.1016/j.jct.2011.06.019	Flow calorimetry	1	293	1	-0.2344628	-0.04820937	0.1253298	10.1016/j.tca.2015.06.017	B
+heptane	pure	10.1016/j.jct.2011.06.019	Flow calorimetry	1	313	1	-0.2794425	-0.08764524	0.1435604	10.1016/j.tca.2015.06.017	B
+heptane	pure	10.1016/j.jct.2011.06.019	Flow calorimetry	1	293	1	-0.2344628	-0.06656795	0.121014	10.1021/acs.jced.5b00152	B
+heptane	pure	10.1016/j.jct.2011.06.019	Flow calorimetry	1	313	1	-0.2794425	-0.0723415	0.1409131	10.1021/acs.jced.5b00152	B
+heptane	pure	10.1016/j.jct.2011.06.019	Flow calorimetry	1	333	1	-0.2721113	-0.07824444	0.1635337	10.1021/acs.jced.5b00152	B
+heptane	pure	10.1016/j.jct.2011.06.019	Flow calorimetry	1	293	1	-0.2344628	-0.08809503	0.1193302	10.1021/je034056v	B
+heptane	pure	10.1016/j.jct.2011.06.019	Flow calorimetry	1	313	1	-0.2794425	-0.07826726	0.1398399	10.1021/je034056v	B
+heptane	pure	10.1016/j.jct.2011.06.019	Flow calorimetry	1	333	1	-0.2721113	-0.06595879	0.1647252	10.1021/je034056v	B
+heptane	pure	10.1016/j.jct.2011.06.019	Flow calorimetry	1	293	1	-0.2344628	-0.08108617	0.1203241	10.1021/je049580w	B
+heptane	pure	10.1016/j.jct.2011.06.019	Flow calorimetry	1	313	1	-0.2794425	-0.08349936	0.1409215	10.1021/je049580w	B
+heptane	pure	10.1016/j.jct.2011.06.019	Flow calorimetry	1	333	1	-0.2721113	-0.08540067	0.1647236	10.1021/je049580w	B
+heptane	pure	10.1016/j.jct.2011.06.019	Flow calorimetry	1	293	1	-0.2344628	-0.05031831	0.1232122	10.1021/je5010214	B
+heptane	pure	10.1016/j.jct.2011.06.019	Flow calorimetry	1	313	1	-0.2794425	-0.06965558	0.1431442	10.1021/je5010214	B
+heptane	pure	10.1016/j.jct.2011.06.019	Flow calorimetry	1	333	1	-0.2721113	-0.09136247	0.1652089	10.1021/je5010214	B
+1-pentanamine	pure	10.1016/j.jct.2012.09.016	Small sample (50 mg) DSC	0	313	1	-0.02920556	-0.0561716	0.08646714	10.1016/j.jct.2008.01.006	A
+1-pentanamine	pure	10.1016/j.jct.2012.09.016	Small sample (50 mg) DSC	0	323	1	-0.0332264	-0.03301869	0.09192252	10.1016/j.jct.2008.01.006	A
+1-pentanamine	pure	10.1016/j.jct.2012.09.016	Small sample (50 mg) DSC	0	333	1	-0.03718616	-0.007303779	0.09756469	10.1016/j.jct.2008.01.006	A
+1-pentanamine	pure	10.1016/j.jct.2012.09.016	Small sample (50 mg) DSC	0	343	1	-0.04015977	0.02098757	0.1033937	10.1016/j.jct.2008.01.006	A
+1-pentanamine	pure	10.1016/j.jct.2012.09.016	Small sample (50 mg) DSC	0	353	1	-0.04237026	0.05179034	0.1094094	10.1016/j.jct.2008.01.006	A
+1-pentanamine	pure	10.1016/j.jct.2012.09.016	Small sample (50 mg) DSC	0	313	1	-0.02920556	-0.01876079	0.08827389	10.1016/j.jct.2012.09.016	A
+1-pentanamine	pure	10.1016/j.jct.2012.09.016	Small sample (50 mg) DSC	0	323	1	-0.0332264	-0.02382501	0.09405898	10.1016/j.jct.2012.09.016	A
+1-pentanamine	pure	10.1016/j.jct.2012.09.016	Small sample (50 mg) DSC	0	333	1	-0.03718616	-0.02929914	0.09997708	10.1016/j.jct.2012.09.016	A
+1-pentanamine	pure	10.1016/j.jct.2012.09.016	Small sample (50 mg) DSC	0	343	1	-0.04015977	-0.03517634	0.1060282	10.1016/j.jct.2012.09.016	A
+1-pentanamine	pure	10.1016/j.jct.2012.09.016	Small sample (50 mg) DSC	0	353	1	-0.04237026	-0.0414484	0.1122123	10.1016/j.jct.2012.09.016	A
+1-pentanamine	pure	10.1016/j.jct.2012.09.016	Small sample (50 mg) DSC	0	363	1	-0.02793504	-0.04276947	0.1072701	10.1016/j.jct.2012.09.016	A
+1-pentanamine	pure	10.1016/j.jct.2012.09.016	Small sample (50 mg) DSC	0	373	1	-0.03210806	-0.04950397	0.1131824	10.1016/j.jct.2012.09.016	A
+1-pentanamine	pure	10.1016/j.jct.2012.09.016	Small sample (50 mg) DSC	0	383	1	-0.03725891	-0.05660914	0.1192278	10.1016/j.jct.2012.09.016	A
+1-pentanamine	pure	10.1016/j.jct.2012.09.016	Small sample (50 mg) DSC	0	393	1	-0.04225047	-0.06407324	0.1254062	10.1016/j.jct.2012.09.016	A
+1-pentanamine	pure	10.1016/j.jct.2012.09.016	Small sample (50 mg) DSC	0	403	1	-0.04811805	-0.07186113	0.1317175	10.1016/j.jct.2012.09.016	A
+1-hexanamine	pure	10.1016/j.jct.2012.09.016	Small sample (50 mg) DSC	0	313	1	-0.02933303	-0.04674552	0.08099	10.1016/j.jct.2008.01.006	A
+1-hexanamine	pure	10.1016/j.jct.2012.09.016	Small sample (50 mg) DSC	0	323	1	-0.02829473	-0.02610726	0.08588797	10.1016/j.jct.2008.01.006	A
+1-hexanamine	pure	10.1016/j.jct.2012.09.016	Small sample (50 mg) DSC	0	333	1	-0.02801022	-0.003222427	0.09097089	10.1016/j.jct.2008.01.006	A
+1-hexanamine	pure	10.1016/j.jct.2012.09.016	Small sample (50 mg) DSC	0	343	1	-0.02866769	0.02188238	0.09623878	10.1016/j.jct.2008.01.006	A
+1-hexanamine	pure	10.1016/j.jct.2012.09.016	Small sample (50 mg) DSC	0	353	1	-0.03045178	0.0491271	0.1016916	10.1016/j.jct.2008.01.006	A
+1-hexanamine	pure	10.1016/j.jct.2012.09.016	Small sample (50 mg) DSC	0	313	1	-0.02933303	-0.01343984	0.08261757	10.1016/j.jct.2012.09.016	A
+1-hexanamine	pure	10.1016/j.jct.2012.09.016	Small sample (50 mg) DSC	0	323	1	-0.02829473	-0.01858074	0.08787156	10.1016/j.jct.2012.09.016	A
+1-hexanamine	pure	10.1016/j.jct.2012.09.016	Small sample (50 mg) DSC	0	333	1	-0.02801022	-0.02414832	0.09329102	10.1016/j.jct.2012.09.016	A
+1-hexanamine	pure	10.1016/j.jct.2012.09.016	Small sample (50 mg) DSC	0	343	1	-0.02866769	-0.03013218	0.09887596	10.1016/j.jct.2012.09.016	A
+1-hexanamine	pure	10.1016/j.jct.2012.09.016	Small sample (50 mg) DSC	0	353	1	-0.03045178	-0.03652504	0.1046264	10.1016/j.jct.2012.09.016	A
+1-hexanamine	pure	10.1016/j.jct.2012.09.016	Small sample (50 mg) DSC	0	363	1	-0.03294257	-0.04331675	0.1105423	10.1016/j.jct.2012.09.016	A
+1-hexanamine	pure	10.1016/j.jct.2012.09.016	Small sample (50 mg) DSC	0	373	1	-0.03649908	-0.05049662	0.1166237	10.1016/j.jct.2012.09.016	A
+1-hexanamine	pure	10.1016/j.jct.2012.09.016	Small sample (50 mg) DSC	0	383	1	-0.02685079	-0.05180538	0.1111412	10.1016/j.jct.2012.09.016	A
+1-hexanamine	pure	10.1016/j.jct.2012.09.016	Small sample (50 mg) DSC	0	393	1	-0.02750379	-0.05944638	0.1170283	10.1016/j.jct.2012.09.016	A
+1-hexanamine	pure	10.1016/j.jct.2012.09.016	Small sample (50 mg) DSC	0	403	1	-0.02902984	-0.0674229	0.1230808	10.1016/j.jct.2012.09.016	A
+2-methylheptane	pure	10.1016/j.jct.2011.08.012	Flow calorimetry	1	293	1	-0.1913413	-0.07017292	0.1210061	10.1016/j.jct.2011.08.012	B
+2-methylheptane	pure	10.1016/j.jct.2011.08.012	Flow calorimetry	1	313	1	-0.2175572	-0.07829875	0.1364572	10.1016/j.jct.2011.08.012	B
+butan-1-ol	pure	10.1016/j.jct.2011.08.012	Flow calorimetry	1	293	1	-0.07339723	-0.05920547	0.08218379	10.1016/j.fluid.2010.11.020	B
+butan-1-ol	pure	10.1016/j.jct.2011.08.012	Flow calorimetry	1	313	1	-0.0995661	-0.06272673	0.09161588	10.1016/j.fluid.2010.11.020	B
+butan-1-ol	pure	10.1016/j.jct.2011.08.012	Flow calorimetry	1	333	1	-0.1516278	-0.06664254	0.1019515	10.1016/j.fluid.2010.11.020	B
+butan-1-ol	pure	10.1016/j.jct.2011.08.012	Flow calorimetry	1	313	1	-0.0995661	0.03877741	0.09114766	10.1016/j.jct.2006.07.009	B
+butan-1-ol	pure	10.1016/j.jct.2011.08.012	Flow calorimetry	1	333	1	-0.1516278	-0.06727894	0.1015202	10.1016/j.jct.2006.07.009	B
+butan-1-ol	pure	10.1016/j.jct.2011.08.012	Flow calorimetry	1	293	1	-0.07339723	-0.03671378	0.08401449	10.1016/j.jct.2011.10.023	B
+butan-1-ol	pure	10.1016/j.jct.2011.08.012	Flow calorimetry	1	313	1	-0.0995661	-0.05008998	0.09405677	10.1016/j.jct.2011.10.023	B
+butan-1-ol	pure	10.1016/j.jct.2011.08.012	Flow calorimetry	1	333	1	-0.1516278	-0.06417422	0.1055182	10.1016/j.jct.2011.10.023	B
+butan-1-ol	pure	10.1016/j.jct.2011.08.012	Flow calorimetry	1	273	1	-0.05101226	-0.02622927	0.07297323	10.1016/j.jct.2011.08.012	B
+butan-1-ol	pure	10.1016/j.jct.2011.08.012	Flow calorimetry	1	293	1	-0.07339723	-0.03862046	0.08092045	10.1016/j.jct.2011.08.012	B
+butan-1-ol	pure	10.1016/j.jct.2011.08.012	Flow calorimetry	1	313	1	-0.0995661	-0.05154782	0.08942235	10.1016/j.jct.2011.08.012	B
+butan-1-ol	pure	10.1016/j.jct.2011.08.012	Flow calorimetry	1	333	1	-0.1516278	-0.06517907	0.09847891	10.1016/j.jct.2011.08.012	B
+butan-1-ol	pure	10.1016/j.jct.2011.08.012	Flow calorimetry	1	293	1	-0.07339723	-0.051259	0.08389739	10.1021/acs.jced.7b00176	B
+butan-1-ol	pure	10.1016/j.jct.2011.08.012	Flow calorimetry	1	313	1	-0.0995661	-0.05273595	0.09386096	10.1021/acs.jced.7b00176	B
+butan-1-ol	pure	10.1016/j.jct.2011.08.012	Flow calorimetry	1	333	1	-0.1516278	-0.0544427	0.1049859	10.1021/acs.jced.7b00176	B
+butan-1-ol	pure	10.1016/j.jct.2011.08.012	Flow calorimetry	1	293	1	-0.07339723	-0.01545775	0.08138886	10.1021/je5010214	B
+butan-1-ol	pure	10.1016/j.jct.2011.08.012	Flow calorimetry	1	313	1	-0.0995661	-0.04168231	0.09181648	10.1021/je5010214	B
+butan-1-ol	pure	10.1016/j.jct.2011.08.012	Flow calorimetry	1	333	1	-0.1516278	-0.06911238	0.1035253	10.1021/je5010214	B
+butan-1-ol	pure	10.1016/j.jct.2011.08.012	Flow calorimetry	1	313	1	-0.0995661	-0.02498804	0.0902582	10.1021/je700261b	B
+butan-1-ol	pure	10.1016/j.jct.2011.08.012	Flow calorimetry	1	333	1	-0.1516278	-0.06268896	0.1023739	10.1021/je700261b	B
+hex-1-ene	pure	10.1016/j.jct.2012.07.018	Flow calorimetry	1	293	1	-0.3565183	-0.04468643	0.1477011	10.1021/acs.jced.8b00229	B
+hex-1-ene	pure	10.1016/j.jct.2012.07.018	Flow calorimetry	1	313	1	-0.340778	-0.08037215	0.1721633	10.1021/acs.jced.8b00229	B
+hex-1-ene	pure	10.1016/j.jct.2012.07.018	Flow calorimetry	1	273	1	-0.3346348	-0.0867754	0.1192218	10.1021/je301301j	B
+hex-1-ene	pure	10.1016/j.jct.2012.07.018	Flow calorimetry	1	293	1	-0.3565183	-0.09471869	0.1409849	10.1021/je301301j	B
+hex-1-ene	pure	10.1016/j.jct.2012.07.018	Flow calorimetry	1	313	1	-0.340778	-0.1032123	0.1651626	10.1021/je301301j	B
+hex-1-ene	pure	10.1016/j.jct.2012.07.018	Flow calorimetry	1	313	1	-0.340778	-0.0744645	0.1667168	10.1021/je401015e	B
+cyclohexane	pure	10.1016/j.jct.2012.07.018	Flow calorimetry	1	293	1	-0.1712667	-0.04405737	0.1042886	10.1016/j.jct.2010.08.010	B
+cyclohexane	pure	10.1016/j.jct.2012.07.018	Flow calorimetry	1	313	1	-0.2145281	-0.0624668	0.109553	10.1016/j.jct.2010.08.010	B
+cyclohexane	pure	10.1016/j.jct.2012.07.018	Flow calorimetry	1	333	1	-0.2331895	-0.08291998	0.1239086	10.1016/j.jct.2010.08.010	B
+cyclohexane	pure	10.1016/j.jct.2012.07.018	Flow calorimetry	1	293	1	-0.1712667	-0.02924129	0.09893043	10.1016/j.jct.2011.02.008	B
+cyclohexane	pure	10.1016/j.jct.2012.07.018	Flow calorimetry	1	313	1	-0.2145281	-0.06138088	0.1156817	10.1016/j.jct.2011.02.008	B
+cyclohexane	pure	10.1016/j.jct.2012.07.018	Flow calorimetry	1	333	1	-0.2331895	-0.09736145	0.1353477	10.1016/j.jct.2011.02.008	B
+cyclohexane	pure	10.1016/j.jct.2012.07.018	Flow calorimetry	1	293	1	-0.1712667	-0.07097086	0.09582844	10.1016/j.jct.2014.01.020	B
+cyclohexane	pure	10.1016/j.jct.2012.07.018	Flow calorimetry	1	313	1	-0.2145281	-0.07583693	0.1118057	10.1016/j.jct.2014.01.020	B
+cyclohexane	pure	10.1016/j.jct.2012.07.018	Flow calorimetry	1	333	1	-0.2331895	-0.08097694	0.1302591	10.1016/j.jct.2014.01.020	B
+cyclohexane	pure	10.1016/j.jct.2012.07.018	Flow calorimetry	1	333	1	-0.2331895	-0.09052602	0.1376287	10.1021/je0605036	B
+cyclohexane	pure	10.1016/j.jct.2014.01.020	Flow calorimetry	1	293	1	-0.1865476	-0.03222233	0.1089668	10.1016/j.jct.2010.08.010	B
+cyclohexane	pure	10.1016/j.jct.2014.01.020	Flow calorimetry	1	293	1	-0.1865476	-0.0244794	0.09620415	10.1016/j.jct.2011.02.008	B
+cyclohexane	pure	10.1016/j.jct.2014.01.020	Flow calorimetry	1	293	1	-0.1865476	-0.06663582	0.09344083	10.1016/j.jct.2014.01.020	B
+diphenyl ether	pure	10.1016/j.jct.2015.09.028	Flow calorimetry	1	313	1	-0.04001977	-0.00903441	0.05521256	10.1016/j.jct.2012.02.001	A
+diphenyl ether	pure	10.1016/j.jct.2015.09.028	Flow calorimetry	1	333	1	-0.05890606	-0.0274685	0.06073767	10.1016/j.jct.2012.02.001	A
+diphenyl ether	pure	10.1016/j.jct.2015.09.028	Flow calorimetry	1	353	1	-0.05849869	-0.04839004	0.0672907	10.1016/j.jct.2012.02.001	A
+2-methylpropane	pure	10.1016/j.jct.2017.03.033	Flow calorimetry	0	304	1	-0.5112017	-0.3376193	0.3534479	10.1007/s10765-007-0259-y	A
+2-methylpropane	pure	10.1016/j.jct.2017.03.033	Flow calorimetry	0	313	1	-0.4324309	-0.3615223	0.3982767	10.1007/s10765-007-0259-y	A
+2-methylpropane	pure	10.1016/j.jct.2017.03.033	Flow calorimetry	0	314	1	-0.4324309	-0.3645737	0.4035213	10.1007/s10765-007-0259-y	A
+2-methylpropane	pure	10.1016/j.jct.2017.03.033	Flow calorimetry	0	323	1	-0.479228	-0.3847917	0.4532705	10.1007/s10765-007-0259-y	A
+2-methylpropane	pure	10.1016/j.jct.2017.03.033	Flow calorimetry	0	334	1	-0.485061	-0.4112014	0.5189709	10.1007/s10765-007-0259-y	A
+2-methylpropane	pure	10.1016/j.jct.2017.03.033	Flow calorimetry	0	304	1	-0.5112017	-0.2750479	0.3475389	10.1016/j.jct.2005.05.019	A
+2-methylpropane	pure	10.1016/j.jct.2017.03.033	Flow calorimetry	0	313	1	-0.4324309	-0.2705807	0.3689583	10.1016/j.jct.2005.05.019	A
+2-methylpropane	pure	10.1016/j.jct.2017.03.033	Flow calorimetry	0	314	1	-0.4324309	-0.270171	0.3713492	10.1016/j.jct.2005.05.019	A
+2-methylpropane	pure	10.1016/j.jct.2017.03.033	Flow calorimetry	0	323	1	-0.479228	-0.25941	0.393017	10.1016/j.jct.2005.05.019	A
+2-methylpropane	pure	10.1016/j.jct.2017.03.033	Flow calorimetry	0	334	1	-0.485061	-0.2440645	0.4194046	10.1016/j.jct.2005.05.019	A
+2-methylpropane	pure	10.1016/j.jct.2017.03.033	Flow calorimetry	0	344	1	-0.8767631	-0.2245404	0.4419696	10.1016/j.jct.2005.05.019	A
+2-methylpropane	pure	10.1016/j.jct.2017.03.033	Flow calorimetry	0	354	1	-1.036507	-0.2033947	0.4660997	10.1016/j.jct.2005.05.019	A
+butan-2-ol	pure	10.1016/j.jct.2017.03.006	Flow calorimetry	1	313	1	-0.1893096	-0.009056661	0.09656607	10.1016/j.jct.2006.07.009	A
+butan-2-ol	pure	10.1016/j.jct.2017.03.006	Flow calorimetry	1	293	1	-0.1321339	-0.07941789	0.08574337	10.1016/j.jct.2015.05.027	A
+butan-2-ol	pure	10.1016/j.jct.2017.03.006	Flow calorimetry	1	313	1	-0.1893096	-0.08174985	0.09805043	10.1016/j.jct.2015.05.027	A
+butan-2-ol	pure	10.1016/j.jct.2017.03.006	Flow calorimetry	1	293	1	-0.1321339	-0.08455697	0.08567116	10.1016/j.jct.2016.10.009	A
+butan-2-ol	pure	10.1016/j.jct.2017.03.006	Flow calorimetry	1	313	1	-0.1893096	-0.08493738	0.09796939	10.1016/j.jct.2016.10.009	A
+butan-2-ol	pure	10.1016/j.jct.2017.03.006	Flow calorimetry	1	293	1	-0.1321339	-0.07727258	0.08447498	10.1016/j.jct.2017.03.006	A
+butan-2-ol	pure	10.1016/j.jct.2017.03.006	Flow calorimetry	1	313	1	-0.1893096	-0.07682272	0.09482347	10.1016/j.jct.2017.03.006	A
+butan-2-ol	pure	10.1016/j.jct.2017.03.006	Flow calorimetry	1	293	1	-0.1321339	-0.09507846	0.08550107	10.1021/acs.jced.5b00934	A
+butan-2-ol	pure	10.1016/j.jct.2017.03.006	Flow calorimetry	1	313	1	-0.1893096	-0.09509273	0.09845154	10.1021/acs.jced.5b00934	A
+1,2,4-trimethylbenzene	pure	10.1016/j.jct.2017.03.006	Flow calorimetry	1	293	1	-0.1221808	0.01085137	0.06862352	10.1016/j.jct.2017.03.006	A
+1,2,4-trimethylbenzene	pure	10.1016/j.jct.2017.03.006	Flow calorimetry	1	313	1	-0.1007731	0.0129932	0.07611005	10.1016/j.jct.2017.03.006	A
+1,2,4-trimethylbenzene	pure	10.1016/j.jct.2017.03.006	Flow calorimetry	1	333	1	-0.09871465	0.01523753	0.0840615	10.1016/j.jct.2017.03.006	A
+propan-2-ol	pure	10.1016/j.tca.2010.05.012	Large sample (1 g) DSC	0	313	1	-0.08017228	-0.109941	0.1027619	10.1016/j.fluid.2013.08.007	B
+propan-2-ol	pure	10.1016/j.tca.2010.05.012	Large sample (1 g) DSC	0	318	1	-0.06056915	-0.1108827	0.1063474	10.1016/j.fluid.2013.08.007	B
+propan-2-ol	pure	10.1016/j.tca.2010.05.012	Large sample (1 g) DSC	0	323	1	-0.0361024	-0.1119482	0.1100533	10.1016/j.fluid.2013.08.007	B
+propan-2-ol	pure	10.1016/j.tca.2010.05.012	Large sample (1 g) DSC	0	293	1	-0.1003759	-0.07480202	0.09082694	10.1016/j.jct.2012.05.016	B
+propan-2-ol	pure	10.1016/j.tca.2010.05.012	Large sample (1 g) DSC	0	298	1	-0.1027363	-0.07679063	0.09373391	10.1016/j.jct.2012.05.016	B
+propan-2-ol	pure	10.1016/j.tca.2010.05.012	Large sample (1 g) DSC	0	303	1	-0.1017343	-0.07877897	0.09672984	10.1016/j.jct.2012.05.016	B
+propan-2-ol	pure	10.1016/j.tca.2010.05.012	Large sample (1 g) DSC	0	308	1	-0.09297337	-0.08076911	0.09981475	10.1016/j.jct.2012.05.016	B
+propan-2-ol	pure	10.1016/j.tca.2010.05.012	Large sample (1 g) DSC	0	313	1	-0.08017228	-0.08287981	0.1029886	10.1016/j.jct.2012.05.016	B
+propan-2-ol	pure	10.1016/j.tca.2010.05.012	Large sample (1 g) DSC	0	318	1	-0.06056915	-0.08503011	0.1062515	10.1016/j.jct.2012.05.016	B
+propan-2-ol	pure	10.1016/j.tca.2010.05.012	Large sample (1 g) DSC	0	323	1	-0.0361024	-0.08727258	0.1096033	10.1016/j.jct.2012.05.016	B
+propan-2-ol	pure	10.1016/j.tca.2010.05.012	Large sample (1 g) DSC	0	293	1	-0.1003759	-0.08188138	0.09028695	10.1016/j.jct.2018.12.018	B
+propan-2-ol	pure	10.1016/j.tca.2010.05.012	Large sample (1 g) DSC	0	298	1	-0.1027363	-0.08367514	0.09325524	10.1016/j.jct.2018.12.018	B
+propan-2-ol	pure	10.1016/j.tca.2010.05.012	Large sample (1 g) DSC	0	303	1	-0.1017343	-0.08547063	0.09632449	10.1016/j.jct.2018.12.018	B
+propan-2-ol	pure	10.1016/j.tca.2010.05.012	Large sample (1 g) DSC	0	308	1	-0.09297337	-0.08727019	0.09949472	10.1016/j.jct.2018.12.018	B
+propan-2-ol	pure	10.1016/j.tca.2010.05.012	Large sample (1 g) DSC	0	313	1	-0.08017228	-0.08920169	0.1027659	10.1016/j.jct.2018.12.018	B
+propan-2-ol	pure	10.1016/j.tca.2010.05.012	Large sample (1 g) DSC	0	318	1	-0.06056915	-0.09117691	0.1061381	10.1016/j.jct.2018.12.018	B
+propan-2-ol	pure	10.1016/j.tca.2010.05.012	Large sample (1 g) DSC	0	323	1	-0.0361024	-0.09325172	0.1096112	10.1016/j.jct.2018.12.018	B
+propan-2-ol	pure	10.1016/j.tca.2010.05.012	Large sample (1 g) DSC	0	283	1	-0.08965727	-0.06099028	0.0909098	10.1021/je100581m	B
+propan-2-ol	pure	10.1016/j.tca.2010.05.012	Large sample (1 g) DSC	0	288	1	-0.09608379	-0.06130342	0.09217993	10.1021/je100581m	B
+propan-2-ol	pure	10.1016/j.tca.2010.05.012	Large sample (1 g) DSC	0	293	1	-0.1003759	-0.06154889	0.09366267	10.1021/je100581m	B
+propan-2-ol	pure	10.1016/j.tca.2010.05.012	Large sample (1 g) DSC	0	298	1	-0.1027363	-0.06177195	0.09535803	10.1021/je100581m	B
+propan-2-ol	pure	10.1016/j.tca.2010.05.012	Large sample (1 g) DSC	0	303	1	-0.1017343	-0.06198801	0.09726601	10.1021/je100581m	B
+propan-2-ol	pure	10.1016/j.tca.2010.05.012	Large sample (1 g) DSC	0	308	1	-0.09297337	-0.06219845	0.09938661	10.1021/je100581m	B
+propan-2-ol	pure	10.1016/j.tca.2010.05.012	Large sample (1 g) DSC	0	313	1	-0.08017228	-0.06249246	0.1017198	10.1021/je100581m	B
+propan-2-ol	pure	10.1016/j.tca.2010.05.012	Large sample (1 g) DSC	0	318	1	-0.06056915	-0.06280439	0.1042657	10.1021/je100581m	B
+propan-2-ol	pure	10.1016/j.tca.2010.05.012	Large sample (1 g) DSC	0	323	1	-0.0361024	-0.06317047	0.1070241	10.1021/je100581m	B
+methyl decanoate	pure	10.1016/j.tca.2017.02.015	Flow calorimetry	0	314	1	-0.1195921	-0.0216014	0.08564221	10.1021/je300405a	A
+methyl decanoate	pure	10.1016/j.tca.2017.02.015	Flow calorimetry	0	325	1	-0.1309723	-0.02543031	0.09110708	10.1021/je300405a	A
+methyl decanoate	pure	10.1016/j.tca.2017.02.015	Flow calorimetry	0	334	1	-0.1421063	-0.02865932	0.09574852	10.1021/je300405a	A
+methyl decanoate	pure	10.1016/j.tca.2017.02.015	Flow calorimetry	0	335	1	-0.1421063	-0.02906561	0.09627369	10.1021/je300405a	A
+methyl dodecanoate	pure	10.1016/j.tca.2017.02.015	Flow calorimetry	0	314	1	-0.08299225	-0.01336766	0.08147058	10.1016/j.jct.2016.08.027	B
+methyl dodecanoate	pure	10.1016/j.tca.2017.02.015	Flow calorimetry	0	324	1	-0.08294971	-0.02330972	0.08615419	10.1016/j.jct.2016.08.027	B
+methyl dodecanoate	pure	10.1016/j.tca.2017.02.015	Flow calorimetry	0	334	1	-0.1096178	-0.03391646	0.09102673	10.1016/j.jct.2016.08.027	B
+methyl dodecanoate	pure	10.1016/j.tca.2017.02.015	Flow calorimetry	0	314	1	-0.08299225	0.06772052	0.07903231	10.1016/j.tca.2018.03.007	B
+methyl dodecanoate	pure	10.1016/j.tca.2017.02.015	Flow calorimetry	0	324	1	-0.08294971	0.02196025	0.0826117	10.1016/j.tca.2018.03.007	B
+methyl dodecanoate	pure	10.1016/j.tca.2017.02.015	Flow calorimetry	0	334	1	-0.1096178	-0.02710327	0.08705229	10.1016/j.tca.2018.03.007	B
+2,3,3,3-tetrafluoro-1-propene	pure	10.1021/acs.jced.6b00959	Flow calorimetry	0	304	1	-0.9370063	-0.5145196	0.5173057	10.1016/j.jct.2013.01.006	A
+2,3,3,3-tetrafluoro-1-propene	pure	10.1021/acs.jced.6b00959	Flow calorimetry	0	314	1	-1.204976	-0.4924703	0.5725438	10.1016/j.jct.2013.01.006	A
+2,3,3,3-tetrafluoro-1-propene	pure	10.1021/acs.jced.6b00959	Flow calorimetry	0	304	1	-0.9370063	-0.7566198	0.5886772	10.1021/je201030g	A
+2,3,3,3-tetrafluoro-1-propene	pure	10.1021/acs.jced.6b00959	Flow calorimetry	0	314	1	-1.204976	-0.8567465	0.7098854	10.1021/je201030g	A
+2,3,3,3-tetrafluoro-1-propene	pure	10.1021/acs.jced.6b00959	Flow calorimetry	0	304	1	-0.9370063	-0.6934498	0.5849497	10.1021/je3009304	A
+2,3,3,3-tetrafluoro-1-propene	pure	10.1021/acs.jced.6b00959	Flow calorimetry	0	314	1	-1.204976	-0.794072	0.6760288	10.1021/je3009304	A
+ethyl decanoate	pure	10.1021/acs.jced.8b00199	Flow calorimetry	0	294	1	-0.03615295	-0.02503439	0.0751431	10.1021/je300405a	A
+ethyl decanoate	pure	10.1021/acs.jced.8b00199	Flow calorimetry	0	304	1	-0.03966865	-0.02649732	0.07966895	10.1021/je300405a	A
+ethyl decanoate	pure	10.1021/acs.jced.8b00199	Flow calorimetry	0	314	1	-0.04141491	-0.02804304	0.08439807	10.1021/je300405a	A
+ethyl decanoate	pure	10.1021/acs.jced.8b00199	Flow calorimetry	0	324	1	-0.03983633	-0.0296372	0.08928672	10.1021/je300405a	A
+ethyl decanoate	pure	10.1021/acs.jced.8b00199	Flow calorimetry	0	334	1	-0.04064212	-0.03120197	0.09439937	10.1021/je300405a	A
+ethyl decanoate	pure	10.1021/acs.jced.8b00199	Flow calorimetry	0	344	1	-0.03923494	-0.03282937	0.09967209	10.1021/je300405a	A
+ethyl decanoate	pure	10.1021/acs.jced.8b00199	Flow calorimetry	0	354	1	-0.03978344	-0.03453044	0.1051697	10.1021/je300405a	A
+hex-1-ene	pure	10.1021/je301301j	Flow calorimetry	1	293	1	-0.3024988	-0.04158644	0.1425027	10.1021/acs.jced.8b00229	B
+hex-1-ene	pure	10.1021/je301301j	Flow calorimetry	1	313	1	-0.2458477	-0.07599252	0.1661716	10.1021/acs.jced.8b00229	B
+hex-1-ene	pure	10.1021/je301301j	Flow calorimetry	1	293	1	-0.3024988	-0.09244242	0.1359501	10.1021/je301301j	B
+hex-1-ene	pure	10.1021/je301301j	Flow calorimetry	1	313	1	-0.2458477	-0.09837257	0.1592377	10.1021/je301301j	B
+hex-1-ene	pure	10.1021/je301301j	Flow calorimetry	1	313	1	-0.2458477	-0.07350552	0.1629733	10.1021/je401015e	B
+1-ethyl-3-methylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	283	1	0.004507212	-0.002551826	0.03105097	10.1016/j.jct.2009.11.014	B
+1-ethyl-3-methylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	288	1	0.004773474	-0.001912729	0.03142609	10.1016/j.jct.2009.11.014	B
+1-ethyl-3-methylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	293	1	0.004944071	-0.001248639	0.03182094	10.1016/j.jct.2009.11.014	B
+1-ethyl-3-methylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	298	1	0.005086282	-0.0005599686	0.0322355	10.1016/j.jct.2009.11.014	B
+1-ethyl-3-methylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	303	1	0.005143088	0.0001527758	0.03266979	10.1016/j.jct.2009.11.014	B
+1-ethyl-3-methylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	308	1	0.005161783	0.0008890998	0.0331238	10.1016/j.jct.2009.11.014	B
+1-ethyl-3-methylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	313	1	0.005082637	0.001648469	0.03359753	10.1016/j.jct.2009.11.014	B
+1-ethyl-3-methylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	318	1	0.004967255	0.002430312	0.03409097	10.1016/j.jct.2009.11.014	B
+1-ethyl-3-methylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	323	1	0.004771919	0.003234063	0.03460414	10.1016/j.jct.2009.11.014	B
+1-ethyl-3-methylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	288	1	0.004773474	0.01288717	0.03150216	10.1021/je200903m	B
+1-ethyl-3-methylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	293	1	0.004944071	0.009578102	0.03169687	10.1021/je200903m	B
+1-ethyl-3-methylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	298	1	0.005086282	0.006142373	0.03198079	10.1021/je200903m	B
+1-ethyl-3-methylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	303	1	0.005143088	0.002583114	0.03235395	10.1021/je200903m	B
+1-ethyl-3-methylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	308	1	0.005161783	-0.001097003	0.03281634	10.1021/je200903m	B
+1-ethyl-3-methylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	313	1	0.005082637	-0.004895268	0.03336795	10.1021/je200903m	B
+1-ethyl-3-methylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	318	1	0.004967255	-0.008809106	0.03400879	10.1021/je200903m	B
+1-ethyl-3-methylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	323	1	0.004771919	-0.0128362	0.03473886	10.1021/je200903m	B
+1-ethyl-3-methylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	293	1	0.004944071	0.02405583	0.03320102	10.1021/je700205n	B
+1-ethyl-3-methylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	298	1	0.005086282	0.02364939	0.03367535	10.1021/je700205n	B
+1-ethyl-3-methylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	303	1	0.005143088	0.02320402	0.03416086	10.1021/je700205n	B
+1-ethyl-3-methylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	308	1	0.005161783	0.02271982	0.03465754	10.1021/je700205n	B
+1-ethyl-3-methylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	313	1	0.005082637	0.02219758	0.0351654	10.1021/je700205n	B
+1-ethyl-3-methylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	318	1	0.004967255	0.02163783	0.03568443	10.1021/je700205n	B
+1-ethyl-3-methylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	323	1	0.004771919	0.02104147	0.03621464	10.1021/je700205n	B
+1-ethyl-3-methylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	313	1	0.005082637	0.004127447	0.03522412	10.1021/je800224k	B
+1-ethyl-3-methylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	318	1	0.004967255	0.00387453	0.03572047	10.1021/je800224k	B
+1-ethyl-3-methylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	323	1	0.004771919	0.003610521	0.03621837	10.1021/je800224k	B
+1-butyl-3-methylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	298	1	0.002278454	0.002952528	0.03467101	10.1007/s10765-008-0410-4	B
+1-butyl-3-methylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	303	1	0.002141578	0.003042959	0.03554166	10.1007/s10765-008-0410-4	B
+1-butyl-3-methylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	308	1	0.002137404	0.003133719	0.0364187	10.1007/s10765-008-0410-4	B
+1-butyl-3-methylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	313	1	0.002403301	0.003224684	0.03730214	10.1007/s10765-008-0410-4	B
+1-butyl-3-methylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	318	1	0.002796194	0.003315879	0.03819198	10.1007/s10765-008-0410-4	B
+1-butyl-3-methylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	323	1	0.003387981	0.00340718	0.03908821	10.1007/s10765-008-0410-4	B
+1-butyl-3-methylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	293	1	0.002647916	0.01674083	0.03663255	10.1007/s10765-006-0020-y	B
+1-butyl-3-methylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	298	1	0.002278454	0.01711587	0.03737699	10.1007/s10765-006-0020-y	B
+1-butyl-3-methylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	303	1	0.002141578	0.01748811	0.03824805	10.1007/s10765-006-0020-y	B
+1-butyl-3-methylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	308	1	0.002137404	0.01785734	0.03924575	10.1007/s10765-006-0020-y	B
+1-butyl-3-methylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	313	1	0.002403301	0.01822294	0.04037008	10.1007/s10765-006-0020-y	B
+1-butyl-3-methylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	318	1	0.002796194	0.01858513	0.04162105	10.1007/s10765-006-0020-y	B
+1-butyl-3-methylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	323	1	0.003387981	0.0189433	0.04299864	10.1007/s10765-006-0020-y	B
+1-butyl-3-methylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	313	1	0.002403301	0.00396443	0.03705608	10.1016/j.fluid.2007.11.005	B
+1-butyl-3-methylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	318	1	0.002796194	0.003273157	0.03757745	10.1016/j.fluid.2007.11.005	B
+1-butyl-3-methylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	323	1	0.003387981	0.002557935	0.03810292	10.1016/j.fluid.2007.11.005	B
+1-butyl-3-methylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	283	1	0.003952767	-0.001020373	0.0348356	10.1016/j.jct.2009.11.014	B
+1-butyl-3-methylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	288	1	0.003199088	3.001644e-05	0.03528355	10.1016/j.jct.2009.11.014	B
+1-butyl-3-methylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	293	1	0.002647916	0.001118418	0.03574767	10.1016/j.jct.2009.11.014	B
+1-butyl-3-methylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	298	1	0.002278454	0.00224418	0.03622797	10.1016/j.jct.2009.11.014	B
+1-butyl-3-methylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	303	1	0.002141578	0.003406618	0.03672445	10.1016/j.jct.2009.11.014	B
+1-butyl-3-methylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	308	1	0.002137404	0.004605012	0.0372371	10.1016/j.jct.2009.11.014	B
+1-butyl-3-methylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	313	1	0.002403301	0.005838469	0.03776592	10.1016/j.jct.2009.11.014	B
+1-butyl-3-methylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	318	1	0.002796194	0.007106282	0.03831092	10.1016/j.jct.2009.11.014	B
+1-butyl-3-methylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	323	1	0.003387981	0.008407433	0.0388721	10.1016/j.jct.2009.11.014	B
+1-butyl-3-methylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	298	1	0.002278454	0.0257488	0.0358319	10.1021/je049534w	B
+1-butyl-3-methylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	303	1	0.002141578	0.02630174	0.03614324	10.1021/je049534w	B
+1-butyl-3-methylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	308	1	0.002137404	0.02684883	0.03646131	10.1021/je049534w	B
+1-butyl-3-methylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	313	1	0.002403301	0.02738909	0.03678612	10.1021/je049534w	B
+1-butyl-3-methylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	318	1	0.002796194	0.0279228	0.03711767	10.1021/je049534w	B
+1-butyl-3-methylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	323	1	0.003387981	0.02844898	0.03745596	10.1021/je049534w	B
+1-butyl-3-methylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	283	1	0.003952767	-0.001081757	0.03592346	10.1021/je1007907	B
+1-butyl-3-methylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	288	1	0.003199088	-0.001030202	0.03647299	10.1021/je1007907	B
+1-butyl-3-methylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	293	1	0.002647916	-0.0009761221	0.03702509	10.1021/je1007907	B
+1-butyl-3-methylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	298	1	0.002278454	-0.0009195547	0.03757974	10.1021/je1007907	B
+1-butyl-3-methylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	303	1	0.002141578	-0.0008605488	0.03813696	10.1021/je1007907	B
+1-butyl-3-methylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	308	1	0.002137404	-0.0007991523	0.03869674	10.1021/je1007907	B
+1-butyl-3-methylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	313	1	0.002403301	-0.0007353954	0.03925908	10.1021/je1007907	B
+1-butyl-3-methylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	318	1	0.002796194	-0.0006693476	0.03982398	10.1021/je1007907	B
+1-butyl-3-methylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	323	1	0.003387981	-0.000601044	0.04039144	10.1021/je1007907	B
+1-butyl-3-methylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	293	1	0.002647916	0.0175169	0.0328535	10.1021/je700224j	B
+1-butyl-3-methylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	298	1	0.002278454	0.01555868	0.03337327	10.1021/je700224j	B
+1-butyl-3-methylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	303	1	0.002141578	0.01351708	0.03389578	10.1021/je700224j	B
+1-butyl-3-methylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	308	1	0.002137404	0.01139382	0.03442103	10.1021/je700224j	B
+1-butyl-3-methylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	313	1	0.002403301	0.009190357	0.03494902	10.1021/je700224j	B
+1-butyl-3-methylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	318	1	0.002796194	0.006908668	0.03547974	10.1021/je700224j	B
+1-butyl-3-methylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	323	1	0.003387981	0.004550255	0.03601321	10.1021/je700224j	B
+1-butyl-3-methylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	283	1	0.003952767	0.002002448	0.03667055	10.1021/je700370z	B
+1-butyl-3-methylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	288	1	0.003199088	0.001411145	0.03732272	10.1021/je700370z	B
+1-butyl-3-methylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	293	1	0.002647916	0.0007968908	0.03797355	10.1021/je700370z	B
+1-butyl-3-methylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	298	1	0.002278454	0.0001600426	0.03862305	10.1021/je700370z	B
+1-butyl-3-methylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	303	1	0.002141578	-0.0004990231	0.03927121	10.1021/je700370z	B
+1-butyl-3-methylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	308	1	0.002137404	-0.001179933	0.03991804	10.1021/je700370z	B
+1-butyl-3-methylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	313	1	0.002403301	-0.001882268	0.04056354	10.1021/je700370z	B
+1-butyl-3-methylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	318	1	0.002796194	-0.002605668	0.0412077	10.1021/je700370z	B
+1-butyl-3-methylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	323	1	0.003387981	-0.003349685	0.04185053	10.1021/je700370z	B
+1-hexyl-3-methylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	293	1	0.004759937	0.007427812	0.03899289	10.1007/s10765-012-1233-x	B
+1-hexyl-3-methylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	298	1	0.004521355	0.007614788	0.03997503	10.1007/s10765-012-1233-x	B
+1-hexyl-3-methylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	303	1	0.004256535	0.007801038	0.04095471	10.1007/s10765-012-1233-x	B
+1-hexyl-3-methylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	308	1	0.003980426	0.007986324	0.04193194	10.1007/s10765-012-1233-x	B
+1-hexyl-3-methylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	313	1	0.00366931	0.00817059	0.0429067	10.1007/s10765-012-1233-x	B
+1-hexyl-3-methylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	318	1	0.003347461	0.008353676	0.04387901	10.1007/s10765-012-1233-x	B
+1-hexyl-3-methylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	323	1	0.002989612	0.008535424	0.04484886	10.1007/s10765-012-1233-x	B
+1-hexyl-3-methylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	283	1	0.005130422	-0.005156188	0.03792389	10.1016/j.jct.2009.11.014	B
+1-hexyl-3-methylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	288	1	0.004948694	-0.004256769	0.03849296	10.1016/j.jct.2009.11.014	B
+1-hexyl-3-methylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	293	1	0.004759937	-0.003321096	0.03907204	10.1016/j.jct.2009.11.014	B
+1-hexyl-3-methylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	298	1	0.004521355	-0.002349805	0.03966112	10.1016/j.jct.2009.11.014	B
+1-hexyl-3-methylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	303	1	0.004256535	-0.001343612	0.0402602	10.1016/j.jct.2009.11.014	B
+1-hexyl-3-methylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	308	1	0.003980426	-0.0003032294	0.04086928	10.1016/j.jct.2009.11.014	B
+1-hexyl-3-methylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	313	1	0.00366931	0.0007705471	0.04148836	10.1016/j.jct.2009.11.014	B
+1-hexyl-3-methylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	318	1	0.003347461	0.001876894	0.04211744	10.1016/j.jct.2009.11.014	B
+1-hexyl-3-methylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	323	1	0.002989612	0.003014928	0.04275652	10.1016/j.jct.2009.11.014	B
+1-hexyl-3-methylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	283	1	0.005130422	0.00169218	0.03900078	10.1021/je200903m	B
+1-hexyl-3-methylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	288	1	0.004948694	0.002562246	0.03958302	10.1021/je200903m	B
+1-hexyl-3-methylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	293	1	0.004759937	0.00346157	0.04016738	10.1021/je200903m	B
+1-hexyl-3-methylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	298	1	0.004521355	0.004389449	0.04075385	10.1021/je200903m	B
+1-hexyl-3-methylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	303	1	0.004256535	0.005345197	0.04134244	10.1021/je200903m	B
+1-hexyl-3-methylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	308	1	0.003980426	0.006327983	0.04193314	10.1021/je200903m	B
+1-hexyl-3-methylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	313	1	0.00366931	0.007337053	0.04252595	10.1021/je200903m	B
+1-hexyl-3-methylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	318	1	0.003347461	0.008371543	0.04312089	10.1021/je200903m	B
+1-hexyl-3-methylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	323	1	0.002989612	0.009430537	0.04371793	10.1021/je200903m	B
+1-hexyl-3-methylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	313	1	0.00366931	0.006470081	0.04356667	10.1021/je800224k	B
+1-hexyl-3-methylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	318	1	0.003347461	0.006074812	0.04419402	10.1021/je800224k	B
+1-hexyl-3-methylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	323	1	0.002989612	0.005662308	0.04482406	10.1021/je800224k	B
+1-methyl-3-octylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	293	1	-0.0003051981	3.898825e-05	0.04186036	10.1007/s10765-012-1233-x	A
+1-methyl-3-octylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	298	1	-0.0003844304	7.227148e-05	0.04266508	10.1007/s10765-012-1233-x	A
+1-methyl-3-octylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	303	1	-0.000427967	0.0001063354	0.04346778	10.1007/s10765-012-1233-x	A
+1-methyl-3-octylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	308	1	-0.0003967527	0.0001412099	0.04426846	10.1007/s10765-012-1233-x	A
+1-methyl-3-octylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	313	1	-0.0002699548	0.0001769256	0.04506713	10.1007/s10765-012-1233-x	A
+1-methyl-3-octylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	318	1	-0.0001082391	0.0002135154	0.04586378	10.1007/s10765-012-1233-x	A
+1-methyl-3-octylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	323	1	0.000137996	0.0002510131	0.04665842	10.1007/s10765-012-1233-x	A
+1-methyl-3-octylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	283	1	0.0001292071	0.0004352855	0.04046689	10.1016/j.jct.2009.11.014	A
+1-methyl-3-octylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	288	1	-0.000128195	-9.165771e-05	0.04109739	10.1016/j.jct.2009.11.014	A
+1-methyl-3-octylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	293	1	-0.0003051981	-0.000635596	0.04174529	10.1016/j.jct.2009.11.014	A
+1-methyl-3-octylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	298	1	-0.0003844304	-0.001197158	0.04241058	10.1016/j.jct.2009.11.014	A
+1-methyl-3-octylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	303	1	-0.000427967	-0.00177702	0.04309328	10.1016/j.jct.2009.11.014	A
+1-methyl-3-octylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	308	1	-0.0003967527	-0.002375876	0.04379337	10.1016/j.jct.2009.11.014	A
+1-methyl-3-octylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	313	1	-0.0002699548	-0.002994446	0.04451085	10.1016/j.jct.2009.11.014	A
+1-methyl-3-octylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	318	1	-0.0001082391	-0.00363351	0.04524573	10.1016/j.jct.2009.11.014	A
+1-methyl-3-octylimidazolium tetrafluoroborate	pure	10.1021/je9004992	Small sample (50 mg) DSC	0	323	1	0.000137996	-0.004293879	0.04599801	10.1016/j.jct.2009.11.014	A
+propan-2-ol+water	mixture	10.1016/j.fluid.2013.08.007	Flow calorimetry	0	313	0.167	-0.02643324	-0.02499552	0.05225038	10.1016/j.fluid.2013.08.007	mixture
+propan-2-ol+water	mixture	10.1016/j.fluid.2013.08.007	Flow calorimetry	0	323	0.167	-0.02739114	-0.02979162	0.05423841	10.1016/j.fluid.2013.08.007	mixture
+propan-2-ol+water	mixture	10.1016/j.fluid.2013.08.007	Flow calorimetry	0	333	0.167	-0.02785293	-0.03496571	0.05664217	10.1016/j.fluid.2013.08.007	mixture
+propan-2-ol+water	mixture	10.1016/j.fluid.2013.08.007	Flow calorimetry	0	343	0.167	-0.02782004	-0.04053646	0.05949896	10.1016/j.fluid.2013.08.007	mixture
+propan-2-ol+water	mixture	10.1016/j.fluid.2013.08.007	Flow calorimetry	0	353	0.167	-0.02657906	-0.04651534	0.06284606	10.1016/j.fluid.2013.08.007	mixture
+propan-2-ol+water	mixture	10.1016/j.fluid.2013.08.007	Flow calorimetry	0	313	0.31	-0.03972533	-0.03805932	0.06506498	10.1016/j.fluid.2013.08.007	mixture
+propan-2-ol+water	mixture	10.1016/j.fluid.2013.08.007	Flow calorimetry	0	323	0.31	-0.04403972	-0.04326264	0.06827764	10.1016/j.fluid.2013.08.007	mixture
+propan-2-ol+water	mixture	10.1016/j.fluid.2013.08.007	Flow calorimetry	0	333	0.31	-0.04826168	-0.04882042	0.07201342	10.1016/j.fluid.2013.08.007	mixture
+propan-2-ol+water	mixture	10.1016/j.fluid.2013.08.007	Flow calorimetry	0	343	0.31	-0.0524011	-0.05476411	0.07631692	10.1016/j.fluid.2013.08.007	mixture
+propan-2-ol+water	mixture	10.1016/j.fluid.2013.08.007	Flow calorimetry	0	353	0.31	-0.05667049	-0.06112945	0.08123275	10.1016/j.fluid.2013.08.007	mixture
+propan-2-ol+water	mixture	10.1016/j.fluid.2013.08.007	Flow calorimetry	0	313	0.545	-0.06123057	-0.0565368	0.08100065	10.1016/j.fluid.2013.08.007	mixture
+propan-2-ol+water	mixture	10.1016/j.fluid.2013.08.007	Flow calorimetry	0	323	0.545	-0.07210212	-0.06256179	0.08578406	10.1016/j.fluid.2013.08.007	mixture
+propan-2-ol+water	mixture	10.1016/j.fluid.2013.08.007	Flow calorimetry	0	333	0.545	-0.08090676	-0.06896858	0.09125862	10.1016/j.fluid.2013.08.007	mixture
+propan-2-ol+water	mixture	10.1016/j.fluid.2013.08.007	Flow calorimetry	0	343	0.545	-0.08816475	-0.07579926	0.09748096	10.1016/j.fluid.2013.08.007	mixture
+propan-2-ol+water	mixture	10.1016/j.fluid.2013.08.007	Flow calorimetry	0	353	0.545	-0.0940089	-0.08310783	0.1045077	10.1016/j.fluid.2013.08.007	mixture
+propan-2-ol+water	mixture	10.1016/j.fluid.2013.08.007	Flow calorimetry	0	313	0.31	-0.03972533	-0.1035006	0.1091548	10.1021/je8001305	mixture
+propan-2-ol+water	mixture	10.1016/j.fluid.2013.08.007	Flow calorimetry	0	323	0.31	-0.04403972	-0.1083073	0.1000808	10.1021/je8001305	mixture
+propan-2-ol+water	mixture	10.1016/j.fluid.2013.08.007	Flow calorimetry	0	333	0.31	-0.04826168	-0.1135868	0.08184748	10.1021/je8001305	mixture
+propan-2-ol+water	mixture	10.1016/j.fluid.2013.08.007	Flow calorimetry	0	343	0.31	-0.0524011	-0.1193789	0.05445498	10.1021/je8001305	mixture
+propan-2-ol+water	mixture	10.1016/j.fluid.2013.08.007	Flow calorimetry	0	313	0.545	-0.06123057	-0.08193623	0.06202764	10.1021/je8001305	mixture
+propan-2-ol+water	mixture	10.1016/j.fluid.2013.08.007	Flow calorimetry	0	323	0.545	-0.07210212	-0.08461299	0.06869519	10.1021/je8001305	mixture
+propan-2-ol+water	mixture	10.1016/j.fluid.2013.08.007	Flow calorimetry	0	333	0.545	-0.08090676	-0.0875619	0.07159507	10.1021/je8001305	mixture
+propan-2-ol+water	mixture	10.1016/j.fluid.2013.08.007	Flow calorimetry	0	343	0.545	-0.08816475	-0.09079416	0.07072729	10.1021/je8001305	mixture
+methanol+water	mixture	10.1016/j.jct.2006.11.001	thermal relaxation method	0	360	0.05	0.1628157	-0.2020655	0.06633613	10.1021/je034101z	mixture
+methanol+water	mixture	10.1016/j.jct.2006.11.001	thermal relaxation method	0	360	0.101	0.1913146	-0.1449368	0.02151078	10.1021/je034101z	mixture
+methanol+water	mixture	10.1016/j.jct.2006.11.001	thermal relaxation method	0	360	0.194	0.1552343	-0.08557043	-0.004764318	10.1021/je034101z	mixture
+methanol+water	mixture	10.1016/j.jct.2006.11.001	thermal relaxation method	0	360	0.261	0.2462462	-0.07049273	0.009406441	10.1021/je034101z	mixture
+methanol+water	mixture	10.1016/j.jct.2006.11.001	thermal relaxation method	0	360	0.495	0.1219517	-0.1367825	0.1377577	10.1021/je034101z	mixture
+heptane+ethanol	mixture	10.1016/j.jct.2011.06.019	Flow calorimetry	1	313	0.3	-0.2613022	-0.08549726	0.1296873	10.1016/j.jct.2016.04.014	mixture
+heptane+ethanol	mixture	10.1016/j.jct.2011.06.019	Flow calorimetry	1	313	0.4	-0.2543245	-0.08969619	0.132748	10.1016/j.jct.2016.04.014	mixture
+heptane+ethanol	mixture	10.1016/j.jct.2011.06.019	Flow calorimetry	1	313	0.5	-0.2717695	-0.0916205	0.1351475	10.1016/j.jct.2016.04.014	mixture
+heptane+ethanol	mixture	10.1016/j.jct.2011.06.019	Flow calorimetry	1	313	0.6	-0.2520539	-0.09218085	0.1369709	10.1016/j.jct.2016.04.014	mixture
+heptane+ethanol	mixture	10.1016/j.jct.2011.06.019	Flow calorimetry	1	313	0.7	-0.2744206	-0.09118472	0.138303	10.1016/j.jct.2016.04.014	mixture
+heptane+ethanol	mixture	10.1016/j.jct.2011.06.019	Flow calorimetry	1	313	0.8	-0.2632823	-0.08952418	0.1392287	10.1016/j.jct.2016.04.014	mixture
+heptane+ethanol	mixture	10.1016/j.jct.2011.06.019	Flow calorimetry	1	313	0.1	-0.2236222	-0.06432891	0.1199683	10.1021/je050261u	mixture
+heptane+ethanol	mixture	10.1016/j.jct.2011.06.019	Flow calorimetry	1	313	0.2	-0.2410976	-0.05790232	0.1262067	10.1021/je050261u	mixture
+heptane+ethanol	mixture	10.1016/j.jct.2011.06.019	Flow calorimetry	1	313	0.3	-0.2613022	-0.05841026	0.131013	10.1021/je050261u	mixture
+heptane+ethanol	mixture	10.1016/j.jct.2011.06.019	Flow calorimetry	1	313	0.4	-0.2543245	-0.06325358	0.1345727	10.1021/je050261u	mixture
+heptane+ethanol	mixture	10.1016/j.jct.2011.06.019	Flow calorimetry	1	313	0.5	-0.2717695	-0.06994088	0.1370718	10.1021/je050261u	mixture
+heptane+ethanol	mixture	10.1016/j.jct.2011.06.019	Flow calorimetry	1	313	0.6	-0.2520539	-0.07651531	0.1386958	10.1021/je050261u	mixture
+heptane+ethanol	mixture	10.1016/j.jct.2011.06.019	Flow calorimetry	1	313	0.7	-0.2744206	-0.08003972	0.1396307	10.1021/je050261u	mixture
+heptane+ethanol	mixture	10.1016/j.jct.2011.06.019	Flow calorimetry	1	313	0.8	-0.2632823	-0.07834636	0.140062	10.1021/je050261u	mixture
+heptane+ethanol	mixture	10.1016/j.jct.2011.06.019	Flow calorimetry	1	313	0.9	-0.2732178	-0.06780244	0.1401755	10.1021/je050261u	mixture
+ethanol+toluene	mixture	10.1016/j.jct.2011.06.019	Flow calorimetry	1	313	0.1	-0.1438555	-0.06308473	0.0932198	10.1016/j.fluid.2005.05.023	mixture
+ethanol+toluene	mixture	10.1016/j.jct.2011.06.019	Flow calorimetry	1	313	0.2	-0.1639936	-0.0674895	0.09474576	10.1016/j.fluid.2005.05.023	mixture
+ethanol+toluene	mixture	10.1016/j.jct.2011.06.019	Flow calorimetry	1	313	0.3	-0.1770897	-0.07119939	0.0960729	10.1016/j.fluid.2005.05.023	mixture
+ethanol+toluene	mixture	10.1016/j.jct.2011.06.019	Flow calorimetry	1	313	0.4	-0.1825711	-0.07399043	0.09734683	10.1016/j.fluid.2005.05.023	mixture
+ethanol+toluene	mixture	10.1016/j.jct.2011.06.019	Flow calorimetry	1	313	0.5	-0.1827853	-0.07554359	0.09871316	10.1016/j.fluid.2005.05.023	mixture
+ethanol+toluene	mixture	10.1016/j.jct.2011.06.019	Flow calorimetry	1	313	0.6	-0.1898942	-0.07607317	0.1003175	10.1016/j.fluid.2005.05.023	mixture
+ethanol+toluene	mixture	10.1016/j.jct.2011.06.019	Flow calorimetry	1	313	0.7	-0.1779248	-0.07550817	0.1023055	10.1016/j.fluid.2005.05.023	mixture
+ethanol+toluene	mixture	10.1016/j.jct.2011.06.019	Flow calorimetry	1	313	0.799	-0.1715854	-0.07377916	0.1047944	10.1016/j.fluid.2005.05.023	mixture
+ethanol+toluene	mixture	10.1016/j.jct.2011.06.019	Flow calorimetry	1	313	0.9	-0.1984619	-0.07062256	0.1080147	10.1016/j.fluid.2005.05.023	mixture
+2-methylheptane+butan-1-ol	mixture	10.1016/j.jct.2011.08.012	Flow calorimetry	1	293	0.1	-0.03582507	-0.04749414	0.08660461	10.1016/j.jct.2011.08.012	mixture
+2-methylheptane+butan-1-ol	mixture	10.1016/j.jct.2011.08.012	Flow calorimetry	1	313	0.1	-0.05943576	-0.04804726	0.09754234	10.1016/j.jct.2011.08.012	mixture
+2-methylheptane+butan-1-ol	mixture	10.1016/j.jct.2011.08.012	Flow calorimetry	1	293	0.2	-0.06178268	-0.05034479	0.09207987	10.1016/j.jct.2011.08.012	mixture
+2-methylheptane+butan-1-ol	mixture	10.1016/j.jct.2011.08.012	Flow calorimetry	1	313	0.2	-0.0959682	-0.05153819	0.1043554	10.1016/j.jct.2011.08.012	mixture
+2-methylheptane+butan-1-ol	mixture	10.1016/j.jct.2011.08.012	Flow calorimetry	1	293	0.3	-0.03393604	-0.05338563	0.09716478	10.1016/j.jct.2011.08.012	mixture
+2-methylheptane+butan-1-ol	mixture	10.1016/j.jct.2011.08.012	Flow calorimetry	1	313	0.3	-0.07784177	-0.05453713	0.1106863	10.1016/j.jct.2011.08.012	mixture
+2-methylheptane+butan-1-ol	mixture	10.1016/j.jct.2011.08.012	Flow calorimetry	1	293	0.399	-0.06387053	-0.05627605	0.1018143	10.1016/j.jct.2011.08.012	mixture
+2-methylheptane+butan-1-ol	mixture	10.1016/j.jct.2011.08.012	Flow calorimetry	1	313	0.399	-0.1203199	-0.05797951	0.1164749	10.1016/j.jct.2011.08.012	mixture
+2-methylheptane+butan-1-ol	mixture	10.1016/j.jct.2011.08.012	Flow calorimetry	1	293	0.5	-0.104101	-0.05894605	0.1061636	10.1016/j.jct.2011.08.012	mixture
+2-methylheptane+butan-1-ol	mixture	10.1016/j.jct.2011.08.012	Flow calorimetry	1	313	0.5	-0.1182102	-0.06105661	0.1218855	10.1016/j.jct.2011.08.012	mixture
+2-methylheptane+butan-1-ol	mixture	10.1016/j.jct.2011.08.012	Flow calorimetry	1	293	0.6	-0.0952695	-0.06140965	0.1100776	10.1016/j.jct.2011.08.012	mixture
+2-methylheptane+butan-1-ol	mixture	10.1016/j.jct.2011.08.012	Flow calorimetry	1	313	0.6	-0.1228682	-0.06359713	0.126746	10.1016/j.jct.2011.08.012	mixture
+2-methylheptane+butan-1-ol	mixture	10.1016/j.jct.2011.08.012	Flow calorimetry	1	293	0.7	-0.1169037	-0.06309824	0.1136013	10.1016/j.jct.2011.08.012	mixture
+2-methylheptane+butan-1-ol	mixture	10.1016/j.jct.2011.08.012	Flow calorimetry	1	313	0.7	-0.1626707	-0.06582255	0.1311086	10.1016/j.jct.2011.08.012	mixture
+2-methylheptane+butan-1-ol	mixture	10.1016/j.jct.2011.08.012	Flow calorimetry	1	293	0.799	-0.1587694	-0.06415138	0.1167055	10.1016/j.jct.2011.08.012	mixture
+2-methylheptane+butan-1-ol	mixture	10.1016/j.jct.2011.08.012	Flow calorimetry	1	313	0.799	-0.1841892	-0.06698085	0.1349331	10.1016/j.jct.2011.08.012	mixture
+2-methylheptane+butan-1-ol	mixture	10.1016/j.jct.2011.08.012	Flow calorimetry	1	293	0.9	-0.1705929	-0.06336405	0.1194782	10.1016/j.jct.2011.08.012	mixture
+2-methylheptane+butan-1-ol	mixture	10.1016/j.jct.2011.08.012	Flow calorimetry	1	313	0.9	-0.1835319	-0.06655937	0.1383239	10.1016/j.jct.2011.08.012	mixture
+ethanol+hex-1-ene	mixture	10.1016/j.jct.2012.07.018	Flow calorimetry	1	313	0.1	-0.3534383	-0.09474383	0.1630203	10.1016/j.jct.2012.07.018	mixture
+ethanol+hex-1-ene	mixture	10.1016/j.jct.2012.07.018	Flow calorimetry	1	313	0.2	-0.3762666	-0.0956028	0.1607064	10.1016/j.jct.2012.07.018	mixture
+ethanol+hex-1-ene	mixture	10.1016/j.jct.2012.07.018	Flow calorimetry	1	313	0.3	-0.327183	-0.09493879	0.1576877	10.1016/j.jct.2012.07.018	mixture
+ethanol+hex-1-ene	mixture	10.1016/j.jct.2012.07.018	Flow calorimetry	1	313	0.4	-0.2726478	-0.08600968	0.1486419	10.1016/j.jct.2012.07.018	mixture
+ethanol+hex-1-ene	mixture	10.1016/j.jct.2012.07.018	Flow calorimetry	1	313	0.5	-0.3097295	-0.08866192	0.1493375	10.1016/j.jct.2012.07.018	mixture
+ethanol+hex-1-ene	mixture	10.1016/j.jct.2012.07.018	Flow calorimetry	1	313	0.6	-0.2870523	-0.08368841	0.1439067	10.1016/j.jct.2012.07.018	mixture
+ethanol+hex-1-ene	mixture	10.1016/j.jct.2012.07.018	Flow calorimetry	1	313	0.7	-0.2635099	-0.07662137	0.1375726	10.1016/j.jct.2012.07.018	mixture
+ethanol+hex-1-ene	mixture	10.1016/j.jct.2012.07.018	Flow calorimetry	1	313	0.8	-0.237906	-0.06808061	0.1302856	10.1016/j.jct.2012.07.018	mixture
+ethanol+hex-1-ene	mixture	10.1016/j.jct.2012.07.018	Flow calorimetry	1	313	0.9	-0.2265386	-0.05855377	0.121996	10.1016/j.jct.2012.07.018	mixture
+ethanol+cyclohexane	mixture	10.1016/j.jct.2012.07.018	Flow calorimetry	1	313	0.3	-0.2190409	-0.07891707	0.1155291	10.1016/j.jct.2012.07.018	mixture
+ethanol+cyclohexane	mixture	10.1016/j.jct.2012.07.018	Flow calorimetry	1	313	0.4	-0.2790547	-0.07845746	0.1157926	10.1016/j.jct.2012.07.018	mixture
+ethanol+cyclohexane	mixture	10.1016/j.jct.2012.07.018	Flow calorimetry	1	313	0.5	-0.2178851	-0.07674705	0.116031	10.1016/j.jct.2012.07.018	mixture
+ethanol+cyclohexane	mixture	10.1016/j.jct.2012.07.018	Flow calorimetry	1	313	0.6	-0.2281256	-0.07459335	0.11625	10.1016/j.jct.2012.07.018	mixture
+ethanol+cyclohexane	mixture	10.1016/j.jct.2012.07.018	Flow calorimetry	1	313	0.7	-0.2002676	-0.07150943	0.1164555	10.1016/j.jct.2012.07.018	mixture
+hex-1-ene+cyclohexane	mixture	10.1016/j.jct.2012.07.018	Flow calorimetry	1	313	0.1	-0.2310355	-0.0681587	0.1173103	10.1016/j.jct.2012.07.018	mixture
+hex-1-ene+cyclohexane	mixture	10.1016/j.jct.2012.07.018	Flow calorimetry	1	313	0.2	-0.2319354	-0.06840302	0.1215755	10.1016/j.jct.2012.07.018	mixture
+hex-1-ene+cyclohexane	mixture	10.1016/j.jct.2012.07.018	Flow calorimetry	1	313	0.3	-0.2329111	-0.06924676	0.126093	10.1016/j.jct.2012.07.018	mixture
+hex-1-ene+cyclohexane	mixture	10.1016/j.jct.2012.07.018	Flow calorimetry	1	313	0.4	-0.2561392	-0.07119215	0.1308487	10.1016/j.jct.2012.07.018	mixture
+hex-1-ene+cyclohexane	mixture	10.1016/j.jct.2012.07.018	Flow calorimetry	1	313	0.5	-0.2597465	-0.07383524	0.1358286	10.1016/j.jct.2012.07.018	mixture
+hex-1-ene+cyclohexane	mixture	10.1016/j.jct.2012.07.018	Flow calorimetry	1	313	0.6	-0.2685858	-0.07689491	0.1410186	10.1016/j.jct.2012.07.018	mixture
+hex-1-ene+cyclohexane	mixture	10.1016/j.jct.2012.07.018	Flow calorimetry	1	313	0.7	-0.299378	-0.08054882	0.1464045	10.1016/j.jct.2012.07.018	mixture
+hex-1-ene+cyclohexane	mixture	10.1016/j.jct.2012.07.018	Flow calorimetry	1	313	0.8	-0.3077782	-0.08415995	0.1519725	10.1016/j.jct.2012.07.018	mixture
+hex-1-ene+cyclohexane	mixture	10.1016/j.jct.2012.07.018	Flow calorimetry	1	313	0.9	-0.3171386	-0.08836795	0.1577083	10.1016/j.jct.2012.07.018	mixture
+butan-1-ol+cyclohexane	mixture	10.1016/j.jct.2014.01.020	Flow calorimetry	1	293	0.101	-0.2252907	-0.07839168	0.0931706	10.1016/j.jct.2014.01.020	mixture
+butan-1-ol+cyclohexane	mixture	10.1016/j.jct.2014.01.020	Flow calorimetry	1	313	0.101	-0.2567822	-0.08136654	0.1089983	10.1016/j.jct.2014.01.020	mixture
+butan-1-ol+cyclohexane	mixture	10.1016/j.jct.2014.01.020	Flow calorimetry	1	293	0.2	-0.2295831	-0.07809378	0.092619	10.1016/j.jct.2014.01.020	mixture
+butan-1-ol+cyclohexane	mixture	10.1016/j.jct.2014.01.020	Flow calorimetry	1	313	0.2	-0.2548406	-0.08061587	0.1079418	10.1016/j.jct.2014.01.020	mixture
+butan-1-ol+cyclohexane	mixture	10.1016/j.jct.2014.01.020	Flow calorimetry	1	293	0.3	-0.2080903	-0.07758591	0.09172249	10.1016/j.jct.2014.01.020	mixture
+butan-1-ol+cyclohexane	mixture	10.1016/j.jct.2014.01.020	Flow calorimetry	1	313	0.3	-0.2300657	-0.07983643	0.1064986	10.1016/j.jct.2014.01.020	mixture
+butan-1-ol+cyclohexane	mixture	10.1016/j.jct.2014.01.020	Flow calorimetry	1	293	0.401	-0.1992712	-0.07649808	0.09053248	10.1016/j.jct.2014.01.020	mixture
+butan-1-ol+cyclohexane	mixture	10.1016/j.jct.2014.01.020	Flow calorimetry	1	313	0.401	-0.2168218	-0.07859228	0.1047163	10.1016/j.jct.2014.01.020	mixture
+butan-1-ol+cyclohexane	mixture	10.1016/j.jct.2014.01.020	Flow calorimetry	1	293	0.5	-0.196093	-0.0755664	0.08914862	10.1016/j.jct.2014.01.020	mixture
+butan-1-ol+cyclohexane	mixture	10.1016/j.jct.2014.01.020	Flow calorimetry	1	313	0.5	-0.1972325	-0.07744015	0.1027098	10.1016/j.jct.2014.01.020	mixture
+butan-1-ol+cyclohexane	mixture	10.1016/j.jct.2014.01.020	Flow calorimetry	1	293	0.6	-0.2002344	-0.07359361	0.08759269	10.1016/j.jct.2014.01.020	mixture
+butan-1-ol+cyclohexane	mixture	10.1016/j.jct.2014.01.020	Flow calorimetry	1	313	0.6	-0.2114981	-0.07511082	0.1004801	10.1016/j.jct.2014.01.020	mixture
+butan-1-ol+cyclohexane	mixture	10.1016/j.jct.2014.01.020	Flow calorimetry	1	293	0.7	-0.1507162	-0.0698375	0.0859384	10.1016/j.jct.2014.01.020	mixture
+butan-1-ol+cyclohexane	mixture	10.1016/j.jct.2014.01.020	Flow calorimetry	1	313	0.7	-0.1881721	-0.07094221	0.09810397	10.1016/j.jct.2014.01.020	mixture
+butan-1-ol+cyclohexane	mixture	10.1016/j.jct.2014.01.020	Flow calorimetry	1	293	0.8	-0.1488387	-0.06500228	0.08424646	10.1016/j.jct.2014.01.020	mixture
+butan-1-ol+cyclohexane	mixture	10.1016/j.jct.2014.01.020	Flow calorimetry	1	313	0.8	-0.160843	-0.06561697	0.09563949	10.1016/j.jct.2014.01.020	mixture
+butan-1-ol+cyclohexane	mixture	10.1016/j.jct.2014.01.020	Flow calorimetry	1	293	0.9	-0.1515994	-0.0581954	0.0825776	10.1016/j.jct.2014.01.020	mixture
+butan-1-ol+cyclohexane	mixture	10.1016/j.jct.2014.01.020	Flow calorimetry	1	313	0.9	-0.1682315	-0.0591462	0.09314456	10.1016/j.jct.2014.01.020	mixture
+diphenyl ether+biphenyl	mixture	10.1016/j.jct.2015.09.028	Flow calorimetry	1	313	0.55	-0.06861362	-0.009409684	0.05362554	10.1016/j.jct.2012.02.001	mixture
+diphenyl ether+biphenyl	mixture	10.1016/j.jct.2015.09.028	Flow calorimetry	1	333	0.55	-0.03100926	-0.01893501	0.0602762	10.1016/j.jct.2012.02.001	mixture
+diphenyl ether+biphenyl	mixture	10.1016/j.jct.2015.09.028	Flow calorimetry	1	353	0.55	-0.03522375	-0.02726941	0.06587722	10.1016/j.jct.2012.02.001	mixture
+diphenyl ether+biphenyl	mixture	10.1016/j.jct.2015.09.028	Flow calorimetry	1	293	0.705	-0.1206428	-0.01315119	0.04911683	10.1016/j.jct.2012.02.001	mixture
+diphenyl ether+biphenyl	mixture	10.1016/j.jct.2015.09.028	Flow calorimetry	1	313	0.705	-0.08500326	-0.01790834	0.0539336	10.1016/j.jct.2012.02.001	mixture
+diphenyl ether+biphenyl	mixture	10.1016/j.jct.2015.09.028	Flow calorimetry	1	333	0.705	-0.08822689	-0.02334531	0.05988852	10.1016/j.jct.2012.02.001	mixture
+diphenyl ether+biphenyl	mixture	10.1016/j.jct.2015.09.028	Flow calorimetry	1	353	0.705	-0.09337536	-0.02906331	0.0665071	10.1016/j.jct.2012.02.001	mixture
+diphenyl ether+biphenyl	mixture	10.1016/j.jct.2015.09.028	Flow calorimetry	1	313	0.85	-0.03696363	-0.01358666	0.0541794	10.1016/j.jct.2012.02.001	mixture
+diphenyl ether+biphenyl	mixture	10.1016/j.jct.2015.09.028	Flow calorimetry	1	333	0.85	-0.02232299	-0.0184831	0.06040373	10.1016/j.jct.2012.02.001	mixture
+diphenyl ether+biphenyl	mixture	10.1016/j.jct.2015.09.028	Flow calorimetry	1	353	0.85	-0.02871618	-0.02380136	0.06723308	10.1016/j.jct.2012.02.001	mixture
+butan-2-ol+1,2,4-trimethylbenzene	mixture	10.1016/j.jct.2017.03.006	Flow calorimetry	1	293	0.1	-0.09116225	-0.02024837	0.07065005	10.1016/j.jct.2017.03.006	mixture
+butan-2-ol+1,2,4-trimethylbenzene	mixture	10.1016/j.jct.2017.03.006	Flow calorimetry	1	313	0.1	-0.08010516	-0.02107118	0.07949479	10.1016/j.jct.2017.03.006	mixture
+butan-2-ol+1,2,4-trimethylbenzene	mixture	10.1016/j.jct.2017.03.006	Flow calorimetry	1	293	0.3	-0.07729619	-0.04372834	0.07433097	10.1016/j.jct.2017.03.006	mixture
+butan-2-ol+1,2,4-trimethylbenzene	mixture	10.1016/j.jct.2017.03.006	Flow calorimetry	1	313	0.3	-0.1095722	-0.0461622	0.08415294	10.1016/j.jct.2017.03.006	mixture
+butan-2-ol+1,2,4-trimethylbenzene	mixture	10.1016/j.jct.2017.03.006	Flow calorimetry	1	293	0.53	-0.1405489	-0.05076243	0.07808187	10.1016/j.jct.2017.03.006	mixture
+butan-2-ol+1,2,4-trimethylbenzene	mixture	10.1016/j.jct.2017.03.006	Flow calorimetry	1	313	0.53	-0.1006001	-0.0540592	0.08884847	10.1016/j.jct.2017.03.006	mixture
+butan-2-ol+1,2,4-trimethylbenzene	mixture	10.1016/j.jct.2017.03.006	Flow calorimetry	1	293	0.6	-0.104737	-0.05309405	0.07911274	10.1016/j.jct.2017.03.006	mixture
+butan-2-ol+1,2,4-trimethylbenzene	mixture	10.1016/j.jct.2017.03.006	Flow calorimetry	1	313	0.6	-0.1454454	-0.05532571	0.09012256	10.1016/j.jct.2017.03.006	mixture
+butan-2-ol+1,2,4-trimethylbenzene	mixture	10.1016/j.jct.2017.03.006	Flow calorimetry	1	293	0.7	-0.1472993	-0.05579972	0.0804904	10.1016/j.jct.2017.03.006	mixture
+butan-2-ol+1,2,4-trimethylbenzene	mixture	10.1016/j.jct.2017.03.006	Flow calorimetry	1	313	0.7	-0.1709574	-0.05779693	0.09180779	10.1016/j.jct.2017.03.006	mixture
+butan-2-ol+1,2,4-trimethylbenzene	mixture	10.1016/j.jct.2017.03.006	Flow calorimetry	1	293	0.8	-0.1447808	-0.0608653	0.08175199	10.1016/j.jct.2017.03.006	mixture
+butan-2-ol+1,2,4-trimethylbenzene	mixture	10.1016/j.jct.2017.03.006	Flow calorimetry	1	313	0.8	-0.1607611	-0.06254976	0.09332683	10.1016/j.jct.2017.03.006	mixture
+butan-2-ol+1,2,4-trimethylbenzene	mixture	10.1016/j.jct.2017.03.006	Flow calorimetry	1	293	0.9	-0.1428215	-0.06896827	0.08289276	10.1016/j.jct.2017.03.006	mixture
+butan-2-ol+1,2,4-trimethylbenzene	mixture	10.1016/j.jct.2017.03.006	Flow calorimetry	1	313	0.9	-0.1766064	-0.0697675	0.09467135	10.1016/j.jct.2017.03.006	mixture
+1,2,4-trimethylbenzene+butan-1-ol	mixture	10.1016/j.jct.2017.03.006	Flow calorimetry	1	293	0.087	-0.04180803	-0.04271454	0.07848193	10.1016/j.jct.2017.03.006	mixture
+1,2,4-trimethylbenzene+butan-1-ol	mixture	10.1016/j.jct.2017.03.006	Flow calorimetry	1	313	0.087	-0.09539699	-0.04352057	0.08805611	10.1016/j.jct.2017.03.006	mixture
+1,2,4-trimethylbenzene+butan-1-ol	mixture	10.1016/j.jct.2017.03.006	Flow calorimetry	1	293	0.141	-0.09377006	-0.04173419	0.07762882	10.1016/j.jct.2017.03.006	mixture
+1,2,4-trimethylbenzene+butan-1-ol	mixture	10.1016/j.jct.2017.03.006	Flow calorimetry	1	313	0.141	-0.06156587	-0.04238589	0.08719528	10.1016/j.jct.2017.03.006	mixture
+1,2,4-trimethylbenzene+butan-1-ol	mixture	10.1016/j.jct.2017.03.006	Flow calorimetry	1	293	0.202	-0.08028233	-0.04102402	0.07674786	10.1016/j.jct.2017.03.006	mixture
+1,2,4-trimethylbenzene+butan-1-ol	mixture	10.1016/j.jct.2017.03.006	Flow calorimetry	1	313	0.202	-0.0823449	-0.04194077	0.08630006	10.1016/j.jct.2017.03.006	mixture
+1,2,4-trimethylbenzene+butan-1-ol	mixture	10.1016/j.jct.2017.03.006	Flow calorimetry	1	293	0.282	-0.09954931	-0.04177282	0.07570724	10.1016/j.jct.2017.03.006	mixture
+1,2,4-trimethylbenzene+butan-1-ol	mixture	10.1016/j.jct.2017.03.006	Flow calorimetry	1	313	0.282	-0.1159244	-0.04299184	0.0852302	10.1016/j.jct.2017.03.006	mixture
+1,2,4-trimethylbenzene+butan-1-ol	mixture	10.1016/j.jct.2017.03.006	Flow calorimetry	1	293	0.363	-0.07235467	-0.04224234	0.07476222	10.1016/j.jct.2017.03.006	mixture
+1,2,4-trimethylbenzene+butan-1-ol	mixture	10.1016/j.jct.2017.03.006	Flow calorimetry	1	313	0.363	-0.1203767	-0.04389863	0.08424116	10.1016/j.jct.2017.03.006	mixture
+1,2,4-trimethylbenzene+butan-1-ol	mixture	10.1016/j.jct.2017.03.006	Flow calorimetry	1	293	0.47	-0.09982327	-0.04352906	0.07363654	10.1016/j.jct.2017.03.006	mixture
+1,2,4-trimethylbenzene+butan-1-ol	mixture	10.1016/j.jct.2017.03.006	Flow calorimetry	1	313	0.47	-0.1182701	-0.04549397	0.08303104	10.1016/j.jct.2017.03.006	mixture
+1,2,4-trimethylbenzene+butan-1-ol	mixture	10.1016/j.jct.2017.03.006	Flow calorimetry	1	293	0.603	-0.06884149	-0.04282794	0.07234682	10.1016/j.jct.2017.03.006	mixture
+1,2,4-trimethylbenzene+butan-1-ol	mixture	10.1016/j.jct.2017.03.006	Flow calorimetry	1	313	0.603	-0.1009423	-0.04468636	0.08158686	10.1016/j.jct.2017.03.006	mixture
+1,2,4-trimethylbenzene+butan-1-ol	mixture	10.1016/j.jct.2017.03.006	Flow calorimetry	1	293	0.767	-0.06049843	-0.03381539	0.07075997	10.1016/j.jct.2017.03.006	mixture
+1,2,4-trimethylbenzene+butan-1-ol	mixture	10.1016/j.jct.2017.03.006	Flow calorimetry	1	313	0.767	-0.0755872	-0.03576477	0.07971906	10.1016/j.jct.2017.03.006	mixture
+1,2,4-trimethylbenzene+butan-1-ol	mixture	10.1016/j.jct.2017.03.006	Flow calorimetry	1	293	0.9	-0.1045461	-0.01603126	0.06933468	10.1016/j.jct.2017.03.006	mixture
+1,2,4-trimethylbenzene+butan-1-ol	mixture	10.1016/j.jct.2017.03.006	Flow calorimetry	1	313	0.9	-0.09306215	-0.01667977	0.07797968	10.1016/j.jct.2017.03.006	mixture
+hex-1-ene+butan-1-ol	mixture	10.1021/je301301j	Flow calorimetry	1	293	0.1	-0.1703243	-0.04813398	0.08650494	10.1021/je301301j	mixture
+hex-1-ene+butan-1-ol	mixture	10.1021/je301301j	Flow calorimetry	1	313	0.1	-0.1889442	-0.04919389	0.09758338	10.1021/je301301j	mixture
+hex-1-ene+butan-1-ol	mixture	10.1021/je301301j	Flow calorimetry	1	293	0.2	-0.1856678	-0.05003602	0.09132851	10.1021/je301301j	mixture
+hex-1-ene+butan-1-ol	mixture	10.1021/je301301j	Flow calorimetry	1	313	0.2	-0.1989677	-0.05073604	0.1040849	10.1021/je301301j	mixture
+hex-1-ene+butan-1-ol	mixture	10.1021/je301301j	Flow calorimetry	1	293	0.3	-0.1922045	-0.05372747	0.09667974	10.1021/je301301j	mixture
+hex-1-ene+butan-1-ol	mixture	10.1021/je301301j	Flow calorimetry	1	313	0.3	-0.2118428	-0.0550635	0.1110541	10.1021/je301301j	mixture
+hex-1-ene+butan-1-ol	mixture	10.1021/je301301j	Flow calorimetry	1	293	0.4	-0.2347555	-0.05940286	0.1023843	10.1021/je301301j	mixture
+hex-1-ene+butan-1-ol	mixture	10.1021/je301301j	Flow calorimetry	1	313	0.4	-0.2412336	-0.060908	0.1183219	10.1021/je301301j	mixture
+hex-1-ene+butan-1-ol	mixture	10.1021/je301301j	Flow calorimetry	1	293	0.498	-0.2097391	-0.06521001	0.1081497	10.1021/je301301j	mixture
+hex-1-ene+butan-1-ol	mixture	10.1021/je301301j	Flow calorimetry	1	313	0.498	-0.2592351	-0.06754314	0.1255709	10.1021/je301301j	mixture
+hex-1-ene+butan-1-ol	mixture	10.1021/je301301j	Flow calorimetry	1	293	0.6	-0.2180503	-0.07210792	0.1141565	10.1021/je301301j	mixture
+hex-1-ene+butan-1-ol	mixture	10.1021/je301301j	Flow calorimetry	1	313	0.6	-0.2532875	-0.07347915	0.1330763	10.1021/je301301j	mixture
+hex-1-ene+butan-1-ol	mixture	10.1021/je301301j	Flow calorimetry	1	293	0.7	-0.2462206	-0.07715566	0.1198755	10.1021/je301301j	mixture
+hex-1-ene+butan-1-ol	mixture	10.1021/je301301j	Flow calorimetry	1	313	0.7	-0.2947293	-0.08016607	0.1402246	10.1021/je301301j	mixture
+hex-1-ene+butan-1-ol	mixture	10.1021/je301301j	Flow calorimetry	1	293	0.8	-0.3029792	-0.08181645	0.1252507	10.1021/je301301j	mixture
+hex-1-ene+butan-1-ol	mixture	10.1021/je301301j	Flow calorimetry	1	313	0.8	-0.2899203	-0.08524849	0.1469946	10.1021/je301301j	mixture
+hex-1-ene+butan-1-ol	mixture	10.1021/je301301j	Flow calorimetry	1	293	0.9	-0.3059274	-0.08336336	0.1301078	10.1021/je301301j	mixture
+hex-1-ene+butan-1-ol	mixture	10.1021/je301301j	Flow calorimetry	1	313	0.9	-0.321327	-0.08850999	0.1532173	10.1021/je301301j	mixture

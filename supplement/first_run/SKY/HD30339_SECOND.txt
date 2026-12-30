@@ -1,0 +1,5 @@
+points 33 days 1707.5779995173905 3575.36087903963 range km/s 8.630224 35.12773 median error 0.22935118
+P 15.07762 e 0.3191 K 13.194 gamma 17.812 omega 10.6 chi2 16.7 for 27
+maxima [('2027-01-02 12:28', np.float64(35.14)), ('2027-01-17 14:24', np.float64(35.14)), ('2027-02-01 16:04', np.float64(35.14))]
+errors by simulation: P 0.00027 e 0.0054 K 0.075 time of the second maximum 0.066 d, its height 0.15
+days in January with more than 25 km/s: ['2027-01-04 06', '2027-01-15 15', '2027-01-19 07', '2027-01-30 17', '2027-02-03 09', '2027-02-14 19']

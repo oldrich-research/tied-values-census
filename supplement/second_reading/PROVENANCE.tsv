@@ -1,0 +1,18 @@
+kind	file	made_by	bytes	sha256
+read	ATOMS/work/ensdf.pkl	first_run/ATOMS/code/ensdf.py, from the ENSDF archive of 7 December 2026	214992912	3d21b5a02ccd31cbc27a96657976789e599f386258506343c3ba6a12b7259f57
+read	ThermoML.v2020-09-30.tgz	download, doi:10.18434/mds2-2422	189433115	231161b5e443dc1ae0e5da8429d86a88474cb722016e5b790817bb31c58d7ec2
+read	tml.db	first_run/MATTER/code/parse_tml.py, from that archive (the order of its rows is free)	473358336	e6ef91950800e921e0729daea9c45452430b742daa55ba64c924bd0d08f86e8b
+read	MATTER/data/hom.pkl	first_run/MATTER/code/hom_parse.py	5125024	382d0edebf12d100ec026dd10c68bbc69c2ccb635ebde51d13bede7114969768
+read	MATTER/data/s1_minerals.tsv	first_run/MATTER/code/s1_final.py	366947	9547657ce6ca60a7850930403c2f1ef410199adc4f824da59337da7ae6acb128
+read	MATTER/data/e1m_rows.pkl	first_run/MATTER/code/e1m.py	333104	005f9f956a9847bccee5d4a65ab3e63ec4ed913b0999c2eff2ec6c176e6ed34c
+read	MATTER/data/c1_rows.pkl	first_run/MATTER/code/c1.py (read by build.py: does the set give absorption?)	7909484	924a06fcea82bf6791fc92f5b74c1d5aff2c4f1c7118480030dd0a82e79afb90
+made	ATOMS/work/alpha.tsv	ensdf_notes.py	1029685	793cca2a29ba60106ed2d883c4c20e32d3ece1f827ba4bd723dbbc0d0da1d3cb
+made	ATOMS/work/r1_pairs.tsv	ensdf_notes.py	3690763	bfb76cb30c49c40440c6942448266850689cfd72be0596c9ba55ed03bf7a330e
+made	ATOMS/work/r8_rows.tsv	ensdf_notes.py	1925665	bb99e4ee90492901c0b33745cabcbac46f0b2dd625ee8f9cf02f90494b733d17
+made	ATOMS/work/r8_rows2.tsv	ensdf_notes.py	2096253	86c3340add7277a39e42dca1919eda9e7d316d62c6691e9c9ed7c3b738875768
+made	ATOMS/work/r9_pairs.pkl	ensdf_notes.py	3259469	2b73e8af0709a52e90f25862e17b06817dd937094919cd08aa3149ed2b65a9ff
+made	ATOMS/work/marked.tsv	ensdf_notes.py (every value marked, with the note)	1850635	c69d1c8b19a682ae237386c08eae72e6325e27ff0bd3d8ed0de067b3388c887d
+made	ATOMS/data/m1_lifetimes.tsv	m1_lifetimes.py	3151	bb3c1e4bb00a8ce10451b5626494fbbb21ccf30571821e047b29a5ae6d631c99
+made	MATTER/data/s1_minerals.tsv	minerals.py	366950	477db698b5ff8bb1ea655968cc7b249d7fecc9cf345a1d1ea774d6de5558e104
+made	MATTER/data/e1m_rows.pkl	sound_differences.py	330049	93c273e76e9ed3c41797f1e4369b2f545f4818e8ce5e3a64a61b25d41ec22102
+made	MATTER/data/differences.tsv	sound_differences.py	7749	ea195dd9473b73a2355136fa47510a68b518bd2d753b427d5acfba961a1b01c7

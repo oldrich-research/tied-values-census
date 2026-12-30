@@ -1,0 +1,600 @@
+%apsrev4-2.bst 2019-01-14 (MD) hand-edited version of apsrev4-1.bst
+%Control: key (0)
+%Control: author (8) initials jnrlst
+%Control: editor formatted (1) identically to author
+%Control: production of article title (-1) disabled
+%Control: page (0) single
+%Control: year (1) truncated
+%Control: production of eprint (0) enabled
+\begin{thebibliography}{57}%
+\makeatletter
+\providecommand \@ifxundefined [1]{%
+ \@ifx{#1\undefined}
+}%
+\providecommand \@ifnum [1]{%
+ \ifnum #1\expandafter \@firstoftwo
+ \else \expandafter \@secondoftwo
+ \fi
+}%
+\providecommand \@ifx [1]{%
+ \ifx #1\expandafter \@firstoftwo
+ \else \expandafter \@secondoftwo
+ \fi
+}%
+\providecommand \natexlab [1]{#1}%
+\providecommand \enquote  [1]{``#1''}%
+\providecommand \bibnamefont  [1]{#1}%
+\providecommand \bibfnamefont [1]{#1}%
+\providecommand \citenamefont [1]{#1}%
+\providecommand \href@noop [0]{\@secondoftwo}%
+\providecommand \href [0]{\begingroup \@sanitize@url \@href}%
+\providecommand \@href[1]{\@@startlink{#1}\@@href}%
+\providecommand \@@href[1]{\endgroup#1\@@endlink}%
+\providecommand \@sanitize@url [0]{\catcode `\\12\catcode `\$12\catcode
+  `\&12\catcode `\#12\catcode `\^12\catcode `\_12\catcode `\%12\relax}%
+\providecommand \@@startlink[1]{}%
+\providecommand \@@endlink[0]{}%
+\providecommand \url  [0]{\begingroup\@sanitize@url \@url }%
+\providecommand \@url [1]{\endgroup\@href {#1}{\urlprefix }}%
+\providecommand \urlprefix  [0]{URL }%
+\providecommand \Eprint [0]{\href }%
+\providecommand \doibase [0]{https://doi.org/}%
+\providecommand \selectlanguage [0]{\@gobble}%
+\providecommand \bibinfo  [0]{\@secondoftwo}%
+\providecommand \bibfield  [0]{\@secondoftwo}%
+\providecommand \translation [1]{[#1]}%
+\providecommand \BibitemOpen [0]{}%
+\providecommand \bibitemStop [0]{}%
+\providecommand \bibitemNoStop [0]{.\EOS\space}%
+\providecommand \EOS [0]{\spacefactor3000\relax}%
+\providecommand \BibitemShut  [1]{\csname bibitem#1\endcsname}%
+\let\auto@bib@innerbib\@empty
+%</preamble>
+\bibitem [{\citenamefont {Bailey}(2017)}]{Bailey2017}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {D.~C.}\ \bibnamefont
+  {Bailey}},\ }\href {https://doi.org/10.1098/rsos.160600} {\bibfield
+  {journal} {\bibinfo  {journal} {R. Soc. Open Sci.}\ }\textbf {\bibinfo
+  {volume} {4}},\ \bibinfo {pages} {160600} (\bibinfo {year} {2017})},\ \Eprint
+  {https://arxiv.org/abs/1612.00778} {arXiv:1612.00778} \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {{Joint Committee for Guides in
+  Metrology}}(2008)}]{JCGM100}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibnamefont {{Joint Committee for
+  Guides in Metrology}}},\ }\href@noop {} {\bibinfo {title} {{Guide to the
+  Expression of Uncertainty in Measurement, JCGM 100:2008}}} (\bibinfo {year}
+  {2008}),\ \bibinfo {note} {sec. 5.2,
+  https://www.bipm.org/documents/20126/2071204/JCGM\_100\_2008\_E.pdf}\BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Mohr}\ \emph {et~al.}(2025)\citenamefont {Mohr},
+  \citenamefont {Newell}, \citenamefont {Taylor},\ and\ \citenamefont
+  {Tiesinga}}]{CODATA2022}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {P.~J.}\ \bibnamefont
+  {Mohr}}, \bibinfo {author} {\bibfnamefont {D.~B.}\ \bibnamefont {Newell}},
+  \bibinfo {author} {\bibfnamefont {B.~N.}\ \bibnamefont {Taylor}},\ and\
+  \bibinfo {author} {\bibfnamefont {E.}~\bibnamefont {Tiesinga}},\ }\href
+  {https://doi.org/10.1103/RevModPhys.97.025002} {\bibfield  {journal}
+  {\bibinfo  {journal} {Rev. Mod. Phys.}\ }\textbf {\bibinfo {volume} {97}},\
+  \bibinfo {pages} {025002} (\bibinfo {year} {2025})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Huang}\ \emph {et~al.}(2021)\citenamefont {Huang},
+  \citenamefont {Wang}, \citenamefont {Kondev}, \citenamefont {Audi},\ and\
+  \citenamefont {Naimi}}]{AME2020}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {W.~J.}\ \bibnamefont
+  {Huang}}, \bibinfo {author} {\bibfnamefont {M.}~\bibnamefont {Wang}},
+  \bibinfo {author} {\bibfnamefont {F.~G.}\ \bibnamefont {Kondev}}, \bibinfo
+  {author} {\bibfnamefont {G.}~\bibnamefont {Audi}},\ and\ \bibinfo {author}
+  {\bibfnamefont {S.}~\bibnamefont {Naimi}},\ }\href
+  {https://doi.org/10.1088/1674-1137/abddb0} {\bibfield  {journal} {\bibinfo
+  {journal} {Chin. Phys. C}\ }\textbf {\bibinfo {volume} {45}},\ \bibinfo
+  {pages} {030002} (\bibinfo {year} {2021})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Dsilva}\ \emph {et~al.}(2026)\citenamefont {Dsilva},
+  \citenamefont {Jorissen}, \citenamefont {Sadowski} \emph
+  {et~al.}}]{GaiaPairs}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {K.}~\bibnamefont
+  {Dsilva}}, \bibinfo {author} {\bibfnamefont {A.}~\bibnamefont {Jorissen}},
+  \bibinfo {author} {\bibfnamefont {G.}~\bibnamefont {Sadowski}}, \emph
+  {et~al.},\ }\href@noop {} {\bibinfo {title} {{Gaia DR4}: astrometric
+  processing of resolved pairs}} (\bibinfo {year} {2026}),\ \Eprint
+  {https://arxiv.org/abs/2612.05719} {arXiv:2612.05719} \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Chirico}\ \emph {et~al.}(2013)\citenamefont
+  {Chirico}, \citenamefont {Frenkel}, \citenamefont {Magee} \emph
+  {et~al.}}]{Chirico2013}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {R.~D.}\ \bibnamefont
+  {Chirico}}, \bibinfo {author} {\bibfnamefont {M.}~\bibnamefont {Frenkel}},
+  \bibinfo {author} {\bibfnamefont {J.~W.}\ \bibnamefont {Magee}}, \emph
+  {et~al.},\ }\href {https://doi.org/10.1021/je400569s} {\bibfield  {journal}
+  {\bibinfo  {journal} {J. Chem. Eng. Data}\ }\textbf {\bibinfo {volume}
+  {58}},\ \bibinfo {pages} {2699} (\bibinfo {year} {2013})}\BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Birge}(1932)}]{Birge1932}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {R.~T.}\ \bibnamefont
+  {Birge}},\ }\href {https://doi.org/10.1103/PhysRev.40.207} {\bibfield
+  {journal} {\bibinfo  {journal} {Phys. Rev.}\ }\textbf {\bibinfo {volume}
+  {40}},\ \bibinfo {pages} {207} (\bibinfo {year} {1932})}\BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Henrion}\ and\ \citenamefont
+  {Fischhoff}(1986)}]{Henrion1986}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {M.}~\bibnamefont
+  {Henrion}}\ and\ \bibinfo {author} {\bibfnamefont {B.}~\bibnamefont
+  {Fischhoff}},\ }\href {https://doi.org/10.1119/1.14447} {\bibfield  {journal}
+  {\bibinfo  {journal} {Am. J. Phys.}\ }\textbf {\bibinfo {volume} {54}},\
+  \bibinfo {pages} {791} (\bibinfo {year} {1986})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Hedges}(1987)}]{Hedges1987}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {L.~V.}\ \bibnamefont
+  {Hedges}},\ }\href {https://doi.org/10.1037/0003-066X.42.5.443} {\bibfield
+  {journal} {\bibinfo  {journal} {Am. Psychol.}\ }\textbf {\bibinfo {volume}
+  {42}},\ \bibinfo {pages} {443} (\bibinfo {year} {1987})}\BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Erler}\ and\ \citenamefont
+  {Ferro-Hern{\'a}ndez}(2020)}]{Erler2020}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {J.}~\bibnamefont
+  {Erler}}\ and\ \bibinfo {author} {\bibfnamefont {R.}~\bibnamefont
+  {Ferro-Hern{\'a}ndez}},\ }\href
+  {https://doi.org/10.1140/epjc/s10052-020-8115-3} {\bibfield  {journal}
+  {\bibinfo  {journal} {Eur. Phys. J. C}\ }\textbf {\bibinfo {volume} {80}},\
+  \bibinfo {pages} {541} (\bibinfo {year} {2020})},\ \Eprint
+  {https://arxiv.org/abs/2004.01219} {arXiv:2004.01219} \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Thompson}\ and\ \citenamefont
+  {Ellison}(2011)}]{ThompsonEllison2011}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {M.}~\bibnamefont
+  {Thompson}}\ and\ \bibinfo {author} {\bibfnamefont {S.~L.~R.}\ \bibnamefont
+  {Ellison}},\ }\href {https://doi.org/10.1007/s00769-011-0803-0} {\bibfield
+  {journal} {\bibinfo  {journal} {Accredit. Qual. Assur.}\ }\textbf {\bibinfo
+  {volume} {16}},\ \bibinfo {pages} {483} (\bibinfo {year} {2011})}\BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Pomm{\'e}}(2015)}]{Pomme2015}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {S.}~\bibnamefont
+  {Pomm{\'e}}},\ }\href {https://doi.org/10.1088/0026-1394/52/3/S51} {\bibfield
+   {journal} {\bibinfo  {journal} {Metrologia}\ }\textbf {\bibinfo {volume}
+  {52}},\ \bibinfo {pages} {S51} (\bibinfo {year} {2015})}\BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {{National Nuclear Data Center}}(2026)}]{ENSDF}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibnamefont {{National Nuclear Data
+  Center}}},\ }\href@noop {} {\bibinfo {title} {{Evaluated Nuclear Structure
+  Data File}, 7 {December} 2026}} (\bibinfo {year} {2026}),\ \bibinfo {note}
+  {https://www.nndc.bnl.gov/ensdfarchivals/}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Pritychenko}\ \emph {et~al.}(2016)\citenamefont
+  {Pritychenko}, \citenamefont {Birch}, \citenamefont {Singh},\ and\
+  \citenamefont {Horoi}}]{Pritychenko2016}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {B.}~\bibnamefont
+  {Pritychenko}}, \bibinfo {author} {\bibfnamefont {M.}~\bibnamefont {Birch}},
+  \bibinfo {author} {\bibfnamefont {B.}~\bibnamefont {Singh}},\ and\ \bibinfo
+  {author} {\bibfnamefont {M.}~\bibnamefont {Horoi}},\ }\href
+  {https://doi.org/10.1016/j.adt.2015.10.001} {\bibfield  {journal} {\bibinfo
+  {journal} {At. Data Nucl. Data Tables}\ }\textbf {\bibinfo {volume} {107}},\
+  \bibinfo {pages} {1} (\bibinfo {year} {2016})},\ \Eprint
+  {https://arxiv.org/abs/1312.5975} {arXiv:1312.5975} \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Deslattes}\ \emph {et~al.}(2003)\citenamefont
+  {Deslattes}, \citenamefont {Kessler}, \citenamefont {Indelicato},
+  \citenamefont {de~Billy}, \citenamefont {Lindroth},\ and\ \citenamefont
+  {Anton}}]{Deslattes2003}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {R.~D.}\ \bibnamefont
+  {Deslattes}}, \bibinfo {author} {\bibfnamefont {E.~G.}\ \bibnamefont
+  {Kessler}}, \bibinfo {author} {\bibfnamefont {P.}~\bibnamefont {Indelicato}},
+  \bibinfo {author} {\bibfnamefont {L.}~\bibnamefont {de~Billy}}, \bibinfo
+  {author} {\bibfnamefont {E.}~\bibnamefont {Lindroth}},\ and\ \bibinfo
+  {author} {\bibfnamefont {J.}~\bibnamefont {Anton}},\ }\href
+  {https://doi.org/10.1103/RevModPhys.75.35} {\bibfield  {journal} {\bibinfo
+  {journal} {Rev. Mod. Phys.}\ }\textbf {\bibinfo {volume} {75}},\ \bibinfo
+  {pages} {35} (\bibinfo {year} {2003})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {{Particle Data Group}}\ \emph
+  {et~al.}(2026)\citenamefont {{Particle Data Group}}, \citenamefont
+  {Takahashi} \emph {et~al.}}]{PDG2026}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibnamefont {{Particle Data
+  Group}}}, \bibinfo {author} {\bibfnamefont {F.}~\bibnamefont {Takahashi}},
+  \emph {et~al.},\ }\href {https://doi.org/10.1142/S0217751X26300115}
+  {\bibfield  {journal} {\bibinfo  {journal} {Int. J. Mod. Phys. A}\ }\textbf
+  {\bibinfo {volume} {41}},\ \bibinfo {pages} {2630011} (\bibinfo {year}
+  {2026})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {{NIST Thermodynamics Research
+  Center}}(2020)}]{ThermoML}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibnamefont {{NIST Thermodynamics
+  Research Center}}},\ }\href@noop {} {\bibinfo {title} {{ThermoML} archive,
+  version of 30 {September} 2020}} (\bibinfo {year} {2020}),\ \bibinfo {note}
+  {data set, doi:10.18434/mds2-2422}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Dong}\ \emph {et~al.}(2007)\citenamefont {Dong},
+  \citenamefont {Muzny}, \citenamefont {Kazakov} \emph {et~al.}}]{ILThermo}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {Q.}~\bibnamefont
+  {Dong}}, \bibinfo {author} {\bibfnamefont {C.~D.}\ \bibnamefont {Muzny}},
+  \bibinfo {author} {\bibfnamefont {A.}~\bibnamefont {Kazakov}}, \emph
+  {et~al.},\ }\href {https://doi.org/10.1021/je700171f} {\bibfield  {journal}
+  {\bibinfo  {journal} {J. Chem. Eng. Data}\ }\textbf {\bibinfo {volume}
+  {52}},\ \bibinfo {pages} {1151} (\bibinfo {year} {2007})}\BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {{National Institute of Standards and
+  Technology}}(2026{\natexlab{a}})}]{WebBook}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibnamefont {{National Institute of
+  Standards and Technology}}},\ }\href@noop {} {\bibinfo {title} {{NIST
+  Chemistry WebBook, SRD 69}}} (\bibinfo {year} {2026}{\natexlab{a}}),\
+  \bibinfo {note} {https://webbook.nist.gov}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {{National Institute of Standards and
+  Technology}}(2026{\natexlab{b}})}]{NISTkin}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibnamefont {{National Institute of
+  Standards and Technology}}},\ }\href@noop {} {\bibinfo {title} {{NIST
+  Chemical Kinetics Database, SRD 17}}} (\bibinfo {year}
+  {2026}{\natexlab{b}}),\ \bibinfo {note}
+  {https://kinetics.nist.gov}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Burcat}\ and\ \citenamefont
+  {Ruscic}(2005)}]{Burcat2005}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {A.}~\bibnamefont
+  {Burcat}}\ and\ \bibinfo {author} {\bibfnamefont {B.}~\bibnamefont
+  {Ruscic}},\ }\href@noop {} {\bibinfo {title} {{Argonne National Laboratory
+  Report ANL-05/20}}} (\bibinfo {year} {2005}),\ \bibinfo {note}
+  {doi:10.2172/925269}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Ruscic}\ \emph {et~al.}(2004)\citenamefont {Ruscic},
+  \citenamefont {Pinzon}, \citenamefont {Morton} \emph {et~al.}}]{Ruscic2004}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {B.}~\bibnamefont
+  {Ruscic}}, \bibinfo {author} {\bibfnamefont {R.~E.}\ \bibnamefont {Pinzon}},
+  \bibinfo {author} {\bibfnamefont {M.~L.}\ \bibnamefont {Morton}}, \emph
+  {et~al.},\ }\href {https://doi.org/10.1021/jp047912y} {\bibfield  {journal}
+  {\bibinfo  {journal} {J. Phys. Chem. A}\ }\textbf {\bibinfo {volume} {108}},\
+  \bibinfo {pages} {9979} (\bibinfo {year} {2004})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Ruscic}\ and\ \citenamefont {Bross}(2025)}]{ATcT}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {B.}~\bibnamefont
+  {Ruscic}}\ and\ \bibinfo {author} {\bibfnamefont {D.}~\bibnamefont {Bross}},\
+  }\href@noop {} {\bibinfo {title} {{Active Thermochemical Tables} ({ATcT}),
+  version 1.220}} (\bibinfo {year} {2025}),\ \bibinfo {note}
+  {doi:10.17038/CSE/2568691}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {{Mineralogical Society of America}}(2026)}]{HoM}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibnamefont {{Mineralogical Society
+  of America}}},\ }\href@noop {} {\bibinfo {title} {{Handbook of Mineralogy},
+  online edition}} (\bibinfo {year} {2026}),\ \bibinfo {note}
+  {https://handbookofmineralogy.org}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {{Gaia Collaboration}}\ \emph
+  {et~al.}(2016)\citenamefont {{Gaia Collaboration}}, \citenamefont {Prusti},
+  \citenamefont {de~Bruijne} \emph {et~al.}}]{GaiaMission}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibnamefont {{Gaia Collaboration}}},
+  \bibinfo {author} {\bibfnamefont {T.}~\bibnamefont {Prusti}}, \bibinfo
+  {author} {\bibfnamefont {J.~H.~J.}\ \bibnamefont {de~Bruijne}}, \emph
+  {et~al.},\ }\href {https://doi.org/10.1051/0004-6361/201629272} {\bibfield
+  {journal} {\bibinfo  {journal} {Astron. Astrophys.}\ }\textbf {\bibinfo
+  {volume} {595}},\ \bibinfo {pages} {A1} (\bibinfo {year} {2016})}\BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {{Gaia Collaboration}}\ \emph
+  {et~al.}(2026{\natexlab{a}})\citenamefont {{Gaia Collaboration}},
+  \citenamefont {Brown}, \citenamefont {Vallenari} \emph {et~al.}}]{GaiaDR4}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibnamefont {{Gaia Collaboration}}},
+  \bibinfo {author} {\bibfnamefont {A.~G.~A.}\ \bibnamefont {Brown}}, \bibinfo
+  {author} {\bibfnamefont {A.}~\bibnamefont {Vallenari}}, \emph {et~al.},\
+  }\href@noop {} {\bibinfo {title} {{Gaia Data Release 4}: content and
+  properties}} (\bibinfo {year} {2026}{\natexlab{a}}),\ \Eprint
+  {https://arxiv.org/abs/2612.06191} {arXiv:2612.06191} \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Hern{\'a}ndez}\ \emph {et~al.}(2026)\citenamefont
+  {Hern{\'a}ndez}, \citenamefont {Lindegren}, \citenamefont {Klioner} \emph
+  {et~al.}}]{GaiaAstrom}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {J.}~\bibnamefont
+  {Hern{\'a}ndez}}, \bibinfo {author} {\bibfnamefont {L.}~\bibnamefont
+  {Lindegren}}, \bibinfo {author} {\bibfnamefont {S.}~\bibnamefont {Klioner}},
+  \emph {et~al.},\ }\href@noop {} {\bibinfo {title} {{Gaia Data Release 4}: the
+  astrometric solution}} (\bibinfo {year} {2026}),\ \Eprint
+  {https://arxiv.org/abs/2612.03167} {arXiv:2612.03167} \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Damerdji}\ \emph {et~al.}(2026)\citenamefont
+  {Damerdji}, \citenamefont {Gosset} \emph {et~al.}}]{GaiaSB1}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {Y.}~\bibnamefont
+  {Damerdji}}, \bibinfo {author} {\bibfnamefont {E.}~\bibnamefont {Gosset}},
+  \emph {et~al.},\ }\href@noop {} {\bibinfo {title} {{Gaia DR4}: single-lined
+  spectroscopic binaries and multiple systems}} (\bibinfo {year} {2026}),\
+  \Eprint {https://arxiv.org/abs/2612.07386} {arXiv:2612.07386} \BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Arenou}\ \emph {et~al.}(2026)\citenamefont {Arenou},
+  \citenamefont {Panuzzo}, \citenamefont {Leclerc} \emph
+  {et~al.}}]{GaiaBinary}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {F.}~\bibnamefont
+  {Arenou}}, \bibinfo {author} {\bibfnamefont {P.}~\bibnamefont {Panuzzo}},
+  \bibinfo {author} {\bibfnamefont {N.}~\bibnamefont {Leclerc}}, \emph
+  {et~al.},\ }\href@noop {} {\bibinfo {title} {{Gaia DR4}: astrometric binary
+  processing}} (\bibinfo {year} {2026}),\ \Eprint
+  {https://arxiv.org/abs/2612.04623} {arXiv:2612.04623} \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Fabricius}\ \emph {et~al.}(2026)\citenamefont
+  {Fabricius}, \citenamefont {Babusiaux}, \citenamefont {Luri} \emph
+  {et~al.}}]{GaiaValid}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {C.}~\bibnamefont
+  {Fabricius}}, \bibinfo {author} {\bibfnamefont {C.}~\bibnamefont
+  {Babusiaux}}, \bibinfo {author} {\bibfnamefont {X.}~\bibnamefont {Luri}},
+  \emph {et~al.},\ }\href@noop {} {\bibinfo {title} {{Gaia Data Release 4}:
+  catalogue validation}} (\bibinfo {year} {2026}),\ \Eprint
+  {https://arxiv.org/abs/2612.02792} {arXiv:2612.02792} \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Pourbaix}\ \emph {et~al.}(2004)\citenamefont
+  {Pourbaix}, \citenamefont {Tokovinin}, \citenamefont {Batten} \emph
+  {et~al.}}]{Pourbaix2004}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {D.}~\bibnamefont
+  {Pourbaix}}, \bibinfo {author} {\bibfnamefont {A.~A.}\ \bibnamefont
+  {Tokovinin}}, \bibinfo {author} {\bibfnamefont {A.~H.}\ \bibnamefont
+  {Batten}}, \emph {et~al.},\ }\href
+  {https://doi.org/10.1051/0004-6361:20041213} {\bibfield  {journal} {\bibinfo
+  {journal} {Astron. Astrophys.}\ }\textbf {\bibinfo {volume} {424}},\ \bibinfo
+  {pages} {727} (\bibinfo {year} {2004})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Manchester}\ \emph {et~al.}(2005)\citenamefont
+  {Manchester}, \citenamefont {Hobbs}, \citenamefont {Teoh},\ and\
+  \citenamefont {Hobbs}}]{Manchester2005}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {R.~N.}\ \bibnamefont
+  {Manchester}}, \bibinfo {author} {\bibfnamefont {G.~B.}\ \bibnamefont
+  {Hobbs}}, \bibinfo {author} {\bibfnamefont {A.}~\bibnamefont {Teoh}},\ and\
+  \bibinfo {author} {\bibfnamefont {M.}~\bibnamefont {Hobbs}},\ }\href
+  {https://doi.org/10.1086/428488} {\bibfield  {journal} {\bibinfo  {journal}
+  {Astron. J.}\ }\textbf {\bibinfo {volume} {129}},\ \bibinfo {pages} {1993}
+  (\bibinfo {year} {2005})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Hobbs}\ \emph {et~al.}(2004)\citenamefont {Hobbs},
+  \citenamefont {Lyne}, \citenamefont {Kramer}, \citenamefont {Martin},\ and\
+  \citenamefont {Jordan}}]{Hobbs2004}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {G.}~\bibnamefont
+  {Hobbs}}, \bibinfo {author} {\bibfnamefont {A.~G.}\ \bibnamefont {Lyne}},
+  \bibinfo {author} {\bibfnamefont {M.}~\bibnamefont {Kramer}}, \bibinfo
+  {author} {\bibfnamefont {C.~E.}\ \bibnamefont {Martin}},\ and\ \bibinfo
+  {author} {\bibfnamefont {C.}~\bibnamefont {Jordan}},\ }\href
+  {https://doi.org/10.1111/j.1365-2966.2004.08157.x} {\bibfield  {journal}
+  {\bibinfo  {journal} {Mon. Not. R. Astron. Soc.}\ }\textbf {\bibinfo {volume}
+  {353}},\ \bibinfo {pages} {1311} (\bibinfo {year} {2004})}\BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {{World Glacier Monitoring
+  Service}}(2026)}]{WGMS2026}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibnamefont {{World Glacier
+  Monitoring Service}}},\ }\href@noop {} {\bibinfo {title} {{Fluctuations of
+  Glaciers} database}} (\bibinfo {year} {2026}),\ \bibinfo {note}
+  {doi:10.5904/wgms-fog-2026-02-10}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Holgate}\ \emph {et~al.}(2013)\citenamefont
+  {Holgate}, \citenamefont {Matthews}, \citenamefont {Woodworth} \emph
+  {et~al.}}]{Holgate2013}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {S.~J.}\ \bibnamefont
+  {Holgate}}, \bibinfo {author} {\bibfnamefont {A.}~\bibnamefont {Matthews}},
+  \bibinfo {author} {\bibfnamefont {P.~L.}\ \bibnamefont {Woodworth}}, \emph
+  {et~al.},\ }\href {https://doi.org/10.2112/JCOASTRES-D-12-00175.1} {\bibfield
+   {journal} {\bibinfo  {journal} {J. Coast. Res.}\ }\textbf {\bibinfo {volume}
+  {29}},\ \bibinfo {pages} {493} (\bibinfo {year} {2013})}\BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {{Permanent Service for Mean Sea
+  Level}}(2026)}]{PSMSL}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibnamefont {{Permanent Service for
+  Mean Sea Level}}},\ }\href@noop {} {\bibinfo {title} {{Tide Gauge Data}}}
+  (\bibinfo {year} {2026}),\ \bibinfo {note} {retrieved 27 December 2026 from
+  http://www.psmsl.org/data/obtaining/}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Blewitt}\ \emph {et~al.}(2016)\citenamefont
+  {Blewitt}, \citenamefont {Kreemer}, \citenamefont {Hammond},\ and\
+  \citenamefont {Gazeaux}}]{Blewitt2016}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {G.}~\bibnamefont
+  {Blewitt}}, \bibinfo {author} {\bibfnamefont {C.}~\bibnamefont {Kreemer}},
+  \bibinfo {author} {\bibfnamefont {W.~C.}\ \bibnamefont {Hammond}},\ and\
+  \bibinfo {author} {\bibfnamefont {J.}~\bibnamefont {Gazeaux}},\ }\href
+  {https://doi.org/10.1002/2015JB012552} {\bibfield  {journal} {\bibinfo
+  {journal} {J. Geophys. Res. Solid Earth}\ }\textbf {\bibinfo {volume}
+  {121}},\ \bibinfo {pages} {2054} (\bibinfo {year} {2016})}\BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Blewitt}\ \emph {et~al.}(2018)\citenamefont
+  {Blewitt}, \citenamefont {Hammond},\ and\ \citenamefont
+  {Kreemer}}]{Blewitt2018}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {G.}~\bibnamefont
+  {Blewitt}}, \bibinfo {author} {\bibfnamefont {W.~C.}\ \bibnamefont
+  {Hammond}},\ and\ \bibinfo {author} {\bibfnamefont {C.}~\bibnamefont
+  {Kreemer}},\ }\bibfield  {journal} {\bibinfo  {journal} {Eos}\ }\textbf
+  {\bibinfo {volume} {99}},\ \href {https://doi.org/10.1029/2018EO104623}
+  {10.1029/2018EO104623} (\bibinfo {year} {2018})\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Berthier}\ \emph {et~al.}(2023)\citenamefont
+  {Berthier}, \citenamefont {Carry}, \citenamefont {Mahlke},\ and\
+  \citenamefont {Normand}}]{Berthier2023}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {J.}~\bibnamefont
+  {Berthier}}, \bibinfo {author} {\bibfnamefont {B.}~\bibnamefont {Carry}},
+  \bibinfo {author} {\bibfnamefont {M.}~\bibnamefont {Mahlke}},\ and\ \bibinfo
+  {author} {\bibfnamefont {J.}~\bibnamefont {Normand}},\ }\href
+  {https://doi.org/10.1051/0004-6361/202244878} {\bibfield  {journal} {\bibinfo
+   {journal} {Astron. Astrophys.}\ }\textbf {\bibinfo {volume} {671}},\
+  \bibinfo {pages} {A151} (\bibinfo {year} {2023})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Birch}\ \emph {et~al.}(2016)\citenamefont {Birch},
+  \citenamefont {Pritychenko},\ and\ \citenamefont {Singh}}]{Birch2016}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {M.}~\bibnamefont
+  {Birch}}, \bibinfo {author} {\bibfnamefont {B.}~\bibnamefont {Pritychenko}},\
+  and\ \bibinfo {author} {\bibfnamefont {B.}~\bibnamefont {Singh}},\ }\href
+  {https://doi.org/10.1016/j.nuclphysa.2016.06.012} {\bibfield  {journal}
+  {\bibinfo  {journal} {Nucl. Phys. A}\ }\textbf {\bibinfo {volume} {955}},\
+  \bibinfo {pages} {145} (\bibinfo {year} {2016})},\ \Eprint
+  {https://arxiv.org/abs/1606.09590} {arXiv:1606.09590} \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {{Gaia Collaboration}}\ \emph
+  {et~al.}(2026{\natexlab{b}})\citenamefont {{Gaia Collaboration}},
+  \citenamefont {Tanga}, \citenamefont {Lainey} \emph {et~al.}}]{Tanga2026}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibnamefont {{Gaia Collaboration}}},
+  \bibinfo {author} {\bibfnamefont {P.}~\bibnamefont {Tanga}}, \bibinfo
+  {author} {\bibfnamefont {V.}~\bibnamefont {Lainey}}, \emph {et~al.},\
+  }\href@noop {} {\bibinfo {title} {{Gaia Data Release 4}: Dynamical and
+  physical properties of small bodies from epoch astrometry}} (\bibinfo {year}
+  {2026}{\natexlab{b}}),\ \Eprint {https://arxiv.org/abs/2612.04628}
+  {arXiv:2612.04628} \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {{Gaia Collaboration}}(2026)}]{GaiaDM}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibnamefont {{Gaia
+  Collaboration}}},\ }\href@noop {} {\bibinfo {title} {{Gaia Data Release 4}
+  documentation, release 1.0}} (\bibinfo {year} {2026}),\ \bibinfo {note}
+  {https://gea.esac.esa.int/archive/documentation/GDR4/}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Polyanskiy}(2024)}]{Polyanskiy2024}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {M.~N.}\ \bibnamefont
+  {Polyanskiy}},\ }\href {https://doi.org/10.1038/s41597-023-02898-2}
+  {\bibfield  {journal} {\bibinfo  {journal} {Sci. Data}\ }\textbf {\bibinfo
+  {volume} {11}},\ \bibinfo {pages} {94} (\bibinfo {year} {2024})}\BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Menounos}(ated)}]{Menounos}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {B.}~\bibnamefont
+  {Menounos}},\ }\href@noop {} {\bibinfo {title} {{Western Canadian Cryospheric
+  Network}, workshop presentation, slide 15, {Place Glacier} 1965--2005}}
+  (\bibinfo {year} {undated}),\ \bibinfo {note}
+  {https://gwfnet.net/sites/ip3/download/ws4/presentations/1c\_menounos.pdf}\BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Fernandez}\ \emph {et~al.}(2023)\citenamefont
+  {Fernandez}, \citenamefont {Sep{\'u}lveda}, \citenamefont {Limandri} \emph
+  {et~al.}}]{Fernandez2023}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {F.}~\bibnamefont
+  {Fernandez}}, \bibinfo {author} {\bibfnamefont {A.}~\bibnamefont
+  {Sep{\'u}lveda}}, \bibinfo {author} {\bibfnamefont {S.}~\bibnamefont
+  {Limandri}}, \emph {et~al.},\ }\href
+  {https://doi.org/10.1103/PhysRevA.108.052826} {\bibfield  {journal} {\bibinfo
+   {journal} {Phys. Rev. A}\ }\textbf {\bibinfo {volume} {108}},\ \bibinfo
+  {pages} {052826} (\bibinfo {year} {2023})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Brenner}\ \emph {et~al.}(2007)\citenamefont
+  {Brenner}, \citenamefont {Crespo L{\'o}pez-Urrutia}, \citenamefont {Harman}
+  \emph {et~al.}}]{Brenner2007}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {G.}~\bibnamefont
+  {Brenner}}, \bibinfo {author} {\bibfnamefont {J.~R.}\ \bibnamefont {Crespo
+  L{\'o}pez-Urrutia}}, \bibinfo {author} {\bibfnamefont {Z.}~\bibnamefont
+  {Harman}}, \emph {et~al.},\ }\href
+  {https://doi.org/10.1103/PhysRevA.75.032504} {\bibfield  {journal} {\bibinfo
+  {journal} {Phys. Rev. A}\ }\textbf {\bibinfo {volume} {75}},\ \bibinfo
+  {pages} {032504} (\bibinfo {year} {2007})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Bilal}\ \emph {et~al.}(2018)\citenamefont {Bilal},
+  \citenamefont {Volotka}, \citenamefont {Beerwerth},\ and\ \citenamefont
+  {Fritzsche}}]{Bilal2018}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {M.}~\bibnamefont
+  {Bilal}}, \bibinfo {author} {\bibfnamefont {A.~V.}\ \bibnamefont {Volotka}},
+  \bibinfo {author} {\bibfnamefont {R.}~\bibnamefont {Beerwerth}},\ and\
+  \bibinfo {author} {\bibfnamefont {S.}~\bibnamefont {Fritzsche}},\ }\href
+  {https://doi.org/10.1103/PhysRevA.97.052506} {\bibfield  {journal} {\bibinfo
+  {journal} {Phys. Rev. A}\ }\textbf {\bibinfo {volume} {97}},\ \bibinfo
+  {pages} {052506} (\bibinfo {year} {2018})},\ \Eprint
+  {https://arxiv.org/abs/1805.09052} {arXiv:1805.09052} \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Tr{\"a}bert}(2014)}]{Traebert2014}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {E.}~\bibnamefont
+  {Tr{\"a}bert}},\ }\href {https://doi.org/10.3390/atoms2010015} {\bibfield
+  {journal} {\bibinfo  {journal} {Atoms}\ }\textbf {\bibinfo {volume} {2}},\
+  \bibinfo {pages} {15} (\bibinfo {year} {2014})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Vega-Maza}\ \emph {et~al.}(2011)\citenamefont
+  {Vega-Maza}, \citenamefont {Segovia}, \citenamefont {Mart{\'\i}n} \emph
+  {et~al.}}]{VegaMaza2011}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {D.}~\bibnamefont
+  {Vega-Maza}}, \bibinfo {author} {\bibfnamefont {J.~J.}\ \bibnamefont
+  {Segovia}}, \bibinfo {author} {\bibfnamefont {M.~C.}\ \bibnamefont
+  {Mart{\'\i}n}}, \emph {et~al.},\ }\href
+  {https://doi.org/10.1016/j.jct.2011.06.019} {\bibfield  {journal} {\bibinfo
+  {journal} {J. Chem. Thermodyn.}\ }\textbf {\bibinfo {volume} {43}},\ \bibinfo
+  {pages} {1893} (\bibinfo {year} {2011})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Morin}\ \emph {et~al.}(2007)\citenamefont {Morin},
+  \citenamefont {Rousse},\ and\ \citenamefont {Elkaim}}]{Morin2007}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {G.}~\bibnamefont
+  {Morin}}, \bibinfo {author} {\bibfnamefont {G.}~\bibnamefont {Rousse}},\ and\
+  \bibinfo {author} {\bibfnamefont {E.}~\bibnamefont {Elkaim}},\ }\href
+  {https://doi.org/10.2138/am.2007.2361} {\bibfield  {journal} {\bibinfo
+  {journal} {Am. Mineral.}\ }\textbf {\bibinfo {volume} {92}},\ \bibinfo
+  {pages} {193} (\bibinfo {year} {2007})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Navarro}\ \emph {et~al.}(2019)\citenamefont
+  {Navarro}, \citenamefont {Palma}, \citenamefont {Garc{\'\i}a} \emph
+  {et~al.}}]{Navarro2019}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {P.}~\bibnamefont
+  {Navarro}}, \bibinfo {author} {\bibfnamefont {A.~M.}\ \bibnamefont {Palma}},
+  \bibinfo {author} {\bibfnamefont {J.}~\bibnamefont {Garc{\'\i}a}}, \emph
+  {et~al.},\ }\href {https://doi.org/10.1021/acs.jced.9b00334} {\bibfield
+  {journal} {\bibinfo  {journal} {J. Chem. Eng. Data}\ }\textbf {\bibinfo
+  {volume} {64}},\ \bibinfo {pages} {4827} (\bibinfo {year}
+  {2019})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Zor{\k e}bski}\ \emph {et~al.}(2017)\citenamefont
+  {Zor{\k e}bski}, \citenamefont {Zor{\k e}bski}, \citenamefont {Dzida} \emph
+  {et~al.}}]{Zorebski2017}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {E.}~\bibnamefont
+  {Zor{\k e}bski}}, \bibinfo {author} {\bibfnamefont {M.}~\bibnamefont {Zor{\k
+  e}bski}}, \bibinfo {author} {\bibfnamefont {M.}~\bibnamefont {Dzida}}, \emph
+  {et~al.},\ }\href {https://doi.org/10.1021/acs.iecr.6b04780} {\bibfield
+  {journal} {\bibinfo  {journal} {Ind. Eng. Chem. Res.}\ }\textbf {\bibinfo
+  {volume} {56}},\ \bibinfo {pages} {2592} (\bibinfo {year}
+  {2017})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Concepci{\'o}n}\ \emph {et~al.}(2023)\citenamefont
+  {Concepci{\'o}n}, \citenamefont {Moreau}, \citenamefont {Vega-Maza} \emph
+  {et~al.}}]{Concepcion2023}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {E.~I.}\ \bibnamefont
+  {Concepci{\'o}n}}, \bibinfo {author} {\bibfnamefont {A.}~\bibnamefont
+  {Moreau}}, \bibinfo {author} {\bibfnamefont {D.}~\bibnamefont {Vega-Maza}},
+  \emph {et~al.},\ }\href {https://doi.org/10.1016/j.molliq.2023.121575}
+  {\bibfield  {journal} {\bibinfo  {journal} {J. Mol. Liq.}\ }\textbf {\bibinfo
+  {volume} {377}},\ \bibinfo {pages} {121575} (\bibinfo {year}
+  {2023})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Mundhwa}\ and\ \citenamefont
+  {Henni}(2007)}]{Mundhwa2007}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {M.}~\bibnamefont
+  {Mundhwa}}\ and\ \bibinfo {author} {\bibfnamefont {A.}~\bibnamefont
+  {Henni}},\ }\href {https://doi.org/10.1021/je0604232} {\bibfield  {journal}
+  {\bibinfo  {journal} {J. Chem. Eng. Data}\ }\textbf {\bibinfo {volume}
+  {52}},\ \bibinfo {pages} {491} (\bibinfo {year} {2007})}\BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Ochsenbein}\ \emph {et~al.}(2000)\citenamefont
+  {Ochsenbein}, \citenamefont {Bauer},\ and\ \citenamefont
+  {Marcout}}]{Ochsenbein2000}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {F.}~\bibnamefont
+  {Ochsenbein}}, \bibinfo {author} {\bibfnamefont {P.}~\bibnamefont {Bauer}},\
+  and\ \bibinfo {author} {\bibfnamefont {J.}~\bibnamefont {Marcout}},\ }\href
+  {https://doi.org/10.1051/aas:2000169} {\bibfield  {journal} {\bibinfo
+  {journal} {Astron. Astrophys. Suppl. Ser.}\ }\textbf {\bibinfo {volume}
+  {143}},\ \bibinfo {pages} {23} (\bibinfo {year} {2000})}\BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Nidever}\ \emph {et~al.}(2002)\citenamefont
+  {Nidever}, \citenamefont {Marcy}, \citenamefont {Butler}, \citenamefont
+  {Fischer},\ and\ \citenamefont {Vogt}}]{Nidever2002}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {D.~L.}\ \bibnamefont
+  {Nidever}}, \bibinfo {author} {\bibfnamefont {G.~W.}\ \bibnamefont {Marcy}},
+  \bibinfo {author} {\bibfnamefont {R.~P.}\ \bibnamefont {Butler}}, \bibinfo
+  {author} {\bibfnamefont {D.~A.}\ \bibnamefont {Fischer}},\ and\ \bibinfo
+  {author} {\bibfnamefont {S.~S.}\ \bibnamefont {Vogt}},\ }\href
+  {https://doi.org/10.1086/340570} {\bibfield  {journal} {\bibinfo  {journal}
+  {Astrophys. J. Suppl. Ser.}\ }\textbf {\bibinfo {volume} {141}},\ \bibinfo
+  {pages} {503} (\bibinfo {year} {2002})},\ \Eprint
+  {https://arxiv.org/abs/astro-ph/0112477} {arXiv:astro-ph/0112477}
+  \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Stevenson}\ \emph {et~al.}(2023)\citenamefont
+  {Stevenson}, \citenamefont {Haswell}, \citenamefont {Barnes},\ and\
+  \citenamefont {Barstow}}]{Stevenson2023}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {A.~T.}\ \bibnamefont
+  {Stevenson}}, \bibinfo {author} {\bibfnamefont {C.~A.}\ \bibnamefont
+  {Haswell}}, \bibinfo {author} {\bibfnamefont {J.~R.}\ \bibnamefont
+  {Barnes}},\ and\ \bibinfo {author} {\bibfnamefont {J.~K.}\ \bibnamefont
+  {Barstow}},\ }\href {https://doi.org/10.1093/mnras/stad3041} {\bibfield
+  {journal} {\bibinfo  {journal} {Mon. Not. R. Astron. Soc.}\ }\textbf
+  {\bibinfo {volume} {526}},\ \bibinfo {pages} {5155} (\bibinfo {year}
+  {2023})},\ \Eprint {https://arxiv.org/abs/2310.02695} {arXiv:2310.02695}
+  \BibitemShut {NoStop}%
+\end{thebibliography}%

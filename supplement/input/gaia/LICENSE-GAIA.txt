@@ -1,0 +1,6 @@
+Contains data of ESA's mission Gaia, processed by the DPAC, distributed under CC BY-NC 3.0 IGO; credit: ESA, Gaia DPAC. Not for commercial use without ESA's permission.
+
+This licence holds for every file in this folder. Source: Gaia Data Release 4, https://gea.esac.esa.int/archive/
+Licence: https://creativecommons.org/licenses/by-nc/3.0/igo/   Terms: https://www.cosmos.esa.int/web/gaia-users/license
+Changed by the author, December 2026: rows selected, derived columns formed (ratios, angles and their errors), values rounded.
+The column sb9_number in SB9_gaia_side.tsv is the number of the system in the catalogue SB9 (Pourbaix et al. 2004), assigned by our own match of positions.

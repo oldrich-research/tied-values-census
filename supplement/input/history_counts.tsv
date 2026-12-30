@@ -1,0 +1,24 @@
+relation	rule	n	beyond_1	beyond_2	beyond_3	beyond_5	beyond_8	beyond_10
+9	first rule: all giants, parallax as printed	96014	59290	29078	12410	3994	2074	1466
+9	first rule: all giants, but parallax corrected by the archive's estimate of its bias	96014	37988	15178	9266	5322	2815	1957
+9	as in the paper: faint companions, parallax corrected	25734	7624	1148	207	84	50	42
+9	sample of the paper, parallax as printed	25734	15452	6398	1751	119	48	42
+12	first rule: every pair whose angle has an error below 15 degrees	6097	4494	3648	3228	2749	2133	1743
+12	as in the paper: pairs turning by 1 to 100 degrees a year, pull above 5 errors	1630	710	279	134	64	39	34
+12	first rule, only pairs turning by less than 0.1 degree a year	2655	2497	2368	2241	1992	1537	1243
+13	first rule: the same pairs as in 12	6097	3050	1244	494	126	33	16
+13	first rule read another way: own angle with an error below 15 degrees	3161	1798	947	502	133	34	16
+13	as in the paper: pairs of 12 with an error of the mass share below 0.1	1366	614	196	58	12	4	1
+10	no limit on the errors of the two times	4219	1809	610	202	45	20	12
+11	no limit on errors, duration and depth of the eclipses	3656	1655	592	283	113	62	51
+14	single stars of every brightness	179	85	30	15	9	8	5
+left out: inclination of eclipsing stars	all 82 orbit rows of 81 stars, also half and double period, no geometric allowance	82	47	23	12	1	1	1
+left out: inclination of eclipsing stars	equal periods within 2 per cent as planned, no geometric allowance	48	29	19	12	1	1	1
+31	first run, rule written beforehand	115	47	27	17	7	2	1
+31	first run, larger errors in water	115	38	17	10	5	2	1
+31	first run, five associating solutes left out	110	44	25	15	5	1	1
+31	first run as reported: both changes	110	35	15	8	3	1	1
+31	as in the paper: all rows, printed errors only	115	60	42	31	16	8	7
+(iii)	spin 5/2 and more, for which the bound had been stated	44	4	2	2	2	0	0
+(iii)	as in the paper: spin 3/2 and more	46	5	3	3	2	0	0
+3	only the splittings L2-L3 and L1-L3 named in the plan	533	211	104	62	30	11	7

@@ -1,0 +1,1770 @@
+{
+ "differences of logarithms above 2, by relation": {
+  "15": 29,
+  "1": 1,
+  "16": 38,
+  "25": 1,
+  "27": 8,
+  "34": 5,
+  "9": 5,
+  "20": 13
+ },
+ "shares cross": {
+  "1": 0.440876,
+  "2": 0.172116,
+  "3": 0.083298,
+  "5": 0.0329239,
+  "10": 0.0152205
+ },
+ "shares repeat": {
+  "1": 0.373956,
+  "2": 0.161792,
+  "3": 0.089541,
+  "5": 0.0285382,
+  "10": 0.00605713
+ },
+ "shares compiled": {
+  "1": 0.643905,
+  "2": 0.432972,
+  "3": 0.31034,
+  "5": 0.191602,
+  "10": 0.0759759
+ },
+ "range cross": [
+  [
+   0.368356,
+   0.129038,
+   0.0561883,
+   0.0203359,
+   0.00823774
+  ],
+  [
+   0.50261,
+   0.216334,
+   0.113301,
+   0.0481494,
+   0.0232499
+  ]
+ ],
+ "range repeat": [
+  [
+   0.314215,
+   0.0994914,
+   0.047257,
+   0.0132869,
+   0.00184982
+  ],
+  [
+   0.427306,
+   0.215173,
+   0.131727,
+   0.0426269,
+   0.0108717
+  ]
+ ],
+ "difference": {
+  "value": [
+   0.0669195,
+   0.0103242,
+   -0.00624301,
+   0.00438569,
+   0.00916336
+  ],
+  "ci": [
+   [
+    -0.0237152,
+    -0.0590247,
+    -0.0570881,
+    -0.0151669,
+    0.000637574
+   ],
+   [
+    0.155043,
+    0.0852445,
+    0.0454771,
+    0.0256886,
+    0.0182634
+   ]
+  ]
+ },
+ "median relation, cross and repeat": [
+  [
+   0.444579,
+   0.157786,
+   0.0772197,
+   0.0315084,
+   0.0103604
+  ],
+  [
+   0.417142,
+   0.195076,
+   0.0999289,
+   0.036367,
+   0.00487453
+  ]
+ ],
+ "difference, 4 with 6, 10 with 11 and 12 with 13 drawn together": {
+  "units": 11,
+  "ci": [
+   [
+    -0.026136,
+    -0.0586345,
+    -0.0566937,
+    -0.0147862,
+    0.00098938
+   ],
+   [
+    0.156108,
+    0.087761,
+    0.0474282,
+    0.0270753,
+    0.0188213
+   ]
+  ]
+ },
+ "rows still misread in 2, 15, 16 and 17": {
+  "2": {
+   "kept": {
+    "sample": 60,
+    "wrong": 2,
+    "undecided": 1,
+    "beyond_2": 0,
+    "ci": [
+     0.0104323,
+     0.139243
+    ]
+   },
+   "left out": {
+    "sample": 40,
+    "wrong": 2,
+    "undecided": 0,
+    "beyond_2": 0,
+    "ci": [
+     0.00611365,
+     0.169197
+    ]
+   },
+   "share": 0.0221729,
+   "lowest": 0.021059,
+   "at_the_observed_shares": 0.0229621,
+   "highest": 0.028263
+  },
+  "15": {
+   "kept": {
+    "sample": 80,
+    "wrong": 3,
+    "undecided": 0,
+    "beyond_2": 0,
+    "ci": [
+     0.00780119,
+     0.105702
+    ]
+   },
+   "left out": {
+    "sample": 40,
+    "wrong": 4,
+    "undecided": 0,
+    "beyond_2": 2,
+    "ci": [
+     0.0279254,
+     0.236637
+    ]
+   },
+   "share": 0.185295,
+   "lowest": 0.183171,
+   "at_the_observed_shares": 0.194072,
+   "highest": 0.211127
+  },
+  "16": {
+   "kept": {
+    "sample": 80,
+    "wrong": 2,
+    "undecided": 2,
+    "beyond_2": 0,
+    "ci": [
+     0.0137894,
+     0.123099
+    ]
+   },
+   "left out": {
+    "sample": 40,
+    "wrong": 7,
+    "undecided": 0,
+    "beyond_2": 3,
+    "ci": [
+     0.0733827,
+     0.32779
+    ]
+   },
+   "share": 0.204857,
+   "lowest": 0.18707,
+   "at_the_observed_shares": 0.226439,
+   "highest": 0.268246
+  },
+  "17": {
+   "kept": {
+    "sample": 80,
+    "wrong": 0,
+    "undecided": 1,
+    "beyond_2": 0,
+    "ci": [
+     0.000316423,
+     0.0676878
+    ]
+   },
+   "left out": {
+    "sample": 40,
+    "wrong": 0,
+    "undecided": 1,
+    "beyond_2": 0,
+    "ci": [
+     0.000632745,
+     0.131586
+    ]
+   },
+   "share": 0.0914978,
+   "lowest": 0.0912726,
+   "at_the_observed_shares": 0.092612,
+   "highest": 0.0990579
+  },
+  "difference": {
+   "printed": 0.0103242,
+   "at_the_observed_shares": 0.00513486,
+   "lowest": -0.00588563,
+   "highest": 0.0141153
+  }
+ },
+ "main comparison without relations 2": {
+  "relations": [
+   13,
+   6
+  ],
+  "cross": 0.183651,
+  "repeat": 0.161792,
+  "difference": 0.0218583,
+  "ci": [
+   -0.0453697,
+   0.0950315
+  ]
+ },
+ "main comparison without relations 15, 16 and 17": {
+  "relations": [
+   14,
+   3
+  ],
+  "cross": 0.172116,
+  "repeat": 0.163035,
+  "difference": 0.00908172,
+  "ci": [
+   -0.0880938,
+   0.126919
+  ]
+ },
+ "main comparison without relations 2, 15, 16 and 17": {
+  "relations": [
+   13,
+   3
+  ],
+  "cross": 0.183651,
+  "repeat": 0.163035,
+  "difference": 0.0206158,
+  "ci": [
+   -0.0747746,
+   0.137142
+  ]
+ },
+ "power": {
+  "2": {
+   "se": 0.0398585,
+   "df": 10.3652,
+   "detect80": 0.123467,
+   "detect50": 0.0861401,
+   "power_at_8": 0.444801,
+   "welch": [
+    -0.0780637,
+    0.0987121
+   ]
+  },
+  "3": {
+   "se": 0.0283863,
+   "df": 9.21238,
+   "detect80": 0.0891439,
+   "detect50": 0.062147,
+   "power_at_8": 0.711296,
+   "welch": [
+    -0.0702323,
+    0.0577463
+   ]
+  },
+  "5": {
+   "se": 0.0112409,
+   "df": 12.7271,
+   "detect80": 0.0341359,
+   "detect50": 0.023838,
+   "power_at_8": 0.999997,
+   "welch": [
+    -0.0199519,
+    0.0287233
+   ]
+  }
+ },
+ "counts": {
+  "two_sided": 103990,
+  "usable_nominal": 98810,
+  "cross_rows": 45315,
+  "repeat_rows": 53495,
+  "one_sided": {
+   "orbits": 163685,
+   "optics": 3441,
+   "magnets": 46,
+   "periastron": 113481,
+   "kratzer": 536
+  },
+  "total": 385179,
+  "relations": 42
+ },
+ "one row drawn from all rows, cross": [
+  0.347722,
+  0.0989959,
+  0.0408915,
+  0.0165729,
+  0.00560521
+ ],
+ "sensitivity": [
+  [
+   "all relations, as defined",
+   14,
+   6,
+   17.21164,
+   16.17923,
+   1.032416,
+   8.329801,
+   8.954102,
+   3.292391,
+   2.853822
+  ],
+  [
+   "version 1: transverse residual without covariance (12, 13), error of e omitted (9)",
+   14,
+   6,
+   16.86028,
+   16.17923,
+   0.6810555,
+   8.217492,
+   8.954102,
+   3.268917,
+   2.853822
+  ],
+  [
+   "transverse residual instead of angle in 12 and 13",
+   14,
+   6,
+   17.10069,
+   16.17923,
+   0.9214644,
+   8.226619,
+   8.954102,
+   3.23373,
+   2.853822
+  ],
+  [
+   "14 (radial speed) counted as repeat",
+   13,
+   7,
+   17.37011,
+   16.03241,
+   1.337703,
+   8.411115,
+   8.713906,
+   3.219312,
+   3.052194
+  ],
+  [
+   "2 and 14 counted as repeats",
+   12,
+   8,
+   18.63285,
+   14.30552,
+   4.327328,
+   9.028892,
+   7.74939,
+   3.450633,
+   2.726102
+  ],
+  [
+   "14 and 20 exchanged",
+   14,
+   6,
+   17.87866,
+   14.62285,
+   3.255816,
+   9.049388,
+   7.275067,
+   3.378088,
+   2.653863
+  ],
+  [
+   "without nuclei",
+   11,
+   3,
+   17.87904,
+   16.30347,
+   1.575572,
+   8.417567,
+   10.16073,
+   3.431581,
+   3.050459
+  ],
+  [
+   "without atoms",
+   12,
+   6,
+   15.60631,
+   16.17923,
+   -0.5729168,
+   7.501806,
+   8.954102,
+   3.003293,
+   2.853822
+  ],
+  [
+   "without particles",
+   12,
+   6,
+   17.72336,
+   16.17923,
+   1.544131,
+   8.664033,
+   8.954102,
+   3.522193,
+   2.853822
+  ],
+  [
+   "without crystals",
+   13,
+   6,
+   15.95049,
+   16.17923,
+   -0.2287312,
+   7.303188,
+   8.954102,
+   2.704963,
+   2.853822
+  ],
+  [
+   "without stars",
+   8,
+   4,
+   19.98376,
+   18.16369,
+   1.820074,
+   10.61802,
+   10.14734,
+   4.144522,
+   3.353433
+  ],
+  [
+   "without asteroids",
+   14,
+   5,
+   17.21164,
+   14.51711,
+   2.69453,
+   8.329801,
+   7.275535,
+   3.292391,
+   2.336151
+  ],
+  [
+   "only relations in the initial plans",
+   11,
+   2,
+   14.59811,
+   11.16349,
+   3.434618,
+   6.702433,
+   5.460242,
+   2.589278,
+   1.782399
+  ],
+  [
+   "initial plans plus dated additions",
+   12,
+   4,
+   16.18215,
+   16.85998,
+   -0.6778329,
+   7.950211,
+   10.03421,
+   3.284252,
+   3.179043
+  ],
+  [
+   "one vote per cluster inside each relation",
+   14,
+   6,
+   16.40855,
+   16.65492,
+   -0.2463751,
+   7.575049,
+   10.21515,
+   3.235717,
+   2.636843
+  ],
+  [
+   "every comparison one vote",
+   14,
+   6,
+   9.899592,
+   10.31498,
+   -0.415391,
+   4.089154,
+   4.058323,
+   1.657288,
+   1.031872
+  ],
+  [
+   "every cluster one vote",
+   14,
+   6,
+   9.227691,
+   14.40318,
+   -5.175493,
+   3.580135,
+   7.066182,
+   1.438589,
+   1.974632
+  ],
+  [
+   "without 7, 8, 20 (error scale incomplete)",
+   12,
+   5,
+   14.74347,
+   14.51711,
+   0.2263587,
+   6.82483,
+   7.275535,
+   2.568058,
+   2.336151
+  ],
+  [
+   "without 2, 7, 8, 20",
+   11,
+   5,
+   15.88221,
+   14.51711,
+   1.365102,
+   7.354562,
+   7.275535,
+   2.761203,
+   2.336151
+  ],
+  [
+   "errors enlarged as in our first run",
+   14,
+   6,
+   15.47126,
+   15.47633,
+   -0.00506408,
+   6.796733,
+   8.287195,
+   2.80909,
+   2.615329
+  ],
+  [
+   "exact zeros dropped",
+   14,
+   6,
+   17.33668,
+   16.46631,
+   0.8703753,
+   8.40827,
+   9.103437,
+   3.330934,
+   2.896762
+  ],
+  [
+   "timing errors in 18 halved (their definition is unclear)",
+   14,
+   6,
+   17.21164,
+   19.34378,
+   -2.132141,
+   8.329801,
+   10.32541,
+   3.292391,
+   2.959307
+  ],
+  [
+   "without relations 2, 5, 9 to 17 and 19 (relation 1 still uses ENSDF)",
+   6,
+   2,
+   23.40534,
+   14.14363,
+   9.261708,
+   12.4655,
+   9.306381,
+   4.809389,
+   2.721088
+  ],
+  [
+   "9, 12 and 13 selected by the rules written before the first look",
+   14,
+   6,
+   22.53988,
+   16.17923,
+   6.360652,
+   12.66554,
+   8.954102,
+   6.591168,
+   2.853822
+  ],
+  [
+   "eclipsing stars as a 15th cross-check, the 74 of the first run",
+   15,
+   6,
+   17.59573,
+   16.17923,
+   1.416505,
+   8.405112,
+   8.954102,
+   3.072899,
+   2.853822
+  ],
+  [
+   "eclipsing stars as a 15th cross-check, the 48 that meet the written rule",
+   15,
+   6,
+   18.70309,
+   16.17923,
+   2.523862,
+   9.441148,
+   8.954102,
+   3.211788,
+   2.853822
+  ]
+ ],
+ "history": {
+  "9, 12, 13 by the rules written before the first look": {
+   "cross": 0.225399,
+   "repeat": 0.161792,
+   "difference": 0.0636065,
+   "ci": [
+    -0.020242,
+    0.159206
+   ],
+   "welch": [
+    -0.0397693,
+    0.166982
+   ]
+  },
+  "the same, parallax corrected in 9": {
+   "cross": 0.215058,
+   "repeat": 0.161792,
+   "difference": 0.0532658,
+   "ci": [
+    -0.029667,
+    0.149144
+   ],
+   "welch": [
+    -0.0497928,
+    0.156324
+   ]
+  },
+  "the same, parallax corrected in 9 and own angle in 13": {
+   "cross": 0.221883,
+   "repeat": 0.161792,
+   "difference": 0.060091,
+   "ci": [
+    -0.024031,
+    0.156452
+   ],
+   "welch": [
+    -0.0436492,
+    0.163831
+   ]
+  },
+  "only 9": {
+   "cross": 0.190562,
+   "repeat": 0.161792,
+   "difference": 0.02877,
+   "ci": [
+    -0.0402514,
+    0.103317
+   ],
+   "welch": [
+    -0.0592488,
+    0.116789
+   ]
+  },
+  "only 12": {
+   "cross": 0.202628,
+   "repeat": 0.161792,
+   "difference": 0.0408357,
+   "ci": [
+    -0.0451173,
+    0.139609
+   ],
+   "welch": [
+    -0.065277,
+    0.146948
+   ]
+  },
+  "only 13": {
+   "cross": 0.176441,
+   "repeat": 0.161792,
+   "difference": 0.0146492,
+   "ci": [
+    -0.0547572,
+    0.0894033
+   ],
+   "welch": [
+    -0.0737328,
+    0.103031
+   ]
+  },
+  "9, 12, 13 by the first rules and the 48 eclipsing stars": {
+   "cross": 0.236761,
+   "repeat": 0.161792,
+   "difference": 0.0749688,
+   "ci": [
+    -0.0092684,
+    0.168218
+   ],
+   "welch": [
+    -0.0272678,
+    0.177205
+   ]
+  },
+  "with 74 eclipsing stars": {
+   "cross": 0.175957,
+   "repeat": 0.161792,
+   "difference": 0.014165,
+   "ci": [
+    -0.0541634,
+    0.0882067
+   ],
+   "welch": [
+    -0.0732007,
+    0.101531
+   ]
+  },
+  "with 48 eclipsing stars": {
+   "cross": 0.187031,
+   "repeat": 0.161792,
+   "difference": 0.0252386,
+   "ci": [
+    -0.0481941,
+    0.103978
+   ],
+   "welch": [
+    -0.0657534,
+    0.116231
+   ]
+  },
+  "without the limits of 10, 11 and 14": {
+   "cross": 0.173719,
+   "repeat": 0.161792,
+   "difference": 0.0119269,
+   "ci": [
+    -0.0571456,
+    0.0868059
+   ],
+   "welch": [
+    -0.0764082,
+    0.100262
+   ]
+  },
+  "the same three by the first rules, beyond 1, 3, 5, 10 errors": [
+   {
+    "cross": 0.488984,
+    "repeat": 0.373956,
+    "difference": 0.115027,
+    "ci": [
+     0.0174308,
+     0.21051
+    ],
+    "welch": [
+     0.00465642,
+     0.225398
+    ]
+   },
+   {
+    "cross": 0.126655,
+    "repeat": 0.089541,
+    "difference": 0.0371144,
+    "ci": [
+     -0.0322215,
+     0.121715
+    ],
+    "welch": [
+     -0.0502712,
+     0.1245
+    ]
+   },
+   {
+    "cross": 0.0659117,
+    "repeat": 0.0285382,
+    "difference": 0.0373735,
+    "ci": [
+     -0.00700801,
+     0.106342
+    ],
+    "welch": [
+     -0.0299307,
+     0.104678
+    ]
+   },
+   {
+    "cross": 0.0352596,
+    "repeat": 0.00605713,
+    "difference": 0.0292025,
+    "ci": [
+     0.0035952,
+     0.0717861
+    ],
+    "welch": [
+     -0.0134693,
+     0.0718743
+    ]
+   }
+  ],
+  "the same three by the first rules, beyond eight errors": {
+   "cross": 0.0457617,
+   "repeat": 0.00950669,
+   "difference": 0.036255,
+   "ci": [
+    0.00484549,
+    0.0880802
+   ],
+   "welch": [
+    -0.0155937,
+    0.0881038
+   ]
+  },
+  "without any star": {
+   "cross": 0.199838,
+   "repeat": 0.181637,
+   "difference": 0.0182007,
+   "ci": [
+    -0.0671746,
+    0.104643
+   ],
+   "welch": [
+    -0.0916058,
+    0.128007
+   ]
+  },
+  "equal lifetimes kept in 16": {
+   "cross": 0.172116,
+   "repeat": 0.15572,
+   "difference": 0.0163967,
+   "ci": [
+    -0.0521963,
+    0.0895019
+   ],
+   "welch": [
+    -0.0697213,
+    0.102515
+   ]
+  },
+  "only the splittings of the plan in 3": {
+   "cross": 0.169445,
+   "repeat": 0.161792,
+   "difference": 0.00765252,
+   "ci": [
+    -0.0610075,
+    0.0824271
+   ],
+   "welch": [
+    -0.0804325,
+    0.0957375
+   ]
+  },
+  "beyond eight errors, relations as defined": {
+   "cross": 0.0209003,
+   "repeat": 0.00950669,
+   "difference": 0.0113936,
+   "ci": [
+    0.000552804,
+    0.0229016
+   ],
+   "welch": [
+    -0.00133075,
+    0.0241179
+   ]
+  },
+  "beyond two errors, relation, n, share": [
+   [
+    "9",
+    "first rule: all giants, parallax as printed",
+    96014,
+    29078,
+    0.302852
+   ],
+   [
+    "9",
+    "first rule: all giants, but parallax corrected by the archive's estimate of its bias",
+    96014,
+    15178,
+    0.158081
+   ],
+   [
+    "9",
+    "as in the paper: faint companions, parallax corrected",
+    25734,
+    1148,
+    0.0446102
+   ],
+   [
+    "9",
+    "sample of the paper, parallax as printed",
+    25734,
+    6398,
+    0.248621
+   ],
+   [
+    "12",
+    "first rule: every pair whose angle has an error below 15 degrees",
+    6097,
+    3648,
+    0.598327
+   ],
+   [
+    "12",
+    "as in the paper: pairs turning by 1 to 100 degrees a year, pull above 5 errors",
+    1630,
+    279,
+    0.171166
+   ],
+   [
+    "12",
+    "first rule, only pairs turning by less than 0.1 degree a year",
+    2655,
+    2368,
+    0.891902
+   ],
+   [
+    "13",
+    "first rule: the same pairs as in 12",
+    6097,
+    1244,
+    0.204035
+   ],
+   [
+    "13",
+    "first rule read another way: own angle with an error below 15 degrees",
+    3161,
+    947,
+    0.299589
+   ],
+   [
+    "13",
+    "as in the paper: pairs of 12 with an error of the mass share below 0.1",
+    1366,
+    196,
+    0.143485
+   ],
+   [
+    "10",
+    "no limit on the errors of the two times",
+    4219,
+    610,
+    0.144584
+   ],
+   [
+    "11",
+    "no limit on errors, duration and depth of the eclipses",
+    3656,
+    592,
+    0.161926
+   ],
+   [
+    "14",
+    "single stars of every brightness",
+    179,
+    30,
+    0.167598
+   ],
+   [
+    "left out: inclination of eclipsing stars",
+    "all 82 orbit rows of 81 stars, also half and double period, no geometric allowance",
+    82,
+    23,
+    0.280488
+   ],
+   [
+    "left out: inclination of eclipsing stars",
+    "equal periods within 2 per cent as planned, no geometric allowance",
+    48,
+    19,
+    0.395833
+   ],
+   [
+    "31",
+    "first run, rule written beforehand",
+    115,
+    27,
+    0.234783
+   ],
+   [
+    "31",
+    "first run, larger errors in water",
+    115,
+    17,
+    0.147826
+   ],
+   [
+    "31",
+    "first run, five associating solutes left out",
+    110,
+    25,
+    0.227273
+   ],
+   [
+    "31",
+    "first run as reported: both changes",
+    110,
+    15,
+    0.136364
+   ],
+   [
+    "31",
+    "as in the paper: all rows, printed errors only",
+    115,
+    42,
+    0.365217
+   ],
+   [
+    "(iii)",
+    "spin 5/2 and more, for which the bound had been stated",
+    44,
+    2,
+    0.0454545
+   ],
+   [
+    "(iii)",
+    "as in the paper: spin 3/2 and more",
+    46,
+    3,
+    0.0652174
+   ],
+   [
+    "3",
+    "only the splittings L2-L3 and L1-L3 named in the plan",
+    533,
+    104,
+    0.195122
+   ]
+  ],
+  "13 relations of liquids and crystals, mean share beyond two errors": {
+   "printed": 0.432972,
+   "allowances_of_the_first_run_in_22_31_32": 0.407237,
+   "second_program_in_21_25_26_27_29_30": 0.344533,
+   "counts_22_31_32": {
+    "22": [
+     24,
+     30,
+     53
+    ],
+    "31": [
+     27,
+     42,
+     115
+    ],
+    "32": [
+     3,
+     4,
+     11
+    ]
+   }
+  },
+  "inside one field: nuclei, stars": [
+   [
+    0.147645,
+    0.16055
+   ],
+   [
+    0.135155,
+    0.122103
+   ]
+  ],
+  "weak lines in neutron capture, first and corrected pairs": [
+   [
+    "pairs of the first run",
+    50,
+    122,
+    0.028411
+   ],
+   [
+    "corrected pairs",
+    49,
+    119,
+    0.033146
+   ]
+  ]
+ },
+ "main comparison without 3 and 8 (X-ray loops, mineral densities)": {
+  "relations": [
+   12,
+   6
+  ],
+  "cross": 0.15342,
+  "repeat": 0.161792,
+  "difference": -0.00837231,
+  "medians": [
+   1.33035,
+   3.74158
+  ]
+ },
+ "main comparison only relations whose rows are in the package (without 1, 3, 8, 18, 19)": {
+  "relations": [
+   11,
+   4
+  ],
+  "cross": 0.144771,
+  "repeat": 0.181637,
+  "difference": -0.0368655,
+  "medians": [
+   1.32292,
+   3.61275
+  ]
+ },
+ "percentiles nominal": {
+  "n": 20,
+  "q68": 1.34567,
+  "q68_ci": [
+   1.28683,
+   1.42521
+  ],
+  "q95": 4.03737,
+  "q95_ci": [
+   3.04367,
+   4.52547
+  ],
+  "loo": [
+   1.33777,
+   1.35357
+  ],
+  "inside": [
+   0.694484,
+   0.952442
+  ],
+  "above1": 16,
+  "lower_above1": 15,
+  "upper_below1": [
+   2,
+   9,
+   17
+  ]
+ },
+ "percentiles cross": {
+  "n": 14,
+  "q68": 1.35554,
+  "q68_ci": [
+   1.28829,
+   1.44993
+  ],
+  "q95": 3.74158,
+  "q95_ci": [
+   3.00472,
+   4.48452
+  ],
+  "loo": [
+   1.33777,
+   1.3733
+  ],
+  "inside": [
+   0.680991,
+   0.953534
+  ],
+  "above1": 12,
+  "lower_above1": 11,
+  "upper_below1": [
+   2,
+   9
+  ]
+ },
+ "percentiles repeat": {
+  "n": 6,
+  "q68": 1.33165,
+  "q68_ci": [
+   0.887676,
+   1.48429
+  ],
+  "q95": 4.42034,
+  "q95_ci": [
+   2.28409,
+   5.24339
+  ],
+  "loo": [
+   1.30973,
+   1.35357
+  ],
+  "inside": [
+   0.725968,
+   0.949893
+  ],
+  "above1": 4,
+  "lower_above1": 4,
+  "upper_below1": [
+   17
+  ]
+ },
+ "percentiles compiled": {
+  "n": 13,
+  "q68": 2.54468,
+  "q68_ci": [
+   2.25432,
+   3.40467
+  ],
+  "q95": 9.99681,
+  "q95_ci": [
+   7.61065,
+   13.011
+  ],
+  "loo": [
+   2.4793,
+   2.90736
+  ],
+  "inside": [
+   0.450778,
+   0.756896
+  ],
+  "above1": 13,
+  "lower_above1": 11,
+  "upper_below1": []
+ },
+ "percentiles all": {
+  "n": 37,
+  "q68": 1.44993,
+  "q68_ci": [
+   1.33777,
+   2.07576
+  ],
+  "q95": 4.53986,
+  "q95_ci": [
+   3.61275,
+   7.61065
+  ],
+  "loo": [
+   1.44822,
+   1.45126
+  ],
+  "inside": [
+   0.593465,
+   0.871085
+  ],
+  "above1": 33,
+  "lower_above1": 29,
+  "upper_below1": [
+   2,
+   17,
+   9
+  ]
+ },
+ "percentiles without 7, 8, 20": {
+  "n": 17,
+  "q68": 1.32292,
+  "q68_ci": [
+   1.26084,
+   1.39791
+  ],
+  "q95": 3.61275,
+  "q95_ci": [
+   2.90699,
+   4.51108
+  ],
+  "loo": [
+   1.31933,
+   1.33035
+  ],
+  "inside": [
+   0.719337,
+   0.961742
+  ],
+  "above1": 13,
+  "lower_above1": 12,
+  "upper_below1": [
+   2,
+   9,
+   17
+  ]
+ },
+ "student, nominal": [
+  2.31673,
+  1.01484
+ ],
+ "concentration": {
+  "A_branching": [
+   96,
+   9,
+   271
+  ],
+  "M_freezing": [
+   237,
+   19,
+   149
+  ]
+ },
+ "second program": {
+  "compress": [
+   3.28463,
+   1.53107
+  ],
+  "triple_p": [
+   2.07576,
+   1.23304
+  ],
+  "triple_H": [
+   2.54468,
+   1.00038
+  ],
+  "freezing": [
+   7.79052,
+   2.79471
+  ],
+  "diffusivity": [
+   1.10028,
+   1.26767
+  ],
+  "excess_cp": [
+   3.27005,
+   3.01728
+  ]
+ },
+ "E2: with floors and scale factors, without": [
+  1.37789,
+  1.71026
+ ],
+ "masses": {
+  "used": {
+   "n": 2370,
+   "q68": 0.934513,
+   "shares": [
+    0.0518987,
+    0.00421941,
+    0.000421941
+   ]
+  },
+  "unused": {
+   "n": 6654,
+   "q68": 1.43395,
+   "shares": [
+    0.215059,
+    0.122633,
+    0.0521491
+   ]
+  },
+  "not_mass": {
+   "n": 5553,
+   "q68": 1.23703,
+   "shares": [
+    0.17396,
+    0.0918422,
+    0.0415991
+   ]
+  },
+  "mass_rows": 3495,
+  "used_with_enlarged_error": 49
+ },
+ "alpha rows without a printed level error": [
+  41,
+  0.437997
+ ],
+ "lifetimes under the rule of Table III (differences above 2 set aside): pairs, share beyond two errors": [
+  2227,
+  0.191289
+ ],
+ "lifetime rules": {
+  "collapse equal values of a level first": [
+   2105,
+   1.42426,
+   0.209026
+  ],
+  "all": [
+   2755,
+   1.15031,
+   0.168421
+  ],
+  "drop equal value and equal error": [
+   2338,
+   1.36731,
+   0.19846
+  ],
+  "drop equal value (used here)": [
+   2265,
+   1.40391,
+   0.204857
+  ]
+ },
+ "ties": [
+  490.0,
+  73.0
+ ],
+ "lifetimes printed to the same place": {
+  "pairs": 2565,
+  "ties": 434,
+  "one_step": 106,
+  "two_steps": 88,
+  "ties_with_same_error": 379
+ },
+ "source keys (pairs, one side without key, common key)": {
+  "A_branching": [
+   2693,
+   266,
+   405
+  ],
+  "A_lifetime": [
+   2265,
+   195,
+   88
+  ],
+  "A_energy": [
+   47411,
+   2872,
+   2083
+  ]
+ },
+ "loops with a common source": [
+  534,
+  701
+ ],
+ "stars of 11 in 10, of 13 in 12": [
+  [
+   777,
+   777
+  ],
+  [
+   1366,
+   1366
+  ]
+ ],
+ "energies: exact zeros, q68 without them": [
+  3506,
+  0.995037
+ ],
+ "branching near zero": [
+  0.0683253,
+  0.0398776,
+  0.0304525
+ ],
+ "orbit in light above the velocity orbit": {
+  "n": 163685,
+  "above_3_4_5": [
+   449,
+   192,
+   108
+  ],
+  "version_1": [
+   487,
+   201,
+   112
+  ],
+  "above_4_and_log_015": 182,
+  "above_4_and_ratio_115": 183,
+  "hot": [
+   41,
+   1072
+  ],
+  "cool": [
+   11,
+   13907
+  ]
+ },
+ "optics": {
+  "transparent": [
+   2548,
+   43
+  ],
+  "absorbing": [
+   893,
+   144
+  ],
+  "no_absorption_given": [
+   813,
+   17
+  ]
+ },
+ "magnets bound": [
+  3,
+  46
+ ],
+ "periastron": {
+  "n": 113481,
+  "sin": 0.00128575,
+  "err": 0.00209905,
+  "cos": 0.00706494,
+  "cos_err_rows": 0.00215684,
+  "half_B": 56685,
+  "half_B_sin": -0.000722755,
+  "half_B_sun_like_below_2_d": [
+   1951,
+   0.0435702,
+   0.0160087,
+   0.0172681
+  ],
+  "half_B_rest_cos": 0.00302686
+ },
+ "kratzer": {
+  "n": 536,
+  "S": 0.0344391,
+  "beyond_factor_5": 17,
+  "of_these_within_12_per_cent_of_a_power_of_ten": 13,
+  "the_next_one_is_off_by": 0.126978
+ },
+ "flow calorimetry": {
+  "others": {
+   "sets": 16,
+   "positive": 11,
+   "papers": 10,
+   "mean": 0.343521,
+   "median": 0.263736,
+   "rng": [
+    -0.283312,
+    1.17309
+   ]
+  },
+  "group": {
+   "sets": 24,
+   "positive": 24,
+   "papers": 8,
+   "mean": 1.05043,
+   "median": 1.12123,
+   "rng": [
+    0.189168,
+    1.72717
+   ]
+  },
+  "group, other density paper": {
+   "sets": 14,
+   "positive": 14,
+   "papers": 8,
+   "mean": 1.00283,
+   "median": 1.07194,
+   "rng": [
+    0.189168,
+    1.72717
+   ]
+  },
+  "sealed half, method level: flow; DSC": [
+   [
+    11,
+    12,
+    0.993265
+   ],
+   [
+    3,
+    4,
+    0.0224685
+   ]
+  ],
+  "sealed half, all methods but flow together (the control as first recorded)": [
+   3,
+   5,
+   0.0183549
+  ],
+  "sealed half, distinct pure liquids in the flow sets": 10
+ },
+ "beta": {
+  "UBCF 3": [
+   140,
+   194,
+   -61.15
+  ],
+  "UBCF 6": [
+   171,
+   244,
+   -106.5
+  ],
+  "U 3": [
+   95,
+   143,
+   -37.0
+  ],
+  "U 6": [
+   93,
+   143,
+   -42.0
+  ]
+ },
+ "beta, medians per decay, half A": [
+  199,
+  515,
+  1.42773e-07
+ ],
+ "beta, medians per decay, half B": [
+  209,
+  526,
+  1.42736e-06
+ ],
+ "new parent masses higher, lower, all": [
+  6,
+  7,
+  14
+ ],
+ "xray": {
+  "elements": 89,
+  "all": [
+   38,
+   340,
+   35,
+   1064
+  ],
+  "A": [
+   15,
+   144,
+   18,
+   523
+  ],
+  "B": [
+   23,
+   196,
+   17,
+   541
+  ],
+  "gap": [
+   2.76854,
+   13.5722
+  ]
+ },
+ "proton capture": {
+  "discovery": {
+   "short": 110,
+   "n": 165,
+   "nuclides": 34,
+   "per_cent": -19.431,
+   "ci": [
+    -26.8616,
+    -4.54545
+   ],
+   "wilcoxon": 3.36563e-07
+  },
+  "discovery, 5 fs to 1 ps": {
+   "short": 97,
+   "n": 135,
+   "nuclides": 23,
+   "per_cent": -21.4286,
+   "ci": [
+    -29.9334,
+    -9.31034
+   ],
+   "wilcoxon": 5.08226e-08
+  },
+  "new": {
+   "short": 6,
+   "n": 12,
+   "nuclides": 4,
+   "per_cent": -2.58413,
+   "ci": [
+    -14.2857,
+    11.1111
+   ],
+   "wilcoxon": 0.515137
+  }
+ },
+ "glaciers": {
+  "seal to the letter, half B, below 0.8": {
+   "n": 11,
+   "neg": 8,
+   "median": -0.254,
+   "se": 0.162045,
+   "ratio": 1.56747
+  },
+  "land, dry": {
+   "n": 26,
+   "neg": 24,
+   "median": -0.2115,
+   "se": 0.0221706,
+   "ratio": 9.53967
+  },
+  "land, dry, half B": {
+   "n": 8,
+   "neg": 7,
+   "median": -0.27,
+   "se": 0.143166,
+   "ratio": 1.88592
+  },
+  "land, dry, no calibration remark": {
+   "n": 17,
+   "neg": 16,
+   "median": -0.174,
+   "se": 0.022474,
+   "ratio": 7.74229
+  },
+  "land, snowy": {
+   "n": 93,
+   "neg": 50,
+   "median": -0.021,
+   "se": 0.0259434,
+   "ratio": 0.809456
+  }
+ },
+ "compressibility, standard deviations of 100 d, rows with |100 d| < 15": {
+  "rows": 371,
+  "first-author name": 1.43706,
+  "liquid": 0.837309,
+  "paper": 2.34156,
+  "rest": 2.30469
+ },
+ "compressibility, standard deviations of 100 d, all rows": {
+  "rows": 379,
+  "left_out_above": 8,
+  "first-author name": 0.0,
+  "liquid": 1.26,
+  "paper": 0.0,
+  "rest": 6.17
+ },
+ "offsets": {
+  "S_eclipse_clock": [
+   0.000519741,
+   -1.68401e-05,
+   0.00109065
+  ],
+  "M_evaporation": [
+   -0.00528916,
+   -0.00884506,
+   -0.00125976
+  ],
+  "M_compress": [
+   -0.00670404,
+   -0.0120344,
+   -0.00295598
+  ],
+  "A_be2": [
+   -0.0137672,
+   -0.0243244,
+   -0.00248438
+  ],
+  "S_orbits": [
+   -0.00421613,
+   -0.00501021,
+   -0.0033235
+  ],
+  "S_central": [
+   -0.00479565,
+   -0.00860551,
+   -0.000294782
+  ],
+  "S_third_law": [
+   0.00362567,
+   -0.00255496,
+   0.0112878
+  ]
+ },
+ "one median per substance": {
+  "M_compress": [
+   -0.0054152,
+   0.00259683
+  ],
+  "M_evaporation": [
+   -0.000248058,
+   0.00236545
+  ]
+ },
+ "minerals below 2.89": [
+  1103,
+  -0.0015,
+  0.000493469
+ ]
+}

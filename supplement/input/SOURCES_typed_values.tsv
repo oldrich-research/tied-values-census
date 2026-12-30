@@ -1,0 +1,91 @@
+file	object	source
+M_magnets	GdBO3	arXiv:2504.08636
+M_magnets	Gd2Sn2O7	arXiv:2303.01773, 1502.00721
+M_magnets	Gd2Ti2O7	arXiv:cond-mat/0404529, 1502.00721
+M_magnets	Gd3Mg2Sb3O14	arXiv:2303.01773, 1906.10443
+M_magnets	Gd3Ga5O12	arXiv:cond-mat/0404529, 1501.03361
+M_magnets	Ba8MnNb6O24	arXiv:1905.01049
+M_magnets	RbFe(MoO4)2	arXiv:cond-mat/0210262
+M_magnets	K2Mn(SeO3)2	arXiv:2602.11983
+M_magnets	NH4Fe(PO3F)2	arXiv:2502.06422
+M_magnets	Na3Fe(PO4)2	arXiv:2201.10467
+M_magnets	Na3Cr(PO4)2	arXiv:2606.17658
+M_magnets	FeP3SiO11	arXiv:2407.09858
+M_magnets	K4MnMo4O15	arXiv:2510.12682
+M_magnets	HgCr2O4	arXiv:cond-mat/0609470, 1302.3664
+M_magnets	NiCl2(pym)2	arXiv:2405.15623
+M_magnets	NiBr2(pym)2	arXiv:2405.15623
+M_magnets	CuPOF	arXiv:2005.12058
+M_magnets	Cu(N2H5)2(SO4)2	arXiv:1607.01846
+M_magnets	AgVOAsO4	arXiv:1101.2546
+M_magnets	KYbO2	arXiv:2303.12448
+M_magnets	Na2BaNi(PO4)2	arXiv:2107.00303
+X_magnets_bound	EuCo2P2	arXiv:1607.00247, 1512.02958
+X_magnets_bound	EuCo2As2	arXiv:1801.08941, 1809.02653
+X_magnets_bound	EuNi1.95As2	arXiv:1907.04813
+X_magnets_bound	EuCu2As2	arXiv:1503.06074
+X_magnets_bound	EuCu1.82Sb2	arXiv:1503.06074
+X_magnets_bound	EuPd2As2	arXiv:1402.3552
+X_magnets_bound	EuNiGe3	arXiv:1402.0094
+X_magnets_bound	EuPtGe3	arXiv:1011.4876
+X_magnets_bound	EuPtSi3	arXiv:0910.3517
+X_magnets_bound	EuGa2Sb2	arXiv:2108.05961
+X_magnets_bound	EuAl2Ge2	arXiv:2301.09613
+X_magnets_bound	EuSn2As2	arXiv:2106.10519
+X_magnets_bound	EuSn2P2	arXiv:1903.03888
+X_magnets_bound	EuMg2Bi2	arXiv:2004.03753
+X_magnets_bound	EuMg2Sb2	arXiv:2204.05261
+X_magnets_bound	EuZn2P2	arXiv:2307.11924, 2504.05494
+X_magnets_bound	EuZn2Sb2	arXiv:2402.05237
+X_magnets_bound	EuCd2As2	arXiv:2409.03289
+X_magnets_bound	EuCd2Sb2 (2018)	arXiv:1806.00559 (theta), 2511.17445 (Hsat)
+X_magnets_bound	EuCd2Sb2 (2025)	arXiv:2511.17445
+X_magnets_bound	EuMn2P2	arXiv:2501.01355
+X_magnets_bound	EuAg4As2	arXiv:1809.07317
+X_magnets_bound	EuZnGe	arXiv:2208.02385
+X_magnets_bound	EuSnP	arXiv:2311.02785
+X_magnets_bound	EuPdSn2	arXiv:2404.18179
+X_magnets_bound	EuTe2	arXiv:1909.08340, 2103.02818
+X_magnets_bound	EuMnBi2	arXiv:1407.6203, 1808.09424
+X_magnets_bound	EuAl4	arXiv:2410.10201
+X_magnets_bound	EuTiO3	arXiv:2307.02058
+X_magnets_bound	Gd2PdSi3	arXiv:2203.00066, 2004.09664
+X_magnets_bound	GdRu2Si2	arXiv:2502.13272
+X_magnets_bound	GdBO3	arXiv:2504.08636
+X_magnets_bound	Gd2Sn2O7	arXiv:2303.01773, 1502.00721
+X_magnets_bound	Gd2Ti2O7	arXiv:cond-mat/0404529, 1502.00721
+X_magnets_bound	Gd3Mg2Sb3O14	arXiv:2303.01773, 1906.10443
+X_magnets_bound	MnSb2O6 (P321)	arXiv:1609.06105
+X_magnets_bound	MnBi4Te7	arXiv:1905.02154
+X_magnets_bound	Ba8MnNb6O24	arXiv:1905.01049
+X_magnets_bound	RbFe(MoO4)2	arXiv:cond-mat/0210262
+X_magnets_bound	K2Mn(SeO3)2	arXiv:2602.11983
+X_magnets_bound	NH4Fe(PO3F)2	arXiv:2502.06422
+X_magnets_bound	Na3Fe(PO4)2	arXiv:2201.10467
+X_magnets_bound	Na3Cr(PO4)2	arXiv:2606.17658
+X_magnets_bound	FeP3SiO11	arXiv:2407.09858
+X_magnets_bound	K4MnMo4O15	arXiv:2510.12682
+X_magnets_bound	HgCr2O4	arXiv:cond-mat/0609470, 1302.3664
+A_m1	Cl XIII Heidelberg ring, 21.2 ms	Traebert and others, Phys. Rev. A 66, 052507 (2002)
+A_m1	Cl XIII Livermore EBIT, 21.0 ms	Traebert and others, Phys. Rev. A 66, 052507 (2002)
+A_m1	Ar XIV Heidelberg EBIT, 9.573 ms	Lapierre and others, Phys. Rev. A 73, 052507 (2006)
+A_m1	Ar XIV Livermore EBIT, 9.7 ms	Traebert and others, Astrophys. J. 541, 506 (2000)
+A_m1	Ar XIV Kingdon, 9.12 ms	Moehs and Church, Phys. Rev. A 58, 1111 (1998)
+A_m1	Ar XIV NIST EBIT, 8.7 ms	Serpa, Gillaspy and Traebert, J. Phys. B 31, 3345 (1998)
+A_m1	K XV Livermore EBIT, 4.47 ms	Traebert and others, Phys. Rev. A 64, 034501 (2001)
+A_m1	Ti XVIII Heidelberg ring, 0.627 ms	Traebert and others, Phys. Lett. A 264, 311 (1999)
+A_m1	Ar X Livermore EBIT, 9.32 ms	Traebert and others, Astrophys. J. 541, 506 (2000)
+A_m1	Ar X NIST Penning trap, 9.31 ms	Brewer and others, Phys. Rev. A 98, 032501 (2018)
+A_m1	Ar X Kingdon, 8.53 ms	Yang, Church, Tu and Jin, Phys. Rev. A 50, 177 (1994)
+A_m1	Ar X Kingdon, 8.7 ms	Moehs and Church, Phys. Rev. A 58, 1111 (1998)
+A_m1	K XI Livermore EBIT, 4.44 ms	Traebert and others, Phys. Rev. A 64, 034501 (2001)
+A_m1	Fe XIV Heidelberg EBIT, 16.726 ms	Brenner and others, Phys. Rev. A 75, 032504 (2007)
+A_m1	Fe XIV Livermore EBIT, 16.74 ms	Beiersdorfer, Traebert and Pinnington, Astrophys. J. 587, 836 (2003)
+A_m1	Fe XIV Kingdon, 17.52 ms	Moehs and Church, Astrophys. J. 516, L111 (1999)
+A_m1	Fe XIV Kingdon, 17.0 ms	Smith, Chutjian and Lozano, Phys. Rev. A 72, 062504 (2005)
+A_m1	Fe X Heidelberg EBIT, 14.2 ms	Brenner and others, Astrophys. J. 703, 68 (2009)
+A_m1	Fe X Kingdon, 13.64 ms	Moehs and Church, Astrophys. J. 516, L111 (1999)
+A_m1	Co XI Heidelberg ring, 7.66 ms	Traebert and others, J. Phys. B 39, 945 (2006), as quoted in Astron. Astrophys. 473, 995 (2007)
+A_m1	Ni XII Heidelberg ring, 4.166 ms	Traebert, Saathoff and Wolf, J. Phys. B 37, 945 (2004)
+A_m1	Kr XVIII NIST Penning trap, 24.48 ms	Guise and others, Phys. Rev. A 89, 040502 (2014)
+A_m1	Kr XVIII Livermore EBIT, 22.7 ms	Traebert and others, Phys. Rev. A 64, 042511 (2001)

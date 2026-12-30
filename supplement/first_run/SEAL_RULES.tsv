@@ -1,0 +1,59 @@
+forecast	criterion	first available outcome (later calculations are marked)	met	now, on the corrected data
+ATOMS P1	fewer than half of the beta decays above the adjusted energy, one-sided p < 0.0125	210 of 527, p = 1.8e-6	yes	209 of 526, p = 1.4e-6
+ATOMS P1	median pull of 1980 to 1995 below that before 1970	−0.57 and -0.12	yes	not computed again
+ATOMS P2	lifetimes from heavy-ion beams longer, 0.1 to 10 ps, one-sided p < 0.0125	p = 0.14, 96 levels	no	p = 0.14, 91 levels
+ATOMS P2	control above 100 ps: mean within 0.05 of zero	not in the first report; the same program gives +0.002 ± 0.025, 67 levels (run on 29 December)	yes	-
+ATOMS P3	weak capture lines too strong, one-sided p < 0.0125	50 of 122, p = 0.028	no	49 of 119, p = 0.033
+ATOMS P4	L1 edge above the loops in rare earths, one-sided p < 0.0125	8 of 8, p = 0.004	yes	8 of 8, p = 0.004
+ATOMS P4	the same in other elements	8 of 12, p = 0.19	no	8 of 12, p = 0.19
+ATOMS P4	size: above 5 eV in rare earths, 1 to 2 eV elsewhere	medians 4.3 and 3.9 eV	no	not computed again
+ATOMS SEALED-2	new energy higher in at least 70 per cent of the nuclides	6 of 14 higher, 7 lower, 1 equal	no	the same
+ATOMS SEALED-2	median shift +1 to +2 per cent of the energy	first report: none. Later calculation: median of shift over energy −0.085 per cent, parent masses as proxy, 14 cases (median shift −8 keV)	no	the same
+ATOMS SEALED-2	energies below 3 MeV: no preferred sign	one case, 113Ag, +69 keV	not evaluable	the same
+ATOMS SEALED-2	refuted if fewer than half are higher with at least eight nuclides	6 of 14	refuted	the same
+ATOMS SEALED-3	more than 60 per cent of the new levels shorter	6 of 12	no	6 of 12
+ATOMS SEALED-3	median between −0.05 and −0.40	−0.03	no	−0.03
+ATOMS SEALED-3	one-sided p < 0.05	p = 0.48	no	p = 0.52
+ATOMS SEALED-3	no such sign for the control classes (alpha,...) and (n,n'gamma)	first report: none. Same program, 29 December: 12 of 25 and 7 of 10 shorter, medians +0.045 and −0.025, one-sided p = 0.65 and 0.19	neither significant; the second median is negative	not computed again
+MATTER P1	scatter inside laboratories smaller than between them, p < 0.05	p = 0.013	yes	reading withdrawn, Sec. V
+MATTER P1	means of the laboratories correlated between the halves	r = 0.70, 15 laboratories	yes	the same
+MATTER P2	median between −1.8 and +0.2 per cent	−0.35	yes	the same
+MATTER P2	rank correlation with viscosity within 0.3 of zero	first report 0.06, later reconstruction 0.09	yes	the same
+MATTER P3	excess in the majority of flow sets, median ratio 0.2 to 1.2	11 of 12, 0.99	yes	the same
+MATTER P3	pressure DSC within 0.2 of zero	0.018, five sets of all other methods	yes	0.022, four sets of DSC
+MATTER P4	same sign for aqueous amines, median above +3 J/(mol K)	4 of 4, +3 to +14	yes	the same
+MATTER P5	median of sublimation below zero	−0.7 per cent	yes	the same
+MATTER P5	median of the cycle above zero	+0.63 kJ/mol	yes	the same
+MATTER P5	median of evaporation within 0.8 per cent	−0.04 per cent	yes	the same
+MATTER P6	same sign for all plastic crystals	first report: confirmed as a median; counted: 2 of 6 opposite	no	the same
+MATTER S1b	median within 0.25 per cent below 2.89 g/cm3	−0.22; later sheets -0.21	yes	the same
+MATTER S1b	median between −0.4 and −1.3 per cent above 3.32 g/cm3	−0.91; later sheets -0.79	yes	the same
+MATTER C1b	every set after the 1989 model at 0.10 or more	0.135 and 0.127	yes	the same
+MATTER C1c	same sign in every out-of-plane set that fails	5 of 5	yes	the same
+MATTER C1d	the remaining sets of thin flakes fail	8 of 8	yes	the same
+CHEMISTRY P5 test 1	rank correlation below zero, one-sided p < 0.01	−0.77, p = 0.0007	yes, set aside	the same
+CHEMISTRY P5 test 1	share of misses at least 60 per cent for salts, below 45 for molecules	71 and 17	yes, set aside	the same
+CHEMISTRY P5 test 2	share of misses at least 50 per cent	67 per cent of six salts	yes	the same
+CHEMISTRY P5 test 2	rank correlation below zero, one-sided p < 0.05	−0.37, p = 0.23	no	the same
+CHEMISTRY P5 test 2	lines side with the second heat in two of three cases	one case only	not evaluable	the same
+CHEMISTRY P5m	lines read by eye above thermal analysis on new crystals, p < 0.01	no outcome recorded	not known	-
+CHEMISTRY P1	compression data stiffer in older papers, one-sided p < 0.01	+0.28, p = 0.029	no	the same
+SKY SEAL_1	offset of strict giants between −5.0 and −1.8 microarcsec and not compatible with zero within 2 standard errors	−2.9 ± 0.5	yes	the same
+SKY SEAL_1	size of the scale error below 0.004; widened scatter 0.75 to 0.87	−0.0007; 0.85	yes	the same (scatter: program run again on 29 December)
+SKY SEAL_1	without the correction +55 ± 3 microarcsec	first report 54.9 ± 0.6 on 10,966 stars	yes	55.2 ± 0.5 on the 12,947 stars of the corrected selection (later reconstruction)
+SKY SEAL_1	size of the twist of pairs below 0.004 rad	−0.0028 ± 0.0011	yes	the same
+SKY SEAL_1	size of the sideways part below 0.0013	−0.0006 ± 0.0003	yes	the same
+SKY SEAL_1	if real: sideways part in slower pairs −0.0085 to −0.0010, else chance	+0.0011 ± 0.0009	no, vanished	the same
+SKY SEAL_2	winter balance below 0.8 m: median between −0.25 and −0.08 m a year	first report −0.24, 10 glaciers, one left out	no by the written rule	−0.254, 11 glaciers
+SKY SEAL_2	the same, more than 2.5 standard errors from zero	first report 2.1	no	1.6
+SKY SEAL_2	winter balance of 0.8 m and more: median within 0.09	−0.005, 49 glaciers	yes	the same
+SKY SEAL_3	mean sine within 0.010 of zero	−0.0007	yes	the same
+SKY SEAL_3	cosine between 0.03 and 0.12 for stars like the Sun below 2 d	0.044 ± 0.016, 1,951 orbits	yes	the same
+SKY SEAL_3	cosine below 0.012 without those	0.003	yes	the same
+SKY SEAL_4	difference +3.5 to +10.5 microarcsec and more than 2.5 standard errors; the level itself may differ by up to 5 (no outcome recorded)	5.8 ± 7.9, 1,079 giants	no	the same
+SKY SEAL_5	difference +4 to +10 microarcsec and more than 3 standard errors	7.6 ± 0.8	yes	the same
+SKY SEAL_6	+3 to +12 microarcsec and more than 2.5 standard errors; refuted if compatible with zero and not with +4 at 2 standard errors	8.5 ± 1.2	yes, set aside	little dust: −1.7 ± 1.4
+SKY SEAL_7	quasars toward the anticentre +3 to +16 microarcsec, more than 2 standard errors	5.5 ± 1.0	yes	the same
+SKY SEAL_7	high latitude within 4 of zero	0.4 ± 0.5	yes	the same
+SKY SEAL_7	opposite side below +4	0.2 ± 0.6	yes	the same
+SKY SEAL_8	difference of 10 or more, or 0 ± 4: two readings	6.5 ± 4.3	between them	the same

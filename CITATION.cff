@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the paper below. Paper, programs and results: CC BY 4.0. Rows of Gaia: CC BY-NC 3.0 IGO, credit ESA, Gaia DPAC; see LICENSE-GAIA.txt."
+title: "How often do two published values that physics ties together disagree? A census of 42 relations"
+type: dataset
+authors:
+  - family-names: "Dvořák"
+    given-names: "Oldřich"
+    affiliation: "Independent researcher"
+    orcid: "https://orcid.org/0009-0009-7912-296X"
+abstract: "How often do two measurements that physics ties together disagree? In our census, about as often as two measurements of the same thing. We set 14 kinds of such cross-checks against 6 kinds of repeated measurements and see no clear difference."
+keywords:
+  - "measurement uncertainty"
+  - "consistency checks"
+  - "reproducibility"
+  - "metrology"
+  - "nuclear data"
+  - "thermophysical properties"
+  - "Gaia DR4"
+version: "1"
+date-released: "2026-12-30"
+doi: "10.5281/zenodo.25759507"
+url: "https://doi.org/10.5281/zenodo.25759507"
+repository-code: "https://github.com/oldrich-research/tied-values-census"
+preferred-citation:
+  type: generic
+  title: "How often do two published values that physics ties together disagree? A census of 42 relations"
+  authors:
+    - family-names: "Dvořák"
+      given-names: "Oldřich"
+  year: 2026
+  month: 12
+  publisher:
+    name: "Zenodo"
+  doi: "10.5281/zenodo.25759507"
+  url: "https://doi.org/10.5281/zenodo.25759507"

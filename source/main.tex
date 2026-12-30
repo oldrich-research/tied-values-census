@@ -1,0 +1,254 @@
+\documentclass[aps,preprint,onecolumn,tightenlines,notitlepage,nofootinbib]{revtex4-2}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath}
+\usepackage{mathptmx}
+\usepackage{graphicx}
+\renewcommand{\ttdefault}{pcr}
+\usepackage{booktabs}
+\usepackage[hidelinks]{hyperref}
+\makeatletter\@booleanfalse\longbibliography@sw\makeatother
+\newcommand{\cell}[1]{{\raggedright #1\par}}
+\renewcommand{\bibfont}{\fontsize{8}{8.4}\selectfont\raggedright}
+\newcommand{\tabfont}{\fontsize{9.5}{11.2}\selectfont}
+\newcommand{\bigtabfont}{\fontsize{8}{9.4}\selectfont}
+\newcommand{\sensfont}{\fontsize{8.4}{9.8}\selectfont}
+\newcommand{\rulefont}{\fontsize{9}{10.5}\selectfont}
+\setlength{\bibsep}{0pt}
+\addtolength{\textheight}{2.5cm}\addtolength{\topmargin}{-1.6cm}
+\renewcommand{\topfraction}{.97}\renewcommand{\textfraction}{.03}\renewcommand{\floatpagefraction}{.85}\setcounter{topnumber}{3}\setcounter{totalnumber}{4}
+\hypersetup{pdftitle={How often do two published values that physics ties together disagree? A census of 42 relations}, pdfauthor={Old\v{r}ich Dvo\v{r}\'ak}, pdfsubject={Measurement uncertainty; consistency of published data}, pdfkeywords={measurement uncertainty, consistency checks, reproducibility, metrology, nuclear data, thermophysical properties, X-ray transition energies, binary stars, Gaia DR4}}
+\begin{document}
+\title{How often do two published values that physics ties together disagree?\\ A census of 42 relations}
+\author{Old\v{r}ich Dvo\v{r}\'ak}
+\email{research@oldrich.me}
+\affiliation{Independent researcher}
+\date{29 December 2026}
+\begin{abstract}
+Conservation laws, thermodynamic identities and geometry tie together quantities that are often measured by different people. Do two published values tied in this way disagree more often than two measurements of one and the same quantity? From open tables we formed 103\,990 comparisons for 37 relations in nuclei, atoms, particles, liquids, crystals, stars and on the Earth; five further relations have no scaled two-sided difference. After seeing the first results we chose to compare cross-checks with repeats, in 20 relations with nominal scales constructed from published uncertainties, sometimes for one side only. The mean share of comparisons beyond two nominal errors is 17.2 per cent for the 14 relations that are cross-checks between different quantities and 16.2 per cent for the 6 that repeat one quantity. The difference is $+1.0$ percentage points, with a rough 95 per cent interval of $-5.9$ to $+8.5$. In three relations among stars we had narrowed the sample after a first look; with the sample cuts first written down, and the errors as calculated here, the difference would be $+6.4$ ($-2.0$ to $+15.9$). We see no clear excess. Treating the relations as independent draws, an excess of 9 points would have been missed with even odds, and one of 12 points would have been found with a probability of 80 per cent. In 13 relations for liquids and crystals our own fits add to the error; there the mean share is 43 per cent. Across the 20 relations the medians of the 68.27th and 95.45th percentiles of $|d|/s$, the difference in nominal errors, are 1.35 and 4.04; a standard normal distribution of $d/s$ would give 1 and 2. No discrepancy that we followed did all three: survive the source checks, find independent confirmation, and recur in related objects. Several hundred large ones were not investigated individually. We grouped 28 recorded forecasts: 15 classified as met (including partial results), nine missed and four set aside or not scorable. We also list eight discrepant comparisons and propose two observing tests on stars, the first on 17 January 2027.
+\end{abstract}
+\makeatletter\@booleanfalse\preprintsty@sw\makeatother
+\maketitle
+\makeatletter\@booleantrue\preprintsty@sw
+\def\section{\@startsection{section}{1}{\z@}{0.45cm \@plus1ex \@minus .2ex}{0.22cm}{\normalfont\small\bfseries}}
+\makeatother
+
+\section{Summary}
+\label{sec:sum}
+Measure twenty years of ice loss on a glacier with stakes drilled into it, and measure it again by comparing two surveys from the air. The two numbers come from different instruments, and conservation of mass ties them together once the area, the density and the contributions missed by the stakes are accounted for. Many quantities are tied in such pairs: an energy and a mass, a heat and a vapour pressure, an orbit seen in images and one seen in velocities. We call such a relation a \textit{cross-check}, and a relation that compares two values of one quantity a \textit{repeat}. Do the comparisons of cross-checks disagree more often than those of repeats? We made this the main question when a first count had already shown 16.5 and 16.4 per cent beyond two errors.
+
+\textit{Answer.} We took the share of comparisons beyond two nominal errors in each relation and averaged over 14 cross-checks and over 6 repeats, each relation with equal weight: 17.2 against 16.2 per cent (Table~\ref{tab:yard}). The difference is $+1.0$ percentage points; a rough 95 per cent interval from resampling the relations is $-5.9$ to $+8.5$. In relations 9, 12 and 13, among stars, we narrowed the sample after a first look. With the sample cuts written before it, and the errors as calculated here, the difference is $+6.4$ ($-2.0$ to $+15.9$), and at one error, where it is $+11.5$, its interval excludes zero (Sec.~\ref{sec:result}). Without any relation among stars it is $+1.8$ ($-6.7$ to $+10.5$). At two errors we see no clear excess. Of the five thresholds in Table~\ref{tab:yard} only the one at ten errors gives an interval that excludes zero, barely and not robustly; at eight errors it does so too. This is no proof of equality. With the observed spread between relations, an excess of 12 points would be found with a probability of 80 per cent, an excess of 9 points with even odds (Table~\ref{tab:power}). The interval shows only how much the result depends on which of our relations are drawn; they are not a random sample. Several relations share stars or particles. Drawing 4 and 6, 10 and 11, and 12 and 13 as families changes the interval to $-5.9$ to $+8.8$. Other common sources, such as Gaia in relations 9 to 14, are not allowed for.
+
+\begin{table}[h!]
+\caption{Share of comparisons, in per cent, that differ by more than $z$ nominal errors. Rows of this census: means over relations with equal weight, in brackets 95 per cent intervals from resampling the relations. Four relations whose errors are partly our own estimates appear in no row.}
+\label{tab:yard}
+\tabfont
+\begin{tabular}{@{}p{7.6cm}ccccc@{}}
+\toprule
+ & $z=1$ & 2 & 3 & 5 & 10\\
+\midrule
+\cell{\textbf{Cross-checks}, nominal error scale, 14 relations} & \textbf{44} (37--50) & \textbf{17.2} (13--22) & \textbf{8.3} (6--11) & \textbf{3.3} (2--5) & 1.5\\
+\cell{\textbf{Repeats}, nominal error scale, 6 relations} & \textbf{37} (31--43) & \textbf{16.2} (10--22) & \textbf{9.0} (5--13) & \textbf{2.9} (1--4) & 0.6\\
+\cell{Cross-checks, errors from a data bank and our own fits, 13 relations} & 64 & 43 & 31 & 19 & 7.6\\
+\addlinespace[2pt]
+Repeated nuclear measurements, Ref.~\cite{Bailey2017} & 38 & 16 & 8.2 & 3.3 & 0.9\\
+Repeated particle measurements, Ref.~\cite{Bailey2017} & 41 & 16 & 7.5 & 2.4 & 0.4\\
+Normal law & 32 & 4.6 & 0.27 & 0.00006 & 0\\
+\bottomrule
+\end{tabular}
+\vspace{-4pt}
+\end{table}
+
+\textit{A yardstick.} Choose one of the 14 cross-checks at random, then one of its comparisons at random: 8.3 per cent exceed three nominal errors and 3.3 per cent exceed five. Pooling all 45\,315 comparisons of the 14 relations gives 4.1 and 1.7 per cent instead. Such shares help to judge a discrepancy found in similar archives. They are not $p$-values, corrections of a single measurement or forecasts for a new experiment.
+
+\textit{How far.} We took the 68.27th and 95.45th percentiles of the absolute difference in each of the 20 relations. Their medians are 1.35 and 4.04 nominal errors (95 per cent intervals 1.29--1.43 and 3.04--4.53) instead of 1 and 2. These are not factors that would make the error of a new measurement safe.
+
+\textit{What stands out.} Disagreements cluster in some methods and object classes (Sec.~\ref{sec:where}). We grouped 28 recorded forecasts: 15 classified as met (including partial results), nine missed and four set aside or not scorable (Table~\ref{tab:seals}).
+
+\section{What is compared}
+\label{sec:what}
+\textit{Relations.} We admit a relation if a conservation law, an identity of thermodynamics, geometry, reciprocity or a symmetry ties two measured quantities and every correction can be computed or bounded. Relations 7 and 35 also need a calculated input. From four lists with 125 entries, some of them the same, we chose by size, precision, novelty and access, and added relations as we went. Six relations were computed by two programs; we count one result of each. Three tests were run and left out: a one-sided bound on pulsar orbits, a conversion inside one table, and the inclination of eclipsing stars. The last would be a fifteenth cross-check. Taking the distance from $90^\circ$ without the geometric allowance of the plan, the first report gave 23 per cent beyond two errors in 74 entries; the 48 stars that meet the planned match of periods give 40 per cent. With them the difference would be about $+1.4$ or $+2.5$ instead of $+1.0$. The supplement's table ``Decisions and when they were taken'' lists our choices, what we had seen by then and what each changed.
+
+\textit{Cross-check or repeat.} We fixed the division when a first run had shown failure rates and before the final programs ran, and chose the question and one vote per relation when nearly equal shares had been seen. The intervals do not allow for these choices. The division is not sharp: relations 2 (level energies) and 14 (radial speeds) could count as repeats, relation 20 (asteroid masses) as a cross-check. Neither label certifies independence. Relation 8 compares a bulk sample with an ideal cell. Relations 4 and 6 use overlapping channels of the same particles. The 777 stars of relation 11 are a subset of those of relation 10, the 1\,366 pairs of relation 13 a subset of relation 12, and relations 12 and 13 test one fit from the inside. Relation 3 closes loops of X-ray lines; in 534 of 701 loops the two sides cite a common source. Unresolved edges and line energies computed from binding energies are left out.
+
+\textit{Nominal scale.} The error $s$ of a difference follows from the errors printed in the source, taken as standard errors. This is not always right. Table~\ref{tab:nominal} marks the exceptions we know. Others hide in the notes of ENSDF: some data sets print statistical errors only. By a search for such words they touch at least 104 pairs of relation 15, 66 of relation 16 and 1\,601 of relation 17. In relation 19 Gaia orbits with two velocity curves are left out: the listed amplitude may belong to either star.
+
+\textit{Equal values.} An archive can hold one measurement twice, and ENSDF often repeats its adopted value in the data set of a single experiment. We left out lifetimes and gamma energies that our rules identified as adopted, and fields they identified as partial widths. Among the remaining lifetimes printed to the same decimal place, 434 pairs are equal and only 106 differ by one unit of that place; 379 of the equal pairs also have equal errors. The plan had named exact equality as a sign of a derived value; here we removed all equal values as suspected reuse. This is a filter, not a proof that the rest is independent, and it raises the percentiles (Table~\ref{tab:ties}). For gamma energies (17) the first run had dropped only pairs equal in value and error, and we kept its selection: 3\,506 zero differences remain, and without them $q_{68}$ would be 1.00 instead of 0.94. In the branching ratios (15) 6.8 per cent of the differences are below 0.05 nominal errors, where 3 to 4 per cent are expected.
+
+\textit{Rows still misread.} Relations 2 and 15--17 are selected by rules that read the notes of ENSDF; rules miss some. Of 300 random rows kept, judged at the raw records, 7 hold a copied or derived value and 4 are unclear, all within two errors; of 160 left out, 13 belonged in and one is unclear. If all rows wrongly kept lie within two errors, as in our sample, and each share lies anywhere between zero and its upper 95 per cent limit, the difference of Sec.~\ref{sec:sum} lies between $-0.59$ and $+1.42$ points. It is $+2.2$ ($-4.5$ to $+9.5$) without relation 2, $+0.9$ ($-8.8$ to $+12.7$) without 15--17, $+2.1$ ($-7.5$ to $+13.7$) without all four.
+
+\textit{Definitions.} $d$ is a signed residual, usually a difference or the logarithm of a ratio. It is a wrapped phase difference in relation 10 and a signed angle in 12 and 13. Some residuals combine several determinations or use model corrections; the supporting columns of the supplement need not reproduce $d$ by subtraction. The scale $s$ is missing for 2\,111 rows of relation 8 and 221 of relation 19, which enter only the median and scatter of $d$. In relation 5 we count 24 rows without $s$ in the sample size, but give only what is formed from $d/s$. We give the median of $d$; the scatter $S=1.4826$ times the median of $|d-\mathrm{median}|$; the median $\tilde s$ of $s$; the shares of $|d|/s$ above 2, 3 and 5; and its percentiles $q_{68}$ and $q_{95}$ (68.27 and 95.45 per cent). A standard normal distribution of $d/s$ would give 1 and 2. Ranges for one relation are 95 per cent intervals from drawing whole clusters (papers, nuclides, particles, stars) anew.
+
+\textit{Earlier work.} Linked measurements have long been checked. The guide to uncertainty treats correlated inputs~\cite{JCGM100}; the adjustment of the constants~\cite{CODATA2022} and the atomic mass evaluation~\cite{AME2020} rest on linked data and enlarge errors where residuals demand it; Gaia sorts resolved pairs by the direction of their accelerations~\cite{GaiaPairs}; the group behind the ThermoML archive reports significant problems in about a third of the papers it checks~\cite{Chirico2013}. That repeated values scatter more than their errors has been known since Birge~\cite{Birge1932} and was shown for the constants~\cite{Henrion1986}, particles~\cite{Hedges1987,Erler2020}, laboratory comparisons~\cite{ThompsonEllison2011}, half-lives~\cite{Pomme2015} and across fields by Bailey~\cite{Bailey2017}. New here is only the comparison of the two kinds of residuals over many fields.
+
+\section{The census}
+\label{sec:census}
+Tables~\ref{tab:nominal} and \ref{tab:other} give the 37 relations whose sides can be subtracted. The sources are ENSDF~\cite{ENSDF}, the E2 evaluation~\cite{Pritychenko2016}, the atomic mass evaluation~\cite{AME2020}, the NIST X-ray tables~\cite{Deslattes2003}, the Particle Data Group~\cite{PDG2026}, ThermoML~\cite{ThermoML}, ILThermo~\cite{ILThermo}, the NIST WebBook~\cite{WebBook} and kinetics data base~\cite{NISTkin} (with thermochemistry from Refs.~\cite{Burcat2005,Ruscic2004,ATcT}), the Handbook of Mineralogy~\cite{HoM}, Gaia Data Release 4~\cite{GaiaMission,GaiaDR4,GaiaAstrom,GaiaSB1,GaiaBinary,GaiaPairs,GaiaValid}, ground-based orbits~\cite{Pourbaix2004}, pulsar data~\cite{Manchester2005,Hobbs2004}, glacier, sea-level and GPS data~\cite{WGMS2026,Holgate2013,PSMSL,Blewitt2016,Blewitt2018} and asteroid masses~\cite{Berthier2023}. For the compilation behind relation 1, Birch \textit{et al.}~\cite{Birch2016} found the most common techniques equivalent, with weak evidence, coming from a few nuclei, that the Doppler-shift attenuation method differs; our row adds how often strengths and lifetimes disagree beyond their stated errors, side by side with the other relations.
+
+\begin{table}[t!]
+\caption{Checks with a nominal error scale. $n$ comparisons in the given number of clusters; median of $d$, scatter $S$ and median nominal error $\tilde s$ in the unit given (\%: 100 times the difference of logarithms; $P$: orbital period); shares of $|d|/s$ beyond 2, 3, 5 in per cent; percentiles $q_{68}$ with range and $q_{95}$. \textit{Plan for the relation:} no letter, in the initial plan; $a$, in a dated addition before the two sides were compared (in 19 we had seen HD 30339, which stays in); $b$, added later without such a plan. These codes do not mean that the final cuts and calculations were fixed in advance. \textit{Error scale:} $c$, levels that our rules identified as derived from the alpha lines are left out; 41 rows lack a level error, taken as zero (without them $q_{68}=0.44$); $d$, residual against the evaluation, 24 rows without a usable $s$; its inputs are printed in two units, mass doublets in \textmu u and all others in keV, so we give only what is formed from $d/s$; $e$, error of the measurement only, not of the calculation; $f$, error of the weighed side only, printed for 1\,098 rows; $g$, joint solution, selected and rescaled by the archive, cross terms missing; parallaxes corrected by the archive's estimate of their bias, after the printed ones had shown an offset of 7 per cent (with them 25 per cent lie beyond two errors); $h$, the timing errors may be doubled in the source; $i$, moon side is a weighted summary with a floor of 1 per cent; ten masses are from Ref.~\cite{Tanga2026}, because the data base held them $10^{10}$ times too large. No difference is set aside here for its size; the limit of 2 in Table~\ref{tab:other} would leave 2\,227 pairs in relation 16 and 19.1 instead of 20.5 per cent beyond two errors. Relation 19 has printed errors on both sides for 674 rows. Relations 12 and 13: true angles with the covariances of the catalogue~\cite{GaiaDM}.}
+\label{tab:nominal}
+\bigtabfont
+\input{tab_nominal}
+\end{table}
+
+\begin{table}[t!]
+\caption{Relations in which part of the error is not the authors'. Columns as in Table~\ref{tab:nominal}. In rows 21 to 33 the compilers of the data bank set or passed on 95 per cent uncertainties, and a slope, second derivative or extrapolation fitted by us stands between the measured points and $d$. The percentiles therefore do not measure the authors' errors; an error shared by both sides would even cancel in $d$. In 22, 23, 24 and 29 we set aside absolute differences of logarithms above 2 as suspected errors of unit or exponent (four cases: one in 23, three in 29); 14 others stay in (one in 25, eight in 27, five in 34). In 22 some sound speeds are stored as differences from a reference; we converted three systems with the pure liquids of the same papers and left out potassium chloride in water, whose record gives no speed for water. The error of a slope fitted by us is that of the scatter about the fit, not the larger of this and the propagated errors of the points, as the plan for liquids and crystals had asked. If the errors of the points were independent, 11 instead of 46 per cent would lie beyond two errors in 21. We also took out allowances that the first run had added in 22, 31 and 32; in 31 this raises the count beyond two errors from 27 to 42 of 115. In 27 we left out fits with an error above 12 per cent; with them 65 instead of 74 per cent lie beyond two errors. Where the WebBook prints no error (23, 24, 26, 27) we took our own estimate. Relation 37 uses annual means from 1993 on; without a start year 119 pairs give $q_{68}=1.26$ and $q_{95}=2.77$.}
+\label{tab:other}
+\bigtabfont
+\input{tab_other}
+\end{table}
+
+Five further relations have no scaled two-sided difference; each has its own criterion. (i) If a companion has the fraction $B$ of the mass and $\beta$ of the light of a double star, the orbit seen in images is $|B-\beta|/B$ times that of the brighter star. For $\beta\le2B$ it cannot exceed the orbit that the velocities give. Among 163\,685 stars 449, 192 and 108 exceed it by more than 3, 4 and 5 errors; 182 exceed four errors with a logarithm of the ratio above 0.15. (ii) Absorption over the full spectrum constrains the refractive index at a given frequency. Of 2\,548 data sets~\cite{Polyanskiy2024} with little absorption or none given (813, taken as zero) 43 fail our consistency check over a finite band, 17 of them among the 813; of 893 absorbing sets 144 fail. We revised its error and limits on half of the sets. (iii) For magnets we saw the values while collecting them. In the local-moment model used here 2 of 44 ordering temperatures exceed the estimated mean-field limit by more than 3 nominal errors for spins of at least $5/2$, for which we had written the limit down; with spins of $3/2$, added later, it is 3 of 46. (iv) The arguments of periastron $\omega$ of 113\,481 orbits show no clear sine asymmetry, $\langle\sin\omega\rangle=0.0013\pm0.0021$. The mean cosine is $+0.0071\pm0.0021$; in the half held back it is $+0.044\pm0.016$ for 1\,951 orbits below 2 d of stars like the Sun (BP$-$RP 0.5 to 1) and $+0.003$ for the rest. The quoted errors of these angular means assume uniform angles. We suspect false orbits at short periods; no direction in space follows. (v) Kratzer's relation between rotational and vibrational constants~\cite{WebBook} scatters by 3.4 per cent over 536 molecular states without printed errors; 17 entries are off by more than a factor of five, 13 of them within 12 per cent of a power of ten, as if an exponent had been lost; a fourteenth, CsH, is 12.7 per cent away.
+
+\textit{Offsets.} Some medians lie off zero. Eclipses come $0.52$ ($-0.02$ to $1.09$) thousandths of a period later than the velocity orbit gives, a range that includes zero. Weighed densities of light minerals lie $0.15\pm0.05$ per cent below those of the unit cell, heats of evaporation from calorimeters $0.5$ ($0.1$ to $0.9$) per cent below those from vapour pressures, and compressibilities from compression $0.7$ ($0.3$ to $1.2$) per cent below those from sound. Lifetimes computed from E2 strengths are $1.4$ ($0.2$ to $2.4$) per cent shorter than the measured ones: the strengths are higher than the measured lifetimes require. With one vote per substance the heats of evaporation agree to $0.0\pm0.2$ per cent. These are empirical offsets of the tables, not bounds on a violation. For values that were fitted together (5, 9, 12, 13) the differences are fit residuals.
+
+\section{How often, and how far}
+\label{sec:result}
+\begin{figure}[t!]
+\includegraphics[width=\textwidth]{figures/fig1.pdf}
+\vspace{-18pt}
+\caption{(a) Share of comparisons beyond $z$ nominal errors. Thin lines: the 14 cross-checks; thick lines: means with equal weight; symbols: Table I of Ref.~\cite{Bailey2017}. (b) Percentiles of $|d|/s$ for each relation, numbered as in Tables~\ref{tab:nominal} and \ref{tab:other}; bars are 95 per cent ranges, dotted lines the standard-normal benchmarks 1 and 2.}
+\label{fig:tails}
+\end{figure}
+
+\textit{Comparison.} In Fig.~\ref{fig:tails}a the two mean curves run close together up to about five errors; beyond, the repeats fall lower. Two errors are the usual limit of agreement; we had asked for counts beyond two, three and five errors and chose two for the comparison when all three were known. At one error the difference is $+6.7$ ($-2.4$ to $+15.5$) points, at three and five errors it is $-0.6$ ($-5.7$ to $+4.5$) and $+0.4$ ($-1.5$ to $+2.6$) points. At eight errors, which we tried later, it is $+1.14$ ($+0.06$ to $+2.29$), at ten $+0.92$ ($+0.06$ to $+1.83$) points. We do not count this as an excess: both intervals include zero when relation 7 or 8, or one of several others, is left out, and a Welch test, which treats the relations as independent draws, gives $-0.13$ to $+2.41$ at eight and $-0.08$ to $+1.91$ at ten. At two errors that test gives $-7.8$ to $+9.9$ points; the power in Table~\ref{tab:power} rests on it. A bias shared by the two sides of a repeat, or by those of a cross-check, could hide a real difference.
+
+\textit{Stars chosen after a look.} The plan asked for all giants in 9, without a word on correcting parallaxes, and for all pairs in 12 and 13 whose angle is known to $15^\circ$. On the half used for the search parallaxes were biased and companions gave light in 9, and of the pairs turning by less than $0.1^\circ$ a year 73 per cent pulled more than five errors off the joining line, probably because of a hidden third star. We then kept giants with faint companions, corrected the parallaxes, and kept pairs that turn by $1^\circ$ to $100^\circ$ a year with a pull above five errors. The shares beyond two errors fell from 30, 60 and 20 to 4.5, 17 and 14 per cent. Such rules remove objects to which the simple relation does not apply; they also remove disagreement. For 12 and 13 alike the limit of $15^\circ$ is put on the first, approximate error of the angle in 12; the discrepancies are counted with the errors of this paper. With these first sample cuts the main difference is $+6.4$ ($-2.0$ to $+15.9$) points, or $+5.3$ if the parallaxes are corrected. At one error it is $+11.5$ ($+1.7$ to $+21.1$), and the Welch test excludes zero too ($+0.5$ to $+22.5$); at three and five errors both intervals include zero, at eight and ten only that of the Welch test. So the conclusion at two errors stands with either choice, but with the first cuts cross-checks do disagree more often beyond one error.
+
+\begin{table}[t!]
+\begin{minipage}[t]{0.63\textwidth}
+\caption{Sensitivity. Relations used (cross-checks : repeats), shares beyond two errors in per cent, and differences in points beyond two and three errors. Each subsequent row is a separate variant.}
+\label{tab:sens}
+\sensfont
+\input{tab_sens}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.345\textwidth}
+\caption{Rules for equal lifetimes in relation 16: pairs, $q_{68}$, and share beyond two errors in per cent.}
+\label{tab:ties}
+\sensfont
+\input{tab_ties}
+\vspace{16pt}
+\caption{Power of a two-sided Welch test at 5 per cent, relations as independent draws: observed difference, excess found with probabilities of 50 and 80 per cent (in points), probability of finding 8 points.}
+\label{tab:power}
+\input{tab_power}
+\end{minipage}
+\end{table}
+
+\textit{Sensitivity.} Table~\ref{tab:sens} compares each variant with the first row. Leaving out a field moves the difference by at most 1.7 points. Other rules move it further, from $-5.2$ with clusters pooled to $+9.3$ without relations 2, 5, 9--17 and 19 (relation 1 still uses ENSDF). The last value lies above the interval of Sec.~\ref{sec:sum}; but only 6 cross-checks and 2 repeats remain there, which is a loss of comparability rather than evidence of a difference. The near-tie does not hang on one field, but the level and even the sign depend on the rule. One vote per paper cannot be given: in relations 15, 16 and 17 a source key is missing on at least one side of 266, 195 and 2\,872 pairs, and 405, 88 and 2\,083 pairs share one.
+
+\textit{Percentiles.} Without relations 7, 8 and 20 the median $q_{68}$ and $q_{95}$ are 1.32 and 3.61. On average over the 20 relations 95.2 per cent lie within 4.0 nominal errors. For liquids and crystals the medians are 2.5 and 10.0, but this includes our own fits: a second program, written separately, gives $q_{68}=1.5$ where Table~\ref{tab:other} has 3.3 (compressibility), and 2.8 for 7.8 (freezing slope).
+
+\textit{Other surveys.} Bailey~\cite{Bailey2017} formed all pairs among at least five nominally independent measurements of a quantity, with the errors added in quadrature; a pair among $n$ measurements weighs $2/(n-1)$, so that a quantity counts in proportion to $n$. Our comparisons include logarithms, closed loops, weighted means and residuals against evaluated values. The shares in Table~\ref{tab:yard} are of similar order; neither calibrates the other.
+
+\textit{Selection.} Tables are filtered before we see them. Inputs used in the mass evaluation have $q_{68}=0.93$, unused ones 1.43. Gaia joins image and velocity only if the joint solution is satisfactory~\cite{GaiaBinary} and has already rescaled the errors~\cite{GaiaValid}. Relations 15 and 16 admit only errors up to 50 per cent. Relation 17 admits only energies with an error up to 0.5 keV and within 1.5 keV of the adopted one, so two matched energies cannot differ by more than 3 keV, even though their difference may be large in nominal errors. Filters can also work the other way, when unusual disagreements are published first.
+
+\section{Where disagreements concentrate}
+\label{sec:where}
+\textit{What we called a failure.} There was no single frozen rule. The first run was made in four parts with a common intent, a difference beyond four widened errors and three times the scatter, but with different formulas and with later changes (Table~\ref{tab:rules}). No discrepancy that we followed did all three: survive the source checks, find independent confirmation, and recur in related objects. Several hundred large ones, most of them among gamma energies, were not investigated individually.
+
+\begin{table}[t!]
+\caption{Main planned rules of the first run for a failure. $s$: stated error of $d$; $S$: scatter of the class. The plans also ask for $|d|\ge3S$; mixtures and reactions ask it a second time with the median subtracted, stars and Earth measure two-sided laws from the median. Departures: in 37 the program measured from zero; in 19 it asked for $|d|>0.12$ and periods above half a day (48 failures; with $3S$ they would be 55). Last column: changes made after a first look.}
+\label{tab:rules}
+\rulefont
+\begin{tabular}{@{}p{2.5cm}p{4.6cm}p{3.2cm}p{5.6cm}@{}}
+\toprule
+\cell{Part} & \cell{Failure beyond} & \cell{Dated additions} & \cell{Changed or added later}\\
+\midrule
+\cell{nuclei, atoms, particles} & \cell{$4s\cdot\max(1,w)$, $w$: half width of the central 68 per cent of $d/s$} & \cell{none} & \cell{line-by-line fit of X-ray loops; errors above 50 per cent left out in 15; relations 6, 7, 16 and 17}\\
+\cell{liquids, crystals} & \cell{$4(s^2+S^2)^{1/2}$} & \cell{minerals, optics, magnets} & \cell{second extrapolation of freezing curves; index error of absorbing sets}\\
+\cell{mixtures, reactions} & \cell{$4(s^2+S^2)^{1/2}$} & \cell{reaction rates} & \cell{azeotropes; joint fit of freezing lines; in 31 larger errors in water and five exclusions, which removed two failures; both undone here}\\
+\cell{stars, Earth} & \cell{$4s\cdot\max(1,f)$ from the median, $f$: scatter of $d/s$; one-sided laws from zero} & \cell{old orbits, orientation, asteroids} & \cell{giants with faint companions, corrected parallaxes in 9; pairs turning by $1^\circ$ to $100^\circ$ a year in 12, 13; limits on the errors in 10, 11, on brightness in 14; logarithm above 0.15 in (i)}\\
+\bottomrule
+\end{tabular}
+\vspace{-4pt}
+\end{table}
+
+\begin{table}[t!]
+\caption{28 forecasts recorded before the tests they name, in our own grouping, made when the outcomes were known. Of some, part of the data had been seen. The records are internal and dated; nobody outside has certified them. $p$: one-sided, with the required value in brackets. The supplement lists the criteria behind this count with first or recomputed results where available.}
+\label{tab:seals}
+\rulefont
+\begin{tabular}{@{}p{2.1cm}p{14.0cm}@{}}
+\toprule
+\cell{Missed (9)} & \cell{\textit{Beta decay, later masses}, with shifts of the parent mass as proxies for shifts of the energy: 6 of 14 higher, 7 lower, 1 unchanged at the precision shown (at least 70 per cent higher; fewer than half was to refute it). \textit{Lifetimes after proton capture, 12 newly admitted levels:} 6 shorter, $p=0.52$ (0.05). \textit{Glaciers with little winter snow, second half:} 11 glaciers, median $-0.254\pm0.162$ m of water a year, 1.6 standard errors (2.5, and $-0.25$ to $-0.08$). \textit{Lifetimes from heavy-ion beams too long:} $p=0.14$ (0.0125). \textit{Weak lines too strong in neutron capture:} $p=0.028$, on the corrected data 0.033 (0.0125). \textit{Freezing of salts, 6 new crystals:} $p=0.23$ (0.05). \textit{Compression data stiffer in older papers:} $p=0.029$ (0.01). \textit{Plastic crystals, one sign for all:} 2 of 6 opposite. \textit{Sky pattern of parallaxes, 1\,079 new giants:} $5.8\pm7.9$ $\mu$as (more than 2.5 standard errors).}\\
+\addlinespace[2pt]
+\cell{Set aside or not scorable (4)} & \cell{\textit{Freezing of salts, second half:} written rule met; set aside because single values had been seen. \textit{Freezing lines read by eye:} no outcome recorded. \textit{Parallaxes of red-clump stars:} written rule met ($8.5\pm1.2$ $\mu$as); set aside by our judgement, because little dust gives $-1.7\pm1.4$. \textit{Parallaxes of giants and their companions:} between the two readings fixed beforehand.}\\
+\addlinespace[2pt]
+\cell{Classified as met (15)} & \cell{Beta energies low on the second half of the decays; L$_1$ edges (partly: passed for rare earths, $p=0.004$, not for other elements, $p=0.19$); compressibility clusters by laboratory (rule met, our reading withdrawn, see text); its offset and no trend with viscosity; flow calorimetry as a method; excess heat capacities of amines; signs for sublimation; densities of minerals by range; three patterns in optical tables; parallaxes of giants on the second half (a hint of a sideways pull in slow pairs, recorded with it, vanished), of a second set of giants and of quasars; orbits: small mean sine, positive cosine at short periods.}\\
+\bottomrule
+\end{tabular}
+\vspace{-4pt}
+\end{table}
+
+\textit{Recorded forecasts.} Table~\ref{tab:seals} counts tests, not every number in our notes. Two that met their written rule were set aside by judgement. One counted as met passed in only one of its two strata, and there the median offset was 4 eV, not above 5 eV as foretold. Not all were blind. The supplement holds for 19 a check sum with its time, for eight a check sum without a time of its own, and for one only the dated text. Patterns were searched in more than 450 subgroups. As a scale only: 450 independent looks at nothing would give about 22 results with $p<0.05$.
+
+\begin{figure}[t!]
+\includegraphics[width=\textwidth]{figures/fig2.pdf}
+\vspace{-18pt}
+\caption{(a) Fall of the heat capacity with pressure beyond the fall that the densities require, divided by the compression of the liquid; one point per substance or mixture and paper. (b) Stakes minus surveys for the 119 glaciers that end on land and have a winter balance, after setting aside Place Glacier for its sign conflict (Sec.~\ref{sec:values}); the line marks 0.8 m. (c) Velocity of HD 30339 (Appendix): Gaia epochs with our fit, and the nominal solution of 2002 drawn with the same periastron epoch.}
+\label{fig:three}
+\end{figure}
+
+\textit{Flow calorimetry} passed the check of sign and size on held-out liquids: in 11 of 12 liquid--paper sets (ten distinct pure liquids) the heat capacity fell faster with pressure than expected, in the median by 0.99 times the compression. Some papers occur in both halves. In eight papers with common authors, a group that the forecast did not name, all 24 sets do so (mean 1.05, range 0.19 to 1.73), 14 of 14 if the density must come from another paper; elsewhere 11 of 16, with a median of 0.26 (Fig.~\ref{fig:three}a). The 24 sets share papers and are not 24 replications. A mass flow computed with the density at another pressure would produce such an excess; we have not shown that this happened.
+
+\textit{Missed or exploratory.} Lifetimes below 1 ps after proton capture are shorter than the pooled other values in 110 of 165 levels, by 19 per cent in the median (5 to 27, drawing 34 nuclides), but the pattern did not meet its criterion on new levels. On land glaciers with little winter snow the stakes show more loss than the surveys in 24 of 26 cases ($-0.21\pm0.02$ m a year; $-0.02\pm0.03$ for the 93 others; Fig.~\ref{fig:three}b), 16 of 17 without records that mention a calibration; these counts leave out Place Glacier and contain the half on which the pattern was found, and the forecast recorded for the other half was missed. Two contrasts are exploratory. X-ray lines that the dipole rule forbids miss the calculated energy by more than three errors in 38 of 340 cases, allowed ones in 35 of 1\,064; drawing whole elements puts the gap at 3 to 14 points. Of the stars brighter than $G=10$, 41 of 1\,072 hot ones (BP$-$RP below 0.4) and 11 of 13\,907 cool ones (above 1) exceed the limit (i) by four errors and a logarithm of 0.15. In a separate exploratory sample of 26 bright systems, selected with the earlier errors and including intermediate colours, the fitted amplitudes of the primary reached or exceeded the bound from the light orbit in 22.
+
+\textit{Beta decay.} Without differences of exactly zero, the medians of 199 of 515 decays lie above the adjusted energies, in the half held back 209 of 526 ($p=1.4\times10^{-6}$). Feeding of high levels that was missed is a known cause. This check using later parent masses does not support a common upward correction.
+
+\textit{Compressibility.} We had read the clusters as habits of laboratories. For the 371 of 379 comparisons with $|100\,d|<15$, a random-intercept model fitted by restricted maximum likelihood gives standard deviations of 2.3, 1.4 and 0.8 in $100\,d$ for density paper, first-author name and liquid, with 2.3 left over. With all 379 comparisons the estimates for paper and name fall to zero, that for the liquid is 1.3 and the rest 6.2. The clustering inferred from this fit depends on the cut, and neither fit identifies a lasting effect of a laboratory. A forecast can be met while its interpretation finds no support.
+
+\section{Discrepant comparisons}
+\label{sec:values}
+Table~\ref{tab:values} lists eight comparisons picked after a look through the discrepancies and then recomputed from the source tables. The limits of the beta-decay row were set on all its data; the cobalt liquids are the largest unexplained difference among 62 new liquids. They are discrepancies, not proven misprints or faulty measurements; the table does not say which side is in error, and most are known. Further entries may contain slips; they stay in as printed. Fitting the archived pressure series of liquid and crystalline methyl 3-aminobenzoate gives a ratio of about 990 at melting, as if pascals had been stored as kilopascals. ENSDF prints 34 ps for the 2415 keV level of $^{59}$Ni in one reaction, while its adopted levels quote 34 fs from that reaction and 38 fs from another. It prints 47 ps for the 3123 keV level of $^{56}$Fe in one reaction (adopted 47 fs), 1.0 ns by a Doppler method for the 1015 keV level of $^{27}$Al (adopted 1.49 ps), and one alpha energy of $^{225}$Ac at three levels of $^{221}$Fr. For the L$_2$ edge of chromium the NIST tables print 692.6(5.7) eV as measured, 583.6(5) eV as combined value. For HBr + Br the kinetics data base has an activation energy of 18.6 kJ/mol once, 175 to 185 four times. For Place Glacier the archive holds $+37.6$ m of height change over 1965 to 2005; a presentation by an author of the survey gives $-35.3$ m~\cite{Menounos}. The star L\,788-34 has a Doppler speed of $-1486$ km/s in the table of the nearest stars, its perspective motion gives $42\pm36$ km/s; the catalogue cites DACE for the first value; we have not checked the original velocities. Table~\ref{tab:nominal}, note $i$, reports ten more.
+
+\begin{table}[t!]
+\caption{Discrepant comparisons. Errors of the printed values in brackets.}
+\label{tab:values}
+\rulefont
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}p{3.4cm}p{2.7cm}p{7.2cm}p{2.5cm}@{}}
+\toprule
+\cell{Quantity} & \cell{Printed} & \cell{Compared with} & \cell{Status}\\
+\midrule
+\cell{Tin, X-ray line L$_3$--M$_4$} & \cell{3437.356(56) eV (NIST table \cite{Deslattes2003})} & \cell{loops 3435.52(33) and 3435.48(16) eV, which share a line; Ref.~\cite{Fernandez2023} reports 3435.1(2) eV; reconciliation is open} & \cell{lower value in print \cite{Fernandez2023}}\\
+\cell{Tungsten, L$_3$--N$_3$} & \cell{9767.238(77) eV \cite{Deslattes2003}} & \cell{four loops, which share lines, 9782.5 to 9790.2 eV, theory 9783.4(8); inconsistent with the single-hole energy difference} & \cell{flagged in the data base}\\
+\cell{$^{244}$Cm, half-life of the first $2^+$ level} & \cell{97(5) ps \cite{ENSDF}} & \cell{about 126 ps from Coulomb excitation with the adopted conversion coefficient, on which it depends} & \cell{known; both in ENSDF}\\
+\cell{Fe XIV, upper level of the green coronal line} & \cell{16.726$(^{+20}_{-10})$ ms \cite{Brenner2007}} & \cell{16.54 ms calculated for the isolated ion \cite{Bilal2018}; measured decay 1.14 per cent longer} & \cell{known tension of measurement and model \cite{Traebert2014}}\\
+\cell{Beta-decay energies of 1980--1996} & \cell{inputs of low weight or in dispute \cite{AME2020}} & \cell{below the adjusted value in 140 of 194 cases (3--6 MeV) and 171 of 244 (above); medians $-61$ and $-107$ keV, but $-37$ and $-42$ keV for low weight alone} & \cell{direction known}\\
+\cell{Heptane, $c_p$ at 293 K and 20 MPa} & \cell{214.4 J/(mol\,K) \cite{VegaMaza2011}} & \cell{about 221; densities of eight other papers require a fall of 3.0 (2.1--4.3) from 0.1 MPa, printed are 9.7} & \cell{part of a pattern; cause open}\\
+\cell{Tooeleite, density} & \cell{4.23(8) g/cm$^3$ \cite{HoM}} & \cell{our ideal-cell calculation: 3.15; 3.16 in Refs.~\cite{HoM,Morin2007}} & \cell{known \cite{Morin2007}}\\
+\cell{Two cobalt thiocyanate liquids, compressibility} & \cell{from density, 298 K \cite{Navarro2019}} & \cell{10 and 12 per cent above our estimates from sound \cite{Zorebski2017} with thermal corrections} & \cell{side in error unknown}\\
+\bottomrule
+\end{tabular}
+\vspace{-4pt}
+\end{table}
+
+\textit{Heptane} can be decided in the laboratory. If the discharge of the calorimeter is weighed while the pressure varies, we expect a fall of the heat capacity by 2 to 4 J/(mol\,K) between 0.1 and 20 MPa at 293 K; a fall of more than 7 would refute us. Weighing would not cure an error of another kind, for example a temperature bias that depends on pressure. For water with 10 mole per cent of 2-(dimethylamino)ethanol at 353.15 K we had estimated $98\pm6$ J/(mol\,K), to be given up above 112, before we consulted Ref.~\cite{Concepcion2023}; this is not one of the 28 forecasts. Ref.~\cite{Mundhwa2007} gives 123 at an amine mole fraction of 0.0997. Linear interpolation of the 0.1 MPa data in Table 7 of Ref.~\cite{Concepcion2023} between amine mass fractions of 0.3005 and 0.4000 gives 104.9 at a mole fraction of 0.10. This number is ours, not a measured one, and lies above the range we had estimated. The tabulated points carry expanded uncertainties of 1 per cent ($k=2$), which are not an uncertainty of the interpolation. The earlier value is about 17 per cent higher.
+
+\section{Data and code}
+\label{sec:data}
+From the inputs in the supplement one command (\texttt{run\_all.sh}) recomputes Tables~\ref{tab:nominal} to \ref{tab:power} and \ref{tab:eph}, the numbers of this census in Table~\ref{tab:yard} and those in Table~\ref{tab:values} that follow by arithmetic, Figs.~\ref{fig:tails} and \ref{fig:three}, six of the outcomes in Table~\ref{tab:seals} (named in the README) and the two stellar fits. We omitted rows for which redistribution is restricted or permission is unclear: relations 1, 3, 8, 18, 19 and 34, parts of 23, 24, 26 and 27, and some single values. There the command uses our stored statistics and says so. The 11 cross-checks and 4 repeats with all rows included give a difference of $-3.7$ points at two errors instead of $+1.0$; omitting just the X-ray loops and mineral densities (relations 3 and 8; 12 and 6 remain) it is $-0.8$. Both lie inside the interval of Sec.~\ref{sec:sum}. Inputs include prepared residuals, nominal scales where available, and supporting quantities; reconstructing some residuals (relations 7, 13, 20 and 21 to 37) requires the upstream records. The README lists what we corrected before release and when each choice was made. Not recomputed are the numbers of looks and candidate relations, the other 22 outcomes, the separation of spectra for those 26 systems as a group and the estimate of 98 for the amine solution.
+
+{\small\sloppy \textit{AI-use statement.} Large language models were used in collecting and comparing the tables, in the computations, in the independent reanalysis and in drafting the text; the author directed the work and takes full responsibility for its content.
+
+\textit{Acknowledgments.} This work has made use of data from the European Space Agency (ESA) mission \textit{Gaia} (\url{https://www.cosmos.esa.int/gaia}), processed by the \textit{Gaia} Data Processing and Analysis Consortium (DPAC, \url{https://www.cosmos.esa.int/web/gaia/dpac/consortium}). Funding for the DPAC has been provided by national institutions, in particular the institutions participating in the \textit{Gaia} Multilateral Agreement. This research has made use of LTE's SsODNet VO service (\url{https://ssp.imcce.fr/webservices/ssodnet/}) and of the VizieR catalogue access tool, CDS, Strasbourg, France (DOI: 10.26093/cds/vizier); the original description of the VizieR service was published in Ref.~\cite{Ochsenbein2000}.\par}
+
+\appendix*
+\section{Two observing tests}
+We chose both stars because their published values disagree, and the dates from fitted orbits. For HD 30339 a second calculation was made with the expected peak and date known; for HD 176865 the halves were compared after a fit to all epochs. Only new observations can test the two proposals, which are not in Table~\ref{tab:seals}.
+
+\textit{HD 30339} (Gaia DR4 273059284652294528). Ten Keck velocities within 211 days gave an amplitude of $5.94(1)$ km/s, $e=0.25$ and $P=15.0778$ d~\cite{Nidever2002}. We fitted a Kepler orbit to the 33 valid single velocities of Gaia: $P=15.0776(3)$ d, $e=0.319(6)$, $\omega=10.6^\circ$, amplitude $13.19(8)$ and mean velocity 17.81 km/s, $\chi^2=16.7$ for 27 degrees of freedom. Gaia's joint orbit, listing 31 good primary velocities, has $13.20\pm0.48$ km/s and an inclination of $65.6^\circ\pm4.6^\circ$. The nominal 2002 solution, anchored to the one absolute velocity printed there, peaks at about 20.5 km/s; our fit predicts $35.1\pm0.2$ km/s near 14 h UT on 17 January 2027 (BJD 2461423.10, $\pm2$ h). It still gives 34.7 when the five velocities above 30 km/s are left out. One calibrated velocity within these hours separates the two: near 35 km/s it excludes the nominal 2002 solution, below 30 km/s it refutes our fit. Any other measurement is to be compared with the velocity foretold for its own time, at 18~h still 35.0 km/s against 19.4 for the nominal 2002 solution. It should be a barycentric velocity of the brighter star with a known zero point, good to 1 km/s. At 14 h the star is $63^\circ$ high at night near Okayama, Japan; in central Europe it is day. For a primary of 1.10 solar masses~\cite{Nidever2002} the companion has 0.19 solar masses. Stevenson \textit{et al.}~\cite{Stevenson2023} found 86(6) Jupiter masses with the old amplitude, already argued for a star and noted Gaia's higher mass scale. New are only the ephemeris (Table~\ref{tab:eph}) and the test.
+
+\textit{HD 176865} (Gaia DR4 6421459209741707136, type A3, magnitude 7.1). The orbit of light corresponds to $27.1\pm0.7$ km/s, the velocity amplitude in the same joint solution is $22.5\pm0.2$ ($P=67.493$ d). A line blended from two stars would do this. Two spectra moving in opposite phase describe the 84 single spectra of Gaia better than one, with amplitudes of 31.5 and 57.2 km/s (first and second half of the epochs: 31.9 and 56.6, 31.6 and 57.1). In a check on nine double-lined systems, fitted amplitudes differed from ground-based values by up to about 31 per cent. The 10 per cent used here is a working assumption, not a coverage interval. We predict maximum line separations near 93 km/s on 2 March (23 h UT) and 9 May (11 h), and near 85 km/s on 16 March (8 h) and 22 May 2027 (20 h), nominal extrema good to about $\pm0.4$ d. Two systems of lines that move in this way would support the reading. Spectra that look single are inconclusive, however often repeated, unless a second star injected into the same spectra with these separations, line widths and contrast is shown to be recovered; the lines are broad and the contrast is unknown. In Chile the star stands $50^\circ$ high at night on 9 May at 8~h, when we foretell 93 km/s.
+
+\begin{table}[h!]
+\vspace{-4pt}
+\caption{Elements for the two tests. $T_0$: periastron epoch (BJD, TCB); $\omega$ belongs to the brighter star. HD 30339: our fit; HD 176865: Gaia's joint orbit, amplitudes from the separated spectra with working errors of 10 per cent.}
+\label{tab:eph}
+\rulefont
+\input{tab_eph}
+\vspace{-8pt}
+\end{table}
+
+\bibliography{refs}
+\end{document}

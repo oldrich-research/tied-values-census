@@ -1,0 +1,4 @@
+# SEALED 3 — short lifetimes after proton capture, test on levels not used so far (2026-12-27)
+How found (not blind): while reading the list of failing levels of all ENSDF data I saw (p,γ) sets short in 35Cl, 23Na, 41K; then 12 reaction classes were tested on halves A and B: only CAP-P stands out in both (A: median ln -0.11, Wilcoxon 0.003, 81 levels; B: -0.24, 3e-5, 91 levels). 12 classes x 2 looked at.
+New objects: levels where a lifetime was dropped before by my note filter (words such as "from ... other/ref/decay") although the note names a measurement (reference key or mean life) and is not adopted, calculated or from B(E2); levels already in the sample of 172 are left out.
+Prediction: for 5 fs < T1/2 < 1 ps the (p,γ) value is SHORTER than the mean of the other sets in more than 60 % of the levels, median ln ratio between -0.05 and -0.40; one-sided Wilcoxon p < 0.05. No such sign for the control classes (α,...) and (n,n'γ).
